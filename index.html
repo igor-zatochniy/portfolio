@@ -345,6 +345,23 @@
             border-color: var(--status-green);
         }
 
+        .folio-download {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 4px 10px;
+            margin-bottom: 16px;
+            padding: 10px 12px;
+            font-weight: 600;
+            background: rgba(46, 204, 113, 0.06);
+        }
+
+        .folio-download small {
+            color: var(--secondary-text);
+            font-weight: 400;
+        }
+
         .project-desc {
             font-size: 0.95rem;
             color: #bbbbbb;
@@ -709,24 +726,28 @@
 
             <div class="project-card">
                 <div class="project-header">
-                    <h4 class="project-title">Audiobook TTS Reader</h4>
+                    <h4 class="project-title">Folio</h4>
                     <div class="project-actions">
-                        <a href="https://github.com/igor-zatochniy/tts-reader" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="View Audiobook TTS Reader on GitHub">GitHub ↗</a>
-                        <a href="https://github.com/igor-zatochniy/tts-reader#local-rest-api" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="View the Audiobook TTS Reader API and dashboard documentation">API &amp; Dashboard ↗</a>
+                        <a href="https://github.com/igor-zatochniy/tts-reader" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="Folio на GitHub">GitHub ↗</a>
+                        <a href="https://github.com/igor-zatochniy/tts-reader#local-rest-api" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="Документація локального API Folio">API Docs ↗</a>
                     </div>
                 </div>
                 <p class="project-desc">
-                    Windows-застосунок для озвучування аудіокниг із потоковою обробкою тексту та постійним збереженням прогресу відтворення.
+                    Folio читає книги й статті вголос без інтернету. Виберіть одну з шести вбудованих книг, відкрийте файл TXT чи Markdown або вставте текст.
                     <br><br>
-                    Підтримує безпечне для UTF-8 розбиття тексту на фрагменти, відновлення позиції за byte offset, скасування через context, локальний REST/SSE API, fuzz-тестування та бенчмарки продуктивності.
+                    Слухайте в повноекранному плеєрі або стежте за підсвіченим реченням. Ставте закладки, налаштовуйте таймер сну й повертайтеся до останнього незавершеного фрагмента.
                 </p>
+                <a class="repo-link live-link folio-download" href="https://github.com/igor-zatochniy/tts-reader/releases/latest/download/Folio.exe">
+                    <span>Завантажити Folio.exe ↓</span>
+                    <small>Windows 10/11 x64</small>
+                </a>
                 <div class="project-tech">
                     <span class="tech-item">Go</span>
-                    <span class="tech-item">Streaming I/O</span>
-                    <span class="tech-item">UTF-8</span>
+                    <span class="tech-item">Windows SAPI</span>
+                    <span class="tech-item">WebView2</span>
+                    <span class="tech-item">UTF-8 Streaming</span>
                     <span class="tech-item">REST API</span>
                     <span class="tech-item">SSE</span>
-                    <span class="tech-item">Fuzzing</span>
                 </div>
             </div>
         </div>
