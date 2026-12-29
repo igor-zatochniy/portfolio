@@ -1,0 +1,10 @@
+/* Only what the example adds to the program: the way back and the end of the page. */
+.tools .to-portfolio{color:var(--ink)}
+.sites{z-index:1} /* in a narrow window the menu lies over the list of sites */
+.own-site{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:28px 64px;padding-block:clamp(36px,4.4vw,64px) 32px;font-size:16px}
+.own-site h2{color:var(--ink);font-weight:300;font-size:clamp(28px,3vw,42px);letter-spacing:-.035em}
+.own-site p{margin:0}
+.own-links{display:flex;flex-wrap:wrap;gap:12px;max-width:none}
+.own-note{grid-column:1/-1;max-width:none;font-size:14px}.own-note a{display:none}
+@media(max-width:760px){.own-site{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:620px){.tools .other-language{display:none}.own-note a{display:inline-flex;align-items:center;min-height:44px;font-size:15px}.own-note span{display:block}}

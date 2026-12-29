@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Звірка · demo-shop.example · SEO Revenue Tracker</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="static/icon.svg" type="image/svg+xml">
+<link rel="preload" href="static/fonts/geologica-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="static/fonts.css">
+<link rel="stylesheet" href="static/tracker.css">
+<link rel="stylesheet" href="static/example.css">
+<script src="static/tracker.js" defer blocking="render"></script>
+</head>
+<body>
+<svg class="patterns" width="0" height="0" aria-hidden="true"><defs>
+<pattern id="hatch-gone" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(25)"><path class="hatch-gone" d="M4 0v8"/></pattern>
+<pattern id="hatch-part" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(25)"><path class="hatch-part" d="M4 0v8"/></pattern>
+<pattern id="hatch-band" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(25)"><path class="hatch-band" d="M4 0v8"/></pattern>
+<linearGradient id="tail"><stop class="tail-from"/><stop class="tail-to" offset="1"/></linearGradient>
+</defs></svg>
+<header class="top">
+<a class="brand" href="./"><svg width="30" height="24" viewBox="0 0 30 24" aria-hidden="true"><rect class="b1" width="12" height="24"/><rect class="b6" x="14" width="6" height="24"/><rect class="out" x="22" y="12" width="3.4" height="12"/><rect class="b6" x="27.4" width="1.8" height="24"/></svg><span>Revenue Tracker</span></a>
+<details class="sites"><summary><span>demo-shop.example</span><svg width="10" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></summary>
+<nav aria-label="Сайти"><a href="b2b/">demo-b2b.example</a><a href="./" aria-current="true">demo-shop.example</a></nav>
+</details>
+<nav class="screens" aria-label="Меню">
+<a href="./">Огляд</a>
+<a href="pages.html">Сторінки</a>
+<a href="fixes.html">Правки</a>
+<a href="check.html" aria-current="page">Звірка<i></i></a>
+</nav>
+<div class="tools"><span class="demo">Демо</span>
+<a class="to-portfolio" href="../">← Портфоліо</a><a class="other-language" href="en/check.html" lang="en">In English</a>
+</div>
+</header>
+<main>
+<header class="head"><div><h1>Звірка</h1><p class="muted">Кожна сума тут має збігатися з джерелом. Період — 27 груд. 2025 – 26 груд. 2026.</p></div></header>
+<section>
+<h2>Виручка google / organic у GA4</h2>
+<div class="bleed"><svg class="parts" width="100%" height="150" aria-hidden="true"><svg x="0.00%" width="93.04%" height="150"><rect class="with" width="100%" height="150"/><text class="with" x="14" y="16" dy=".9em">93%</text></svg><svg x="93.04%" width="5.15%" height="150"><rect class="without" width="100%" height="150"/></svg><svg x="98.19%" width="1.81%" height="150"><rect class="unlinked" width="100%" height="150"/></svg></svg></div>
+<div class="scroll"><table class="sums">
+<thead><tr><th scope="col"><span class="visually-hidden">Виручка google / organic у GA4</span></th><th scope="col" class="num">Замовлення</th><th scope="col" class="num">Виручка</th><th scope="col" class="num">Частка</th></tr></thead>
+<tbody><tr><th scope="row"><span class="swatch with"></span>На сторінках із кліками з Google</th><td class="num">2647</td><td class="num">215 854 $</td><td class="num">93%</td></tr><tr><th scope="row"><span class="swatch without"></span>На сторінках без кліків<small>Люди знайшли сайт у Google раніше, а потім повернулися одразу на ці сторінки. GA4 і далі вважає джерелом Google.</small></th><td class="num">144</td><td class="num">11 947 $</td><td class="num">5,1%</td></tr><tr><th scope="row"><span class="swatch unlinked"></span>GA4 не назвав сторінку</th><td class="num">54</td><td class="num">4204 $</td><td class="num">1,8%</td></tr></tbody>
+<tfoot><tr><th scope="row">Разом у GA4</th><td class="num">2845</td><td class="num">232 005 $</td><td class="num">100%</td></tr></tfoot>
+</table></div>
+</section>
+<section>
+<h2>GA4 і магазин</h2><p class="muted">Введіть замовлення й виручку зі звіту самого магазину. Якщо GA4 бачить менше ніж 80%, цінність занижена, але порядок сторінок зазвичай той самий.</p>
+<div class="scroll"><table class="sums">
+<thead><tr><th scope="col">Місяць</th><th scope="col" class="num">Замовлень у магазині</th><th scope="col" class="num">Виручка в магазині</th><th scope="col" class="num">Замовлень у GA4</th><th scope="col" class="num">Виручка в GA4</th><th scope="col" class="num">GA4 бачить</th></tr></thead>
+<tbody><tr><th scope="row">листопад 2026</th>
+<td class="num">853</td>
+<td class="num">66 093</td>
+<td class="num">785</td><td class="num">60 789 $</td>
+<td class="num"><span>92%</span></td></tr><tr><th scope="row">жовтень 2026</th>
+<td class="num">662</td>
+<td class="num">52 464</td>
+<td class="num">597</td><td class="num">47 394 $</td>
+<td class="num"><span>90%</span></td></tr><tr><th scope="row">вересень 2026</th>
+<td class="num">665</td>
+<td class="num">53 838</td>
+<td class="num">606</td><td class="num">49 236 $</td>
+<td class="num"><span>91%</span></td></tr><tr><th scope="row">серпень 2026</th>
+<td class="num">663</td>
+<td class="num">53 323</td>
+<td class="num">613</td><td class="num">49 423 $</td>
+<td class="num"><span>92%</span></td></tr><tr><th scope="row">липень 2026</th>
+<td class="num">651</td>
+<td class="num">51 518</td>
+<td class="num">596</td><td class="num">47 228 $</td>
+<td class="num"><span>92%</span></td></tr><tr><th scope="row">червень 2026</th>
+<td class="num">621</td>
+<td class="num">49 864</td>
+<td class="num">574</td><td class="num">46 198 $</td>
+<td class="num"><span>92%</span></td></tr><tr><th scope="row">травень 2026</th>
+<td class="num">645</td>
+<td class="num">51 724</td>
+<td class="num">589</td><td class="num">47 356 $</td>
+<td class="num"><span>91%</span></td></tr><tr><th scope="row">квітень 2026</th>
+<td class="num">627</td>
+<td class="num">50 642</td>
+<td class="num">583</td><td class="num">47 210 $</td>
+<td class="num"><span>93%</span></td></tr><tr><th scope="row">березень 2026</th>
+<td class="num">611</td>
+<td class="num">48 763</td>
+<td class="num">558</td><td class="num">44 629 $</td>
+<td class="num"><span>91%</span></td></tr><tr><th scope="row">лютий 2026</th>
+<td class="num">562</td>
+<td class="num">44 391</td>
+<td class="num">518</td><td class="num">40 959 $</td>
+<td class="num"><span>92%</span></td></tr><tr><th scope="row">січень 2026</th>
+<td class="num">577</td>
+<td class="num">46 640</td>
+<td class="num">532</td><td class="num">43 130 $</td>
+<td class="num"><span>92%</span></td></tr><tr><th scope="row">грудень 2025</th>
+<td class="num">645</td>
+<td class="num">50 934</td>
+<td class="num">593</td><td class="num">46 878 $</td>
+<td class="num"><span>92%</span></td></tr></tbody>
+</table></div>
+</section>
+<section>
+<h2>Кліки в Search Console</h2>
+<p>337 601 клік по всьому ресурсу, 337 601, якщо скласти сторінки.</p><p class="muted">Для ресурсу Google рахує клік один раз, а в одному пошуку може показати кілька сторінок. Різниця в кілька відсотків — це нормально.</p>
+</section>
+<section>
+<h2>Що джерела кажуть про свої дані</h2>
+<ul class="plain"><li>GA4 не повідомляє ні про вибірку, ні про приховані числа.</li></ul>
+</section>
+<section>
+<h2>Завантаження</h2>
+<div class="scroll"><table class="journal">
+<thead><tr><th scope="col">Джерело</th><th scope="col">Востаннє</th><th scope="col">Дні</th><th scope="col">Стан</th></tr></thead>
+<tbody><tr><th scope="row">Search Console</th><td>29 груд., 21:56</td><td>4 лист. 2025 – 26 груд. 2026</td><td>Усе гаразд</td></tr><tr><th scope="row">GA4</th><td>29 груд., 21:56</td><td>4 лист. 2025 – 28 груд. 2026</td><td>Усе гаразд</td></tr><tr><th scope="row">SEO Auditor</th><td>29 груд., 21:56</td><td>—</td><td>Усе гаразд</td></tr></tbody>
+</table></div>
+</section>
+</main>
+<footer class="own-site">
+<div><h2>Порахуйте свій сайт</h2><p>Програма працює на вашому комп’ютері й лише читає дані з Search Console та GA4.</p></div>
+<p class="own-links"><a class="button primary" href="https://github.com/igor-zatochniy/seo-revenue-tracker/releases/latest" target="_blank" rel="noopener noreferrer">Програма для Windows</a><a class="button" href="https://github.com/igor-zatochniy/seo-revenue-tracker" target="_blank" rel="noopener noreferrer">Код на GitHub</a></p>
+<p class="own-note"><span>Це приклад: обидва сайти й усі числа вигадані.</span> <a class="other-language" href="en/check.html" lang="en">In English</a></p>
+</footer>
+</body>
+</html>

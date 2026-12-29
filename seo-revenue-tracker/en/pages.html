@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pages · demo-shop.example · SEO Revenue Tracker</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="../static/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../static/fonts/geologica-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../static/fonts.css">
+<link rel="stylesheet" href="../static/tracker.css">
+<link rel="stylesheet" href="../static/example.css">
+<script src="../static/tracker.js" defer blocking="render"></script>
+</head>
+<body>
+<svg class="patterns" width="0" height="0" aria-hidden="true"><defs>
+<pattern id="hatch-gone" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(25)"><path class="hatch-gone" d="M4 0v8"/></pattern>
+<pattern id="hatch-part" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(25)"><path class="hatch-part" d="M4 0v8"/></pattern>
+<pattern id="hatch-band" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(25)"><path class="hatch-band" d="M4 0v8"/></pattern>
+<linearGradient id="tail"><stop class="tail-from"/><stop class="tail-to" offset="1"/></linearGradient>
+</defs></svg>
+<header class="top">
+<a class="brand" href="./"><svg width="30" height="24" viewBox="0 0 30 24" aria-hidden="true"><rect class="b1" width="12" height="24"/><rect class="b6" x="14" width="6" height="24"/><rect class="out" x="22" y="12" width="3.4" height="12"/><rect class="b6" x="27.4" width="1.8" height="24"/></svg><span>Revenue Tracker</span></a>
+<details class="sites"><summary><span>demo-shop.example</span><svg width="10" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></summary>
+<nav aria-label="Sites"><a href="b2b/">demo-b2b.example</a><a href="./" aria-current="true">demo-shop.example</a></nav>
+</details>
+<nav class="screens" aria-label="Menu">
+<a href="./">Summary</a>
+<a href="pages.html" aria-current="page">Pages<i></i></a>
+<a href="fixes.html">Fixes</a>
+<a href="check.html">Check the numbers</a>
+</nav>
+<div class="tools"><span class="demo">Demo</span>
+<a class="to-portfolio" href="../../">← Portfolio</a><a class="other-language" href="../pages.html" lang="uk">Українською</a>
+</div>
+</header>
+<main>
+<header class="head">
+<div><h1>Pages</h1><p class="muted">Clicks, orders, and revenue are for 27 Dec 2025 – 26 Dec 2026. Value is for an ordinary month.</p></div>
+<div class="copy"><button type="button" data-copy="#top-addresses" data-copied="Copied">Copy the 50 most valuable addresses</button><p class="muted">Put them on monitoring in SEO Auditor: it will notice when one of them closes or breaks.</p><textarea id="top-addresses" hidden readonly>https://demo-shop.example/
+https://demo-shop.example/shoes/leather-ankle-boots/
+https://demo-shop.example/bags/woven-wallet/
+https://demo-shop.example/shoes/
+https://demo-shop.example/bags/
+https://demo-shop.example/bags/travel-backpack/
+https://demo-shop.example/shoes/vegan-chelsea-boots/
+https://demo-shop.example/bags/leather-shopper/
+https://demo-shop.example/shoes/leather-derby-shoes/
+https://demo-shop.example/shoes/leather-ballet-flats/
+https://demo-shop.example/shoes/leather-slippers/
+https://demo-shop.example/bags/black-tote/
+https://demo-shop.example/shoes/suede-sneakers/
+https://demo-shop.example/bags/black-backpack/
+https://demo-shop.example/shoes/winter-derby-shoes/
+https://demo-shop.example/shoes/waterproof-derby-shoes/
+https://demo-shop.example/accessories/
+https://demo-shop.example/bags/travel-belt-bag/
+https://demo-shop.example/shoes/white-derby-shoes/
+https://demo-shop.example/shoes/black-loafers/
+https://demo-shop.example/shoes/white-loafers/
+https://demo-shop.example/shoes/suede-loafers/
+https://demo-shop.example/shoes/black-sneakers/
+https://demo-shop.example/shoes/brown-hiking-boots/
+https://demo-shop.example/shoes/brown-running-shoes/
+https://demo-shop.example/bags/beige-card-holder/
+https://demo-shop.example/shoes/vegan-sandals/
+https://demo-shop.example/shoes/classic-slippers/
+https://demo-shop.example/bags/large-shopper/
+https://demo-shop.example/bags/canvas-bucket-bag/
+https://demo-shop.example/shoes/vegan-slippers/
+https://demo-shop.example/shoes/brown-chelsea-boots/
+https://demo-shop.example/shoes/canvas-slippers/
+https://demo-shop.example/bags/large-bucket-bag/
+https://demo-shop.example/shoes/suede-ballet-flats/
+https://demo-shop.example/bags/travel-card-holder/
+https://demo-shop.example/bags/red-tote/
+https://demo-shop.example/shoes/suede-running-shoes/
+https://demo-shop.example/outlet/
+https://demo-shop.example/shoes/classic-ankle-boots/
+https://demo-shop.example/bags/red-belt-bag/
+https://demo-shop.example/accessories/reversible-socks/
+https://demo-shop.example/shoes/white-sandals/
+https://demo-shop.example/bags/laptop-backpack/
+https://demo-shop.example/shoes/black-slippers/
+https://demo-shop.example/shoes/canvas-running-shoes/
+https://demo-shop.example/bags/travel-shopper/
+https://demo-shop.example/bags/vintage-satchel/
+https://demo-shop.example/bags/canvas-backpack/
+https://demo-shop.example/shoes/black-running-shoes/</textarea></div>
+</header>
+<div class="scroll"><table class="pages">
+<thead><tr><th scope="col">Page</th><th scope="col" class="num" aria-sort="descending">Value a month</th><th scope="col" class="num">Clicks</th><th scope="col" class="num">Orders</th><th scope="col" class="num">Revenue</th><th scope="col" class="num">Per click</th><th scope="col" class="num">Brand</th><th scope="col" class="num">Problems</th></tr></thead>
+<tbody><tr>
+<th scope="row"><a href="pages/1.html">/</a></th>
+<td class="num share"><strong>$6,180</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="100.00%" height="3"/></svg></td>
+<td class="num">36,060</td>
+<td class="num">767</td>
+<td class="num">$57,248</td>
+<td class="num">$1.59</td>
+<td class="num">71%</td>
+<td class="num"><span class="muted">0</span></td>
+</tr><tr>
+<th scope="row"><a href="pages/3.html">/shoes/leather-ankle-boots/</a> <span class="badge bad">clicks −100%</span></th>
+<td class="num share"><strong>$2,466</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="39.90%" height="3"/></svg></td>
+<td class="num">9,818</td>
+<td class="num">255</td>
+<td class="num">$30,520</td>
+<td class="num">$3.06</td>
+<td class="num">2.0%</td>
+<td class="num">2</td>
+</tr><tr>
+<th scope="row"><a href="pages/124.html">/bags/woven-wallet/</a></th>
+<td class="num share"><strong>$1,244</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="20.12%" height="3"/></svg></td>
+<td class="num">8,055</td>
+<td class="num">118</td>
+<td class="num">$11,534</td>
+<td class="num">$1.41</td>
+<td class="num">1.7%</td>
+<td class="num">1</td>
+</tr><tr>
+<th scope="row"><a href="pages/2.html">/shoes/</a> <span class="badge bad">clicks −48%</span></th>
+<td class="num share"><strong>$1,054</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="17.06%" height="3"/></svg></td>
+<td class="num">15,132</td>
+<td class="num">159</td>
+<td class="num">$12,773</td>
+<td class="num">$0.85</td>
+<td class="num">1.9%</td>
+<td class="num"><span class="muted">0</span></td>
+</tr><tr>
+<th scope="row"><a href="pages/123.html">/bags/</a></th>
+<td class="num share"><strong>$848</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="13.72%" height="3"/></svg></td>
+<td class="num">10,173</td>
+<td class="num">85</td>
+<td class="num">$7,992</td>
+<td class="num">$0.79</td>
+<td class="num">2.3%</td>
+<td class="num">1</td>
+</tr><tr>
+<th scope="row"><a href="pages/125.html">/bags/travel-backpack/</a></th>
+<td class="num share"><strong>$635</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="10.27%" height="3"/></svg></td>
+<td class="num">4,085</td>
+<td class="num">58</td>
+<td class="num">$5,954</td>
+<td class="num">$1.41</td>
+<td class="num">1.9%</td>
+<td class="num">1</td>
+</tr><tr>
+<th scope="row"><a href="pages/4.html">/shoes/vegan-chelsea-boots/</a></th>
+<td class="num share"><strong>$423</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="6.85%" height="3"/></svg></td>
+<td class="num">6,575</td>
+<td class="num">52</td>
+<td class="num">$3,875</td>
+<td class="num">$0.61</td>
+<td class="num">2.3%</td>
+<td class="num"><span class="muted">0</span></td>
+</tr><tr>
+<th scope="row"><a href="pages/127.html">/bags/leather-shopper/</a></th>
+<td class="num share"><strong>$361</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="5.84%" height="3"/></svg></td>
+<td class="num">2,168</td>
+<td class="num">27</td>
+<td class="num">$3,316</td>
+<td class="num">$1.44</td>
+<td class="num">1.6%</td>
+<td class="num">1</td>
+</tr><tr>
+<th scope="row"><a href="pages/8.html">/shoes/leather-derby-shoes/</a></th>
+<td class="num share"><strong>$287</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="4.65%" height="3"/></svg></td>
+<td class="num">2,228</td>
+<td class="num">37</td>
+<td class="num">$2,792</td>
+<td class="num">$1.23</td>
+<td class="num">1.1%</td>
+<td class="num">1</td>
+</tr><tr>
+<th scope="row"><a href="pages/5.html">/shoes/leather-ballet-flats/</a></th>
+<td class="num share"><strong>$278</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="4.49%" height="3"/></svg></td>
+<td class="num">4,419</td>
+<td class="num">27</td>
+<td class="num">$2,645</td>
+<td class="num">$0.62</td>
+<td class="num">1.9%</td>
+<td class="num"><span class="muted">0</span></td>
+</tr><tr>
+<th scope="row"><a href="pages/12.html">/shoes/leather-slippers/</a></th>
+<td class="num share"><strong>$236</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="3.81%" height="3"/></svg></td>
+<td class="num">1,469</td>
+<td class="num">15</td>
+<td class="num">$2,224</td>
+<td class="num">$1.45</td>
+<td class="num">1.7%</td>
+<td class="num">1</td>
+</tr><tr>
+<th scope="row"><a href="pages/130.html">/bags/black-tote/</a></th>
+<td class="num share"><strong>$213</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="3.44%" height="3"/></svg></td>
+<td class="num">1,236</td>
+<td class="num">19</td>
+<td class="num">$1,889</td>
+<td class="num">$1.39</td>
+<td class="num">1.9%</td>
+<td class="num">1</td>
+</tr><tr>
+<th scope="row"><a href="pages/11.html">/shoes/suede-sneakers/</a></th>
+<td class="num share"><strong>$185</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="2.99%" height="3"/></svg></td>
+<td class="num">1,603</td>
+<td class="num">34</td>
+<td class="num">$1,797</td>
+<td class="num">$1.11</td>
+<td class="num">1.8%</td>
+<td class="num"><span class="muted">0</span></td>
+</tr><tr>
+<th scope="row"><a href="pages/128.html">/bags/black-backpack/</a></th>
+<td class="num share"><strong>$176</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="2.84%" height="3"/></svg></td>
+<td class="num">1,836</td>
+<td class="num">9</td>
+<td class="num">$1,770</td>
+<td class="num">$0.95</td>
+<td class="num">1.4%</td>
+<td class="num">1</td>
+</tr><tr>
+<th scope="row"><a href="pages/6.html">/shoes/winter-derby-shoes/</a></th>
+<td class="num share"><strong>$171</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="2.76%" height="3"/></svg></td>
+<td class="num">3,289</td>
+<td class="num">28</td>
+<td class="num">$1,546</td>
+<td class="num">$0.51</td>
+<td class="num">2.2%</td>
+<td class="num"><span class="muted">0</span></td>
+</tr><tr>
+<th scope="row"><a href="pages/34.html">/shoes/waterproof-derby-shoes/</a></th>
+<td class="num share"><strong>$167</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="2.70%" height="3"/></svg></td>
+<td class="num">452</td>
+<td class="num">21</td>
+<td class="num">$2,096</td>
+<td class="num">$3.34</td>
+<td class="num">2.0%</td>
+<td class="num"><span class="muted">0</span></td>
+</tr><tr>
+<th scope="row"><a href="pages/304.html">/accessories/</a></th>
+<td class="num share"><strong>$159</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="2.58%" height="3"/></svg></td>
+<td class="num">4,427</td>
+<td class="num">60</td>
+<td class="num">$1,437</td>
+<td class="num">$0.32</td>
+<td class="num">0.7%</td>
+<td class="num"><span class="muted">0</span></td>
+</tr><tr>
+<th scope="row"><a href="pages/126.html">/bags/travel-belt-bag/</a></th>
+<td class="num share"><strong>$153</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="2.47%" height="3"/></svg></td>
+<td class="num">2,817</td>
+<td class="num">11</td>
+<td class="num">$1,332</td>
+<td class="num">$0.52</td>
+<td class="num">1.7%</td>
+<td class="num">1</td>
+</tr><tr>
+<th scope="row"><a href="pages/16.html">/shoes/white-derby-shoes/</a></th>
+<td class="num share"><strong>$145</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="2.35%" height="3"/></svg></td>
+<td class="num">1,048</td>
+<td class="num">14</td>
+<td class="num">$1,259</td>
+<td class="num">$1.17</td>
+<td class="num">2.1%</td>
+<td class="num">1</td>
+</tr><tr>
+<th scope="row"><a href="pages/10.html">/shoes/black-loafers/</a></th>
+<td class="num share"><strong>$144</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="2.33%" height="3"/></svg></td>
+<td class="num">1,707</td>
+<td class="num">16</td>
+<td class="num">$1,120</td>
+<td class="num">$0.71</td>
+<td class="num">2.0%</td>
+<td class="num"><span class="muted">0</span></td>
+</tr><tr>
+<th scope="row"><a href="pages/7.html">/shoes/white-loafers/</a></th>
+<td class="num share"><strong>$139</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="2.26%" height="3"/></svg></td>
+<td class="num">2,703</td>
+<td class="num">15</td>
+<td class="num">$1,089</td>
+<td class="num">$0.46</td>
+<td class="num">2.3%</td>
+<td class="num">1</td>
+</tr><tr>
+<th scope="row"><a href="pages/13.html">/shoes/suede-loafers/</a></th>
+<td class="num share"><strong>$137</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="2.22%" height="3"/></svg></td>
+<td class="num">1,323</td>
+<td class="num">11</td>
+<td class="num">$1,033</td>
+<td class="num">$0.83</td>
+<td class="num">1.6%</td>
+<td class="num">1</td>
+</tr><tr>
+<th scope="row"><a href="pages/15.html">/shoes/black-sneakers/</a></th>
+<td class="num share"><strong>$120</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="1.95%" height="3"/></svg></td>
+<td class="num">1,061</td>
+<td class="num">13</td>
+<td class="num">$1,171</td>
+<td class="num">$1.10</td>
+<td class="num">1.8%</td>
+<td class="num">1</td>
+</tr><tr>
+<th scope="row"><a href="pages/14.html">/shoes/brown-hiking-boots/</a></th>
+<td class="num share"><strong>$120</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="1.94%" height="3"/></svg></td>
+<td class="num">1,180</td>
+<td class="num">12</td>
+<td class="num">$1,114</td>
+<td class="num">$0.96</td>
+<td class="num">2.5%</td>
+<td class="num">1</td>
+</tr><tr>
+<th scope="row"><a href="pages/31.html">/shoes/brown-running-shoes/</a></th>
+<td class="num share"><strong>$118</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="1.91%" height="3"/></svg></td>
+<td class="num">563</td>
+<td class="num">9</td>
+<td class="num">$969</td>
+<td class="num">$1.51</td>
+<td class="num">1.0%</td>
+<td class="num"><span class="muted">0</span></td>
+</tr><tr>
+<th scope="row"><a href="pages/146.html">/bags/beige-card-holder/</a></th>
+<td class="num share"><strong>$118</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="1.91%" height="3"/></svg></td>
+<td class="num">410</td>
+<td class="num">8</td>
+<td class="num">$1,341</td>
+<td class="num">$2.18</td>
+<td class="num">1.1%</td>
+<td class="num">1</td>
+</tr><tr>
+<th scope="row"><a href="pages/25.html">/shoes/vegan-sandals/</a></th>
+<td class="num share"><strong>$114</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="1.84%" height="3"/></svg></td>
+<td class="num">608</td>
+<td class="num">18</td>
+<td class="num">$1,619</td>
+<td class="num">$2.19</td>
+<td class="num">0.9%</td>
+<td class="num"><span class="muted">0</span></td>
+</tr><tr>
+<th scope="row"><a href="pages/20.html">/shoes/classic-slippers/</a></th>
+<td class="num share"><strong>$108</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="1.75%" height="3"/></svg></td>
+<td class="num">808</td>
+<td class="num">8</td>
+<td class="num">$822</td>
+<td class="num">$1.03</td>
+<td class="num">2.3%</td>
+<td class="num">1</td>
+</tr><tr>
+<th scope="row"><a href="pages/144.html">/bags/large-shopper/</a></th>
+<td class="num share"><strong>$104</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="1.68%" height="3"/></svg></td>
+<td class="num">415</td>
+<td class="num">8</td>
+<td class="num">$1,491</td>
+<td class="num">$2.37</td>
+<td class="num">1.6%</td>
+<td class="num">1</td>
+</tr><tr>
+<th scope="row"><a href="pages/136.html">/bags/canvas-bucket-bag/</a></th>
+<td class="num share"><strong>$100</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="1.62%" height="3"/></svg></td>
+<td class="num">689</td>
+<td class="num">10</td>
+<td class="num">$1,365</td>
+<td class="num">$1.62</td>
+<td class="num">0.7%</td>
+<td class="num">1</td>
+</tr><tr>
+<th scope="row"><a href="pages/39.html">/shoes/vegan-slippers/</a></th>
+<td class="num share"><strong>$91</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="1.48%" height="3"/></svg></td>
+<td class="num">407</td>
+<td class="num">10</td>
+<td class="num">$915</td>
+<td class="num">$1.79</td>
+<td class="num">1.1%</td>
+<td class="num"><span class="muted">0</span></td>
+</tr><tr>
+<th scope="row"><a href="pages/19.html">/shoes/brown-chelsea-boots/</a></th>
+<td class="num share"><strong>$88</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="1.42%" height="3"/></svg></td>
+<td class="num">815</td>
+<td class="num">7</td>
+<td class="num">$618</td>
+<td class="num">$0.83</td>
+<td class="num">1.9%</td>
+<td class="num">1</td>
+</tr><tr>
+<th scope="row"><a href="pages/18.html">/shoes/canvas-slippers/</a></th>
+<td class="num share"><strong>$88</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="1.42%" height="3"/></svg></td>
+<td class="num">910</td>
+<td class="num">16</td>
+<td class="num">$841</td>
+<td class="num">$0.95</td>
+<td class="num">1.5%</td>
+<td class="num">1</td>
+</tr><tr>
+<th scope="row"><a href="pages/137.html">/bags/large-bucket-bag/</a></th>
+<td class="num share"><strong>$87</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="1.41%" height="3"/></svg></td>
+<td class="num">658</td>
+<td class="num">7</td>
+<td class="num">$902</td>
+<td class="num">$1.21</td>
+<td class="num">2.4%</td>
+<td class="num">1</td>
+</tr><tr>
+<th scope="row"><a href="pages/26.html">/shoes/suede-ballet-flats/</a></th>
+<td class="num share"><strong>$84</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="1.36%" height="3"/></svg></td>
+<td class="num">607</td>
+<td class="num">7</td>
+<td class="num">$781</td>
+<td class="num">$1.22</td>
+<td class="num">1.1%</td>
+<td class="num"><span class="muted">0</span></td>
+</tr><tr>
+<th scope="row"><a href="pages/129.html">/bags/travel-card-holder/</a></th>
+<td class="num share"><strong>$83</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="1.34%" height="3"/></svg></td>
+<td class="num">1,434</td>
+<td class="num">5</td>
+<td class="num">$788</td>
+<td class="num">$0.62</td>
+<td class="num">1.5%</td>
+<td class="num">1</td>
+</tr><tr>
+<th scope="row"><a href="pages/131.html">/bags/red-tote/</a></th>
+<td class="num share"><strong>$80</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="1.29%" height="3"/></svg></td>
+<td class="num">1,155</td>
+<td class="num">10</td>
+<td class="num">$652</td>
+<td class="num">$0.64</td>
+<td class="num">1.3%</td>
+<td class="num">1</td>
+</tr><tr>
+<th scope="row"><a href="pages/9.html">/shoes/suede-running-shoes/</a></th>
+<td class="num share"><strong>$78</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="1.26%" height="3"/></svg></td>
+<td class="num">1,955</td>
+<td class="num">8</td>
+<td class="num">$459</td>
+<td class="num">$0.33</td>
+<td class="num">1.8%</td>
+<td class="num"><span class="muted">0</span></td>
+</tr><tr>
+<th scope="row"><a href="pages/504.html">/outlet/</a></th>
+<td class="num share"><strong>$70</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="1.13%" height="3"/></svg></td>
+<td class="num">1,729</td>
+<td class="num">14</td>
+<td class="num">$747</td>
+<td class="num">$0.44</td>
+<td class="num">0%</td>
+<td class="num">2</td>
+</tr><tr>
+<th scope="row"><a href="pages/21.html">/shoes/classic-ankle-boots/</a></th>
+<td class="num share"><strong>$70</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="1.13%" height="3"/></svg></td>
+<td class="num">787</td>
+<td class="num">11</td>
+<td class="num">$592</td>
+<td class="num">$0.83</td>
+<td class="num">2.2%</td>
+<td class="num">1</td>
+</tr><tr>
+<th scope="row"><a href="pages/132.html">/bags/red-belt-bag/</a></th>
+<td class="num share"><strong>$69</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="1.12%" height="3"/></svg></td>
+<td class="num">997</td>
+<td class="num">5</td>
+<td class="num">$557</td>
+<td class="num">$0.65</td>
+<td class="num">2.0%</td>
+<td class="num">1</td>
+</tr><tr>
+<th scope="row"><a href="pages/305.html">/accessories/reversible-socks/</a></th>
+<td class="num share"><strong>$69</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="1.11%" height="3"/></svg></td>
+<td class="num">3,563</td>
+<td class="num">41</td>
+<td class="num">$643</td>
+<td class="num">$0.19</td>
+<td class="num">0.9%</td>
+<td class="num">1</td>
+</tr><tr>
+<th scope="row"><a href="pages/27.html">/shoes/white-sandals/</a></th>
+<td class="num share"><strong>$68</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="1.10%" height="3"/></svg></td>
+<td class="num">622</td>
+<td class="num">6</td>
+<td class="num">$662</td>
+<td class="num">$1.06</td>
+<td class="num">1.3%</td>
+<td class="num"><span class="muted">0</span></td>
+</tr><tr>
+<th scope="row"><a href="pages/145.html">/bags/laptop-backpack/</a></th>
+<td class="num share"><strong>$66</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="1.06%" height="3"/></svg></td>
+<td class="num">396</td>
+<td class="num">5</td>
+<td class="num">$941</td>
+<td class="num">$1.69</td>
+<td class="num">1.8%</td>
+<td class="num">1</td>
+</tr><tr>
+<th scope="row"><a href="pages/37.html">/shoes/black-slippers/</a></th>
+<td class="num share"><strong>$63</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="1.02%" height="3"/></svg></td>
+<td class="num">438</td>
+<td class="num">9</td>
+<td class="num">$826</td>
+<td class="num">$1.58</td>
+<td class="num">0.5%</td>
+<td class="num"><span class="muted">0</span></td>
+</tr><tr>
+<th scope="row"><a href="pages/79.html">/shoes/canvas-running-shoes/</a></th>
+<td class="num share"><strong>$61</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="0.98%" height="3"/></svg></td>
+<td class="num">202</td>
+<td class="num">6</td>
+<td class="num">$890</td>
+<td class="num">$2.53</td>
+<td class="num">0.6%</td>
+<td class="num"><span class="muted">0</span></td>
+</tr><tr>
+<th scope="row"><a href="pages/135.html">/bags/travel-shopper/</a></th>
+<td class="num share"><strong>$60</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="0.98%" height="3"/></svg></td>
+<td class="num">732</td>
+<td class="num">3</td>
+<td class="num">$463</td>
+<td class="num">$0.72</td>
+<td class="num">2.2%</td>
+<td class="num">1</td>
+</tr><tr>
+<th scope="row"><a href="pages/134.html">/bags/vintage-satchel/</a></th>
+<td class="num share"><strong>$59</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="0.96%" height="3"/></svg></td>
+<td class="num">839</td>
+<td class="num">5</td>
+<td class="num">$489</td>
+<td class="num">$0.68</td>
+<td class="num">1.9%</td>
+<td class="num">1</td>
+</tr><tr>
+<th scope="row"><a href="pages/155.html">/bags/canvas-backpack/</a></th>
+<td class="num share"><strong>$59</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="0.96%" height="3"/></svg></td>
+<td class="num">292</td>
+<td class="num">6</td>
+<td class="num">$797</td>
+<td class="num">$1.74</td>
+<td class="num">0.8%</td>
+<td class="num"><span class="muted">0</span></td>
+</tr><tr>
+<th scope="row"><a href="pages/29.html">/shoes/black-running-shoes/</a></th>
+<td class="num share"><strong>$57</strong><svg width="100%" height="3" aria-hidden="true"><rect class="track" width="100%" height="3"/><rect class="fill" width="0.92%" height="3"/></svg></td>
+<td class="num">550</td>
+<td class="num">6</td>
+<td class="num">$530</td>
+<td class="num">$0.99</td>
+<td class="num">1.9%</td>
+<td class="num"><span class="muted">0</span></td>
+</tr></tbody>
+</table></div>
+<nav class="pager"><span class="muted">1–50 of 506</span><span> </span></nav>
+</main>
+<footer class="own-site">
+<div><h2>Count your own site</h2><p>The program runs on your computer and only reads the data of Search Console and GA4.</p></div>
+<p class="own-links"><a class="button primary" href="https://github.com/igor-zatochniy/seo-revenue-tracker/releases/latest" target="_blank" rel="noopener noreferrer">Windows app</a><a class="button" href="https://github.com/igor-zatochniy/seo-revenue-tracker" target="_blank" rel="noopener noreferrer">Code on GitHub</a></p>
+<p class="own-note"><span>This is an example: both sites and all numbers are made up.</span> <a class="other-language" href="../pages.html" lang="uk">Українською</a></p>
+</footer>
+</body>
+</html>
