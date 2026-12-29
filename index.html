@@ -296,7 +296,6 @@
             transition: all 0.3s ease;
             display: flex;
             flex-direction: column;
-            justify-content: space-between;
             backdrop-filter: blur(8px);
         }
 
@@ -308,8 +307,9 @@
 
         .project-header {
             display: flex;
-            justify-content: space-between;
-            align-items: center;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 10px;
             margin-bottom: 12px;
         }
 
@@ -324,7 +324,6 @@
             align-items: center;
             gap: 8px;
             flex-wrap: wrap;
-            justify-content: flex-end;
         }
 
         .repo-link {
@@ -352,23 +351,6 @@
             border-color: var(--status-green);
         }
 
-        .folio-download {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 4px 10px;
-            margin-bottom: 16px;
-            padding: 10px 12px;
-            font-weight: 600;
-            background: rgba(46, 204, 113, 0.06);
-        }
-
-        .folio-download small {
-            color: var(--secondary-text);
-            font-weight: 400;
-        }
-
         .project-desc {
             font-size: 0.95rem;
             color: #bbbbbb;
@@ -383,6 +365,7 @@
             display: flex;
             gap: 10px;
             flex-wrap: wrap;
+            margin-top: auto;
         }
 
         .tech-item {
@@ -626,7 +609,8 @@
             .links { justify-content: center; gap: 30px; }
             .tags { justify-content: center; }
             .previous-experience { text-align: center; }
-            .project-header { flex-direction: column; gap: 10px; }
+            .project-header { align-items: center; }
+            .project-actions { justify-content: center; }
             .project-tech { justify-content: center; }
         }
     </style>
@@ -663,33 +647,11 @@
         <div class="projects-grid">
             <div class="project-card">
                 <div class="project-header">
-                    <h4 class="project-title">CryptoPulse Telegram Bot</h4>
-                    <div class="project-actions">
-                        <a href="https://github.com/igor-zatochniy/cryptopulse-telegram-bot" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="View CryptoPulse Telegram Bot on GitHub">GitHub ↗</a>
-                        <a href="https://t.me/btc_eth_usdt_bot" class="repo-link live-link" target="_blank" rel="noopener noreferrer" aria-label="Open the live CryptoPulse Telegram Bot">Live Bot ↗</a>
-                    </div>
-                </div>
-                <p class="project-desc">
-                    Telegram-сервіс для моніторингу цін на криптовалюти та надсилання сповіщень за розкладом.
-                    <br><br>
-                    Використовує PostgreSQL для зберігання стану підписників, автентифіковані Telegram webhooks, паралельні пули воркерів, метрики Prometheus і захищене Docker-середовище виконання.
-                </p>
-                <div class="project-tech">
-                    <span class="tech-item">Go</span>
-                    <span class="tech-item">PostgreSQL</span>
-                    <span class="tech-item">Telegram API</span>
-                    <span class="tech-item">Docker</span>
-                    <span class="tech-item">Prometheus</span>
-                    <span class="tech-item">Testcontainers</span>
-                </div>
-            </div>
-
-            <div class="project-card">
-                <div class="project-header">
                     <h4 class="project-title">SEO Auditor</h4>
                     <div class="project-actions">
                         <a href="https://github.com/igor-zatochniy/seo-auditor" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="View SEO Auditor on GitHub">GitHub ↗</a>
                         <a href="https://github.com/igor-zatochniy/seo-auditor/blob/main/docs/example-result.md" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="View the SEO Auditor sample report">Sample Report ↗</a>
+                        <a href="https://github.com/igor-zatochniy/seo-auditor-telegram-bot" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="Bot: SEO Auditor у Telegram">Bot ↗</a>
                     </div>
                 </div>
                 <p class="project-desc">
@@ -707,6 +669,54 @@
                     <span class="tech-item">HTML Parsing</span>
                 </div>
             </div>
+
+
+            <div class="project-card">
+                <div class="project-header">
+                    <h4 class="project-title">SEO Revenue Tracker</h4>
+                    <div class="project-actions">
+                        <a href="https://github.com/igor-zatochniy/seo-revenue-tracker" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub: SEO Revenue Tracker">GitHub ↗</a>
+                        <a href="https://github.com/igor-zatochniy/seo-revenue-tracker#try-it-without-google" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="Demo: SEO Revenue Tracker">Demo ↗</a>
+                    </div>
+                </div>
+                <p class="project-desc">
+                    Показує, які сторінки приносять дохід із Google і що виправити першим.
+                    <br><br>
+                    Поєднує кліки з Search Console та замовлення з GA4, рахує, скільки кожна сторінка приносить за звичайний місяць, і розставляє правки від SEO Auditor за цими сумами. Для B2B враховує ліди й оплати з CRM.
+                </p>
+                <div class="project-tech">
+                    <span class="tech-item">Go</span>
+                    <span class="tech-item">PostgreSQL</span>
+                    <span class="tech-item">SQL</span>
+                    <span class="tech-item">Search Console API</span>
+                    <span class="tech-item">GA4 API</span>
+                    <span class="tech-item">OAuth 2.0</span>
+                </div>
+            </div>
+
+
+            <div class="project-card">
+                <div class="project-header">
+                    <h4 class="project-title">SEO Release Guard</h4>
+                    <div class="project-actions">
+                        <a href="https://github.com/igor-zatochniy/seo-release-guard" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub: SEO Release Guard">GitHub ↗</a>
+                        <a href="https://github.com/igor-zatochniy/seo-release-guard#run-the-demo" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="Demo: SEO Release Guard">Demo ↗</a>
+                    </div>
+                </div>
+                <p class="project-desc">
+                    Зупиняє реліз, який зламав би SEO сайту.
+                    <br><br>
+                    Порівнює production і preview за каталогом та YAML-правилами: HTTP-статуси, redirects, canonical, hreflang, robots, sitemap і розмітку товарів. Працює в GitHub Actions і дає HTML-звіт із доказами для кожного URL.
+                </p>
+                <div class="project-tech">
+                    <span class="tech-item">Go</span>
+                    <span class="tech-item">CLI</span>
+                    <span class="tech-item">YAML</span>
+                    <span class="tech-item">GitHub Actions</span>
+                    <span class="tech-item">Playwright</span>
+                </div>
+            </div>
+
 
             <div class="project-card">
                 <div class="project-header">
@@ -731,12 +741,38 @@
                 </div>
             </div>
 
+
+            <div class="project-card">
+                <div class="project-header">
+                    <h4 class="project-title">CryptoPulse Telegram Bot</h4>
+                    <div class="project-actions">
+                        <a href="https://github.com/igor-zatochniy/cryptopulse-telegram-bot" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="View CryptoPulse Telegram Bot on GitHub">GitHub ↗</a>
+                        <a href="https://t.me/btc_eth_usdt_bot" class="repo-link live-link" target="_blank" rel="noopener noreferrer" aria-label="Open the live CryptoPulse Telegram Bot">Live Bot ↗</a>
+                    </div>
+                </div>
+                <p class="project-desc">
+                    Telegram-сервіс для моніторингу цін на криптовалюти та надсилання сповіщень за розкладом.
+                    <br><br>
+                    Використовує PostgreSQL для зберігання стану підписників, автентифіковані Telegram webhooks, паралельні пули воркерів, метрики Prometheus і захищене Docker-середовище виконання.
+                </p>
+                <div class="project-tech">
+                    <span class="tech-item">Go</span>
+                    <span class="tech-item">PostgreSQL</span>
+                    <span class="tech-item">Telegram API</span>
+                    <span class="tech-item">Docker</span>
+                    <span class="tech-item">Prometheus</span>
+                    <span class="tech-item">Testcontainers</span>
+                </div>
+            </div>
+
+
             <div class="project-card">
                 <div class="project-header">
                     <h4 class="project-title">Folio</h4>
                     <div class="project-actions">
                         <a href="https://github.com/igor-zatochniy/tts-reader" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="Folio на GitHub">GitHub ↗</a>
                         <a href="https://github.com/igor-zatochniy/tts-reader#local-rest-api" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="Документація локального API Folio">API Docs ↗</a>
+                        <a href="https://github.com/igor-zatochniy/tts-reader/releases/latest" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="Windows App: Folio">Windows App ↗</a>
                     </div>
                 </div>
                 <p class="project-desc">
@@ -744,10 +780,6 @@
                     <br><br>
                     Слухайте в повноекранному плеєрі або стежте за підсвіченим реченням. Ставте закладки, налаштовуйте таймер сну й повертайтеся до останнього незавершеного фрагмента.
                 </p>
-                <a class="repo-link live-link folio-download" href="https://github.com/igor-zatochniy/tts-reader/releases/latest/download/Folio.exe">
-                    <span>Завантажити Folio.exe ↓</span>
-                    <small>Windows 10/11 x64</small>
-                </a>
                 <div class="project-tech">
                     <span class="tech-item">Go</span>
                     <span class="tech-item">Windows SAPI</span>
