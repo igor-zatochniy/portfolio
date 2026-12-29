@@ -1,16 +1,12 @@
 /* The value of a site is a spectrum of light: a page is as wide as the money it
    brings, and a page that lost its visitors goes dark. Light or dark as a whole
    follows the system. */
-:root{color-scheme:dark light;interpolate-size:allow-keywords;
+:root{color-scheme:dark;interpolate-size:allow-keywords;
 --display:Geologica,"Segoe UI Variable Display","Segoe UI",system-ui,sans-serif;--sans:Inter,"Segoe UI",system-ui,sans-serif;--mono:ui-monospace,"Cascadia Mono",Consolas,monospace;
 --gutter:max(clamp(20px,4vw,56px),50vw - 780px);--ease:cubic-bezier(.2,.8,.2,1);
 --bg:#0a1214;--raised:#101b1e;--ink:#edf4f1;--soft:#9db0ac;--line:rgba(214,236,229,.12);--line-strong:rgba(214,236,229,.24);
 --value:#a8e6d3;--mid:#6fbfa9;--link:#a8e6d3;--on-value:#0a1214;--loss:#ff7a59;--loss-text:#ff8f73;--on-loss:#0a1214;--loss-soft:rgba(255,122,89,.12);
 --b1:#b5ecdb;--b2:#a8e6d3;--b3:#9bdcc8;--b4:#8fd2be;--b5:#84c8b3;--b6:#5fa997;--b7:#478576;--b8:#366a5f;--on-pale:#0a1214;--on-dim:#edf4f1;--tail-from:#2c5a52;--tail-to:#14292a;--bar:#2f6259;--track:rgba(214,236,229,.1)}
-@media(prefers-color-scheme:light){:root{color-scheme:light;
---bg:#f1f5f2;--raised:#fff;--ink:#0b2320;--soft:#4c625e;--line:rgba(10,40,35,.12);--line-strong:rgba(10,40,35,.26);
---value:#0e4d43;--mid:#4a9383;--link:#0e5a4d;--on-value:#f4f8f5;--loss:#c93a16;--loss-text:#b8330f;--on-loss:#fff;--loss-soft:rgba(201,58,22,.08);
---b1:#0a4239;--b2:#0e4d43;--b3:#13594d;--b4:#186557;--b5:#1e7162;--b6:#4a9383;--b7:#7ab3a5;--b8:#a3cbc0;--on-pale:#0b2320;--on-dim:#0b2320;--tail-from:#b4d5cc;--tail-to:#dde9e4;--bar:#9cc4ba;--track:rgba(10,40,35,.1)}}
 *{box-sizing:border-box;scrollbar-width:thin}
 html{scrollbar-color:var(--line-strong) transparent;-webkit-text-size-adjust:100%}
 body{margin:0;min-height:100vh;display:flex;flex-direction:column;overflow-x:clip;background:var(--bg);color:var(--ink);font:16px/1.5 var(--sans);font-variant-numeric:tabular-nums}

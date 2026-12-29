@@ -18,7 +18,7 @@
     <meta property="og:url" content="https://igor-zatochniy.github.io/portfolio/">
     <meta property="og:locale" content="uk_UA">
     <meta property="og:title" content="Igor Zatochniy - SEO Automation Engineer · Go Developer">
-    <meta property="og:description" content="10 років у цифровому маркетингу та SEO. Розробляю на Go інструменти для аудиту сайтів, аналізу доходу з Google та перевірок перед релізом.">
+    <meta property="og:description" content="10 років у SEO та цифровому маркетингу. Розробляю на Go інструменти для аудиту сайтів, аналізу доходу з Google та перевірок перед релізом.">
     <meta
         property="og:image"
         content="https://igor-zatochniy.github.io/portfolio/portfolio-preview.jpg"
@@ -36,7 +36,7 @@
     "@type": "Person",
     "name": "Igor Zatochniy",
     "jobTitle": "SEO Automation Engineer, Go Developer",
-    "description": "10 років досвіду в цифровому маркетингу та SEO. Розробляю на Go інструменти для аудиту сайтів, аналізу доходу з органічного пошуку та перевірок перед релізом.",
+    "description": "10 років досвіду в SEO та цифровому маркетингу. Розробляю на Go інструменти для аудиту сайтів, аналізу доходу з органічного пошуку та перевірок перед релізом.",
     "image": "https://igor-zatochniy.github.io/portfolio/avatar.jpg",
     "url": "https://igor-zatochniy.github.io/portfolio/",
     "email": "mailto:igor.zatochniy@gmail.com",
@@ -95,7 +95,7 @@
             font-family: 'Inter', sans-serif;
             background: radial-gradient(circle at 50% 50%, #1a1a1a 0%, #050505 80%);
             background-size: 200% 200%;
-            animation: bgAnimation 15s ease infinite;
+            background-position: 50% 50%;
             color: var(--text-color);
             line-height: 1.6;
             display: flex;
@@ -104,12 +104,6 @@
             align-items: center;
             min-height: 100vh;
             padding: 20px;
-        }
-
-        @keyframes bgAnimation {
-            0% { background-position: 0% 50%; }
-            50% { background-position: 100% 50%; }
-            100% { background-position: 0% 50%; }
         }
 
         @keyframes fadeIn {
@@ -416,6 +410,10 @@
             font-weight: 600;
         }
 
+        .projects-title {
+            color: var(--accent-color);
+        }
+
         .tags {
             display: flex;
             flex-wrap: wrap;
@@ -434,6 +432,10 @@
             transition: all 0.3s ease;
             cursor: default;
             font-weight: 500;
+        }
+
+        .tag-main {
+            border-color: var(--accent-color);
         }
 
         .tag:hover {
@@ -542,14 +544,21 @@
             }
 
             h1,
-            .project-title {
+            .project-title,
+            .previous-experience strong {
                 color: #111111 !important;
             }
 
             h2,
             .skills-title,
+            .project-desc a,
             .tech-item {
                 color: #007f9e !important;
+            }
+
+            .skills-title {
+                break-after: avoid;
+                page-break-after: avoid;
             }
 
             .bio,
@@ -562,6 +571,7 @@
             }
 
             .project-card,
+            .previous-experience,
             .tag {
                 background: #ffffff !important;
                 border-color: #cccccc !important;
@@ -637,7 +647,7 @@
 </head>
 <body>
 
-    <div class="container">
+    <main class="container">
         <img src="avatar.jpg" alt="Igor Zatochniy" class="profile-photo" width="150" height="150">
 
         <div class="status-badge">
@@ -652,10 +662,10 @@
         <p class="hero-stack">Technical SEO · Go · Web Crawling · Search Console · GA4 · PostgreSQL</p>
 
         <p class="bio">
-            Маю 10 років досвіду в цифровому маркетингу та SEO. Розробляю на Go інструменти, які допомагають командам знаходити проблеми на сайті, визначати пріоритети за доходом сторінок і перевіряти зміни перед релізом.
+            Маю 10 років досвіду в SEO та цифровому маркетингу. Розробляю на Go інструменти, які знаходять проблеми на сайті, визначають пріоритети за доходом сторінок і перевіряють зміни перед релізом.
         </p>
 
-        <p class="availability">Ukraine • Remote • Full-time • Available to start</p>
+        <p class="availability">Ukraine · Remote · Full-time · Available now</p>
 
         <div class="hero-actions">
             <a href="https://t.me/zatochniy" class="hero-button hero-button-primary" target="_blank" rel="noopener noreferrer">Telegram</a>
@@ -663,21 +673,21 @@
             <a href="mailto:igor.zatochniy@gmail.com" class="hero-button hero-button-secondary">Email</a>
         </div>
 
-        <h3 class="skills-title" style="color: var(--accent-color);">SEO та e-commerce</h3>
+        <h3 class="skills-title projects-title">Проєкти для SEO та e-commerce</h3>
 
         <div class="projects-grid">
             <div class="project-card">
-                <a href="seo-auditor/" class="project-shot-link" tabindex="-1" aria-label="Demo: SEO Auditor"><img src="img/seo-auditor.webp" alt="Карта сайту в SEO Auditor: оцінка 88 зі 100, сторінки з помилками виділені кольором" class="project-shot" width="776" height="485" decoding="async"></a>
+                <a href="seo-auditor/" class="project-shot-link" tabindex="-1" aria-label="Демо: SEO Auditor"><img src="img/seo-auditor.webp" alt="Карта сайту в SEO Auditor: оцінка 88 зі 100, сторінки з помилками виділені кольором" class="project-shot" width="776" height="485" decoding="async"></a>
                 <div class="project-header">
                     <h4 class="project-title">SEO Auditor</h4>
                     <div class="project-actions">
                         <a href="seo-auditor/" class="repo-link live-link" aria-label="Демо: SEO Auditor">Демо ↗</a>
-                        <a href="https://github.com/igor-zatochniy/seo-auditor/releases/latest" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="Windows Release: SEO Auditor">Windows Release ↗</a>
+                        <a href="https://github.com/igor-zatochniy/seo-auditor/releases/latest" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="SEO Auditor для Windows">Windows ↗</a>
                         <a href="https://github.com/igor-zatochniy/seo-auditor" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub: SEO Auditor">GitHub ↗</a>
                     </div>
                 </div>
                 <p class="project-desc">
-                    Виконує 50 технічних перевірок і складає план виправлень. У демо можна вибрати виправлення й побачити, як зміниться оцінка сайту.
+                    Показує, що виправити на сайті першим: 50 технічних перевірок, оцінка зі 100 і план правок. У демо видно, як кожна правка змінює оцінку.
                     <br><br>
                     Паралельно обходить сторінки з урахуванням robots.txt і лімітів запитів до кожного хоста. Будує граф внутрішніх посилань і повторює аудит за розкладом.
                 </p>
@@ -692,19 +702,18 @@
                 </div>
             </div>
 
-
             <div class="project-card">
-                <a href="seo-revenue-tracker/" class="project-shot-link" tabindex="-1" aria-label="Demo: SEO Revenue Tracker"><img src="img/seo-revenue-tracker.webp" alt="Підсумок у SEO Revenue Tracker: дохід із Google за чотири тижні та сторінки у вигляді смуг. Що ширша смуга, то більше грошей приносить сторінка" class="project-shot" width="776" height="485" decoding="async"></a>
+                <a href="seo-revenue-tracker/" class="project-shot-link" tabindex="-1" aria-label="Демо: SEO Revenue Tracker"><img src="img/seo-revenue-tracker.webp" alt="Підсумок у SEO Revenue Tracker: дохід із Google за чотири тижні та сторінки у вигляді смуг. Що ширша смуга, то більше грошей приносить сторінка" class="project-shot" width="776" height="485" decoding="async"></a>
                 <div class="project-header">
                     <h4 class="project-title">SEO Revenue Tracker</h4>
                     <div class="project-actions">
                         <a href="seo-revenue-tracker/" class="repo-link live-link" aria-label="Демо: SEO Revenue Tracker">Демо ↗</a>
-                        <a href="https://github.com/igor-zatochniy/seo-revenue-tracker/releases/latest" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="Windows Release: SEO Revenue Tracker">Windows Release ↗</a>
+                        <a href="https://github.com/igor-zatochniy/seo-revenue-tracker/releases/latest" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="SEO Revenue Tracker для Windows">Windows ↗</a>
                         <a href="https://github.com/igor-zatochniy/seo-revenue-tracker" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub: SEO Revenue Tracker">GitHub ↗</a>
                     </div>
                 </div>
                 <p class="project-desc">
-                    Зіставляє кліки з Search Console із замовленнями з GA4 і визначає пріоритет виправлень із SEO Auditor. Для B2B враховує ліди й оплати з CRM.
+                    Показує, які сторінки приносять дохід із Google і що виправити першим. Зіставляє кліки з Search Console із замовленнями з GA4, а для B2B враховує ліди й оплати з CRM.
                     <br><br>
                     У демомагазині помилковий noindex на одній сторінці посідає <a href="seo-revenue-tracker/fixes-by-pages.html">10-те місце за часткою сторінок</a> і <a href="seo-revenue-tracker/fixes.html">перше за доходом</a>.
                 </p>
@@ -718,58 +727,20 @@
                 </div>
             </div>
 
-
             <div class="project-card">
-                <div class="project-header">
-                    <h4 class="project-title">SEO Auditor у Telegram</h4>
-                    <div class="project-actions">
-                        <a href="https://t.me/seoauditor_ua_bot?start=portfolio" class="repo-link live-link" target="_blank" rel="noopener noreferrer">Відкрити бота ↗</a>
-                        <a href="https://github.com/igor-zatochniy/seo-auditor-telegram-bot" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub: SEO Auditor у Telegram">GitHub ↗</a>
-                    </div>
-                </div>
-                <p class="project-desc">
-                    Кожні 10 хвилин перевіряє головну сторінку й robots.txt. Сповіщає в Telegram, якщо на головній з’явився noindex або robots.txt заблокував доступ для Google.
-                </p>
-                <div class="project-tech">
-                    <span class="tech-item">Go</span>
-                    <span class="tech-item">Telegram Bot API</span>
-                    <span class="tech-item">Scheduled Jobs</span>
-                </div>
-            </div>
-
-            <div class="project-card">
-                <div class="project-header">
-                    <h4 class="project-title">E-commerce Feed Auditor</h4>
-                    <div class="project-actions">
-                        <a href="https://igor-zatochniy.github.io/ecom-feed-auditor/" class="repo-link live-link" target="_blank" rel="noopener noreferrer" aria-label="Демо: E-commerce Feed Auditor">Демо ↗</a>
-                        <a href="https://github.com/igor-zatochniy/ecom-feed-auditor" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub: E-commerce Feed Auditor">GitHub ↗</a>
-                    </div>
-                </div>
-                <p class="project-desc">
-                    Звіряє товарний фід зі сторінками магазину. У демо посилання на пачку чаю 250 г відкриває фасування 100 г. Інструмент позначає помилку в посиланні й пропускає порівняння цін різних товарів.
-                </p>
-                <div class="project-tech">
-                    <span class="tech-item">Go</span>
-                    <span class="tech-item">CSV/XML</span>
-                    <span class="tech-item">SKU</span>
-                    <span class="tech-item">JSON-LD</span>
-                </div>
-            </div>
-
-            <div class="project-card">
-                <img src="img/seo-release-guard.webp" alt="Звіт SEO Release Guard: реліз заблоковано через одну помилку canonical" class="project-shot" width="776" height="485" loading="lazy" decoding="async">
+                <a href="seo-release-guard/" class="project-shot-link" tabindex="-1" aria-label="Демо: SEO Release Guard"><img src="img/seo-release-guard.webp" alt="Звіт SEO Release Guard: реліз заблоковано через одну помилку canonical" class="project-shot" width="776" height="485" loading="lazy" decoding="async"></a>
                 <div class="project-header">
                     <h4 class="project-title">SEO Release Guard</h4>
                     <div class="project-actions">
-                        <a href="https://github.com/igor-zatochniy/seo-release-guard/blob/main/docs/report.png" class="repo-link live-link" target="_blank" rel="noopener noreferrer" aria-label="Звіт SEO Release Guard">Звіт ↗</a>
-                        <a href="https://github.com/igor-zatochniy/seo-release-guard#run-the-demo" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="Запуск демо SEO Release Guard">Запуск демо ↗</a>
+                        <a href="seo-release-guard/" class="repo-link live-link" aria-label="Демо: SEO Release Guard">Демо ↗</a>
+                        <a href="https://github.com/igor-zatochniy/seo-release-guard/releases/latest" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="SEO Release Guard для Windows">Windows ↗</a>
                         <a href="https://github.com/igor-zatochniy/seo-release-guard" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub: SEO Release Guard">GitHub ↗</a>
                     </div>
                 </div>
                 <p class="project-desc">
-                    Порівнює preview і production за правилами в YAML. Перевіряє canonical, hreflang, редиректи й розмітку товарів у GitHub Actions.
+                    Не пускає в реліз зміни, які зламають SEO. Порівнює preview із production за правилами в YAML: canonical, hreflang, редиректи, розмітку товарів. Працює в GitHub Actions.
                     <br><br>
-                    У демо команда виправила 7 із 8 помилок canonical. Перевірка блокує реліз і показує в HTML-звіті, який варіант товару досі посилається сам на себе.
+                    У демо команда виправила 7 із 8 помилок canonical. Guard зупиняє реліз і показує, який варіант товару досі посилається сам на себе.
                 </p>
                 <div class="project-tech">
                     <span class="tech-item">Go</span>
@@ -780,14 +751,59 @@
                 </div>
             </div>
 
+            <div class="project-card">
+                <a href="https://igor-zatochniy.github.io/ecom-feed-auditor/" class="project-shot-link" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Демо: E-commerce Feed Auditor"><img src="img/ecom-feed-auditor.webp" alt="Схема: у товарному фіді пачка чаю 250 г за 329 грн, а посилання відкриває 100 г за 149 грн" class="project-shot" width="776" height="485" loading="lazy" decoding="async"></a>
+                <div class="project-header">
+                    <h4 class="project-title">E-commerce Feed Auditor</h4>
+                    <div class="project-actions">
+                        <a href="https://igor-zatochniy.github.io/ecom-feed-auditor/" class="repo-link live-link" target="_blank" rel="noopener noreferrer" aria-label="Демо: E-commerce Feed Auditor">Демо ↗</a>
+                        <a href="https://github.com/igor-zatochniy/ecom-feed-auditor/releases/latest" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="E-commerce Feed Auditor для Windows">Windows ↗</a>
+                        <a href="https://github.com/igor-zatochniy/ecom-feed-auditor" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub: E-commerce Feed Auditor">GitHub ↗</a>
+                    </div>
+                </div>
+                <p class="project-desc">
+                    Звіряє товарний фід зі сторінками магазину: варіант товару, ціну, валюту й наявність.
+                    <br><br>
+                    У демо посилання на пачку чаю 250 г відкриває фасування 100 г. Інструмент позначає помилку в посиланні й не порівнює ціни різних товарів.
+                </p>
+                <div class="project-tech">
+                    <span class="tech-item">Go</span>
+                    <span class="tech-item">PostgreSQL</span>
+                    <span class="tech-item">CSV/XML</span>
+                    <span class="tech-item">JSON-LD</span>
+                    <span class="tech-item">REST API</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <a href="https://t.me/seoauditor_ua_bot?start=portfolio" class="project-shot-link" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Відкрити бота SEO Auditor у Telegram"><img src="img/seo-auditor-bot.webp" alt="Повідомлення бота: оцінка сайту 71 зі 100 і тривога, що на головній з’явився noindex" class="project-shot" width="776" height="485" loading="lazy" decoding="async"></a>
+                <div class="project-header">
+                    <h4 class="project-title">SEO Auditor у Telegram</h4>
+                    <div class="project-actions">
+                        <a href="https://t.me/seoauditor_ua_bot?start=portfolio" class="repo-link live-link" target="_blank" rel="noopener noreferrer" aria-label="Відкрити бота SEO Auditor у Telegram">Відкрити бота ↗</a>
+                        <a href="https://github.com/igor-zatochniy/seo-auditor-telegram-bot" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub: SEO Auditor у Telegram">GitHub ↗</a>
+                    </div>
+                </div>
+                <p class="project-desc">
+                    Надсилаєте адресу сайту й за кілька хвилин отримуєте оцінку, правки по черзі та звіт у PDF.
+                    <br><br>
+                    Потім бот стежить за сайтом: кожні 10 хвилин перевіряє, чи він відкривається, чи не з’явився на головній noindex і чи не закрив її robots.txt. Пише, лише коли щось змінилося.
+                </p>
+                <div class="project-tech">
+                    <span class="tech-item">Go</span>
+                    <span class="tech-item">PostgreSQL</span>
+                    <span class="tech-item">Telegram Bot API</span>
+                    <span class="tech-item">Docker</span>
+                </div>
+            </div>
 
             <div class="project-card">
                 <img src="img/site-checker.webp" alt="Панель Site Checker: один сайт не відповідає 15 хвилин, решта працює" class="project-shot" width="776" height="485" loading="lazy" decoding="async">
                 <div class="project-header">
                     <h4 class="project-title">Site Checker</h4>
                     <div class="project-actions">
-                        <a href="https://github.com/igor-zatochniy/site-checker" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="View Site Checker on GitHub">GitHub ↗</a>
-                        <a href="https://igor-zatochniy.github.io/site-checker/" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="Open the Site Checker interactive API documentation">API Docs ↗</a>
+                        <a href="https://igor-zatochniy.github.io/site-checker/" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="Документація API: Site Checker">API Docs ↗</a>
+                        <a href="https://github.com/igor-zatochniy/site-checker" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub: Site Checker">GitHub ↗</a>
                     </div>
                 </div>
                 <p class="project-desc">
@@ -805,19 +821,18 @@
                     <span class="tech-item">Kubernetes</span>
                 </div>
             </div>
-
-
         </div>
 
-        <h3 class="skills-title">Інші проєкти на Go</h3>
+        <h3 class="skills-title projects-title">Інші проєкти на Go</h3>
+
         <div class="projects-grid">
             <div class="project-card">
-                <img src="img/cryptopulse.webp" alt="Картки CryptoPulse: BTC зріс на 5 %, ETH впав на 10 %" class="project-shot" width="776" height="485" loading="lazy" decoding="async">
+                <a href="https://t.me/btc_eth_usdt_bot?start=portfolio" class="project-shot-link" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Відкрити бота CryptoPulse у Telegram"><img src="img/cryptopulse.webp" alt="Картки CryptoPulse: BTC зріс на 5 %, ETH впав на 10 %" class="project-shot" width="776" height="485" loading="lazy" decoding="async"></a>
                 <div class="project-header">
                     <h4 class="project-title">CryptoPulse Telegram Bot</h4>
                     <div class="project-actions">
-                        <a href="https://github.com/igor-zatochniy/cryptopulse-telegram-bot" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="View CryptoPulse Telegram Bot on GitHub">GitHub ↗</a>
-                        <a href="https://t.me/btc_eth_usdt_bot?start=portfolio" class="repo-link live-link" target="_blank" rel="noopener noreferrer" aria-label="Open the live CryptoPulse Telegram Bot">Live Bot ↗</a>
+                        <a href="https://t.me/btc_eth_usdt_bot?start=portfolio" class="repo-link live-link" target="_blank" rel="noopener noreferrer" aria-label="Відкрити бота CryptoPulse у Telegram">Відкрити бота ↗</a>
+                        <a href="https://github.com/igor-zatochniy/cryptopulse-telegram-bot" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub: CryptoPulse Telegram Bot">GitHub ↗</a>
                     </div>
                 </div>
                 <p class="project-desc">
@@ -836,15 +851,14 @@
                 </div>
             </div>
 
-
             <div class="project-card">
                 <img src="img/folio.webp" alt="Бібліотека Folio: шість книжок і плеєр" class="project-shot" width="776" height="485" loading="lazy" decoding="async">
                 <div class="project-header">
                     <h4 class="project-title">Folio</h4>
                     <div class="project-actions">
-                        <a href="https://github.com/igor-zatochniy/tts-reader" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="Folio на GitHub">GitHub ↗</a>
-                        <a href="https://github.com/igor-zatochniy/tts-reader#local-rest-api" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="Документація локального API Folio">API Docs ↗</a>
-                        <a href="https://github.com/igor-zatochniy/tts-reader/releases/latest" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="Windows App: Folio">Windows App ↗</a>
+                        <a href="https://github.com/igor-zatochniy/tts-reader/releases/latest" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="Folio для Windows">Windows ↗</a>
+                        <a href="https://github.com/igor-zatochniy/tts-reader#local-rest-api" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="Документація API: Folio">API Docs ↗</a>
+                        <a href="https://github.com/igor-zatochniy/tts-reader" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub: Folio">GitHub ↗</a>
                     </div>
                 </div>
                 <p class="project-desc">
@@ -866,11 +880,14 @@
         <h3 class="skills-title">Technical SEO &amp; Automation</h3>
         <div class="skills-section">
             <div class="tags">
-                <span class="tag">Web Crawling</span>
+                <span class="tag tag-main">Web Crawling</span>
+                <span class="tag tag-main">Search Console API</span>
+                <span class="tag tag-main">GA4 Data API</span>
                 <span class="tag">Internal Link Analysis</span>
                 <span class="tag">Structured Data</span>
-                <span class="tag">Search Console API</span>
-                <span class="tag">GA4 Data API</span>
+                <span class="tag">JavaScript Rendering</span>
+                <span class="tag">Log File Analysis</span>
+                <span class="tag">Product Feeds</span>
                 <span class="tag">SEO Testing in CI</span>
             </div>
         </div>
@@ -878,21 +895,14 @@
         <h3 class="skills-title">Go Backend</h3>
         <div class="skills-section">
             <div class="tags">
-                <span class="tag" style="border-color: var(--accent-color);">Go</span>
-                <span class="tag" style="border-color: var(--accent-color);">PostgreSQL</span>
-                <span class="tag" style="border-color: var(--accent-color);">SQL</span>
-                <span class="tag" style="border-color: var(--accent-color);">REST APIs</span>
-                <span class="tag" style="border-color: var(--accent-color);">Docker</span>
-                <span class="tag" style="border-color: var(--accent-color);">Testing</span>
+                <span class="tag tag-main">Go</span>
+                <span class="tag tag-main">PostgreSQL</span>
+                <span class="tag tag-main">REST APIs</span>
+                <span class="tag">SQL</span>
+                <span class="tag">Docker</span>
+                <span class="tag">Testing</span>
                 <span class="tag">Concurrency</span>
-                <span class="tag">context.Context</span>
                 <span class="tag">net/http</span>
-            </div>
-        </div>
-
-        <h3 class="skills-title">Також використовую в проєктах</h3>
-        <div class="skills-section">
-            <div class="tags">
                 <span class="tag">RabbitMQ</span>
                 <span class="tag">Testcontainers</span>
                 <span class="tag">OpenAPI</span>
@@ -903,9 +913,9 @@
             </div>
         </div>
 
-        <div class="previous-experience" aria-label="Marketing Experience">
+        <div class="previous-experience">
             <strong>Marketing Experience:</strong>
-            <span>Product Thinking · Digital Marketing · SEO · Marketing Automation · CRM Marketing · PPC · SMM · Email Marketing</span>
+            <span>SEO · Digital Marketing · PPC · CRM Marketing · Email Marketing · Marketing Automation · SMM · Product Thinking</span>
         </div>
 
         <div class="links">
@@ -924,7 +934,7 @@
                 <span><span class="visually-hidden">Email: </span>igor.zatochniy@gmail.com</span>
             </a>
         </div>
-    </div>
+    </main>
 
 </body>
 </html>
