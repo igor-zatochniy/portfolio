@@ -305,6 +305,15 @@
             background-color: rgba(255, 255, 255, 0.05);
         }
 
+        .project-shot {
+            display: block;
+            width: calc(100% + 48px);
+            height: auto;
+            margin: -24px -24px 20px;
+            border-radius: 15px 15px 0 0;
+            border-bottom: 1px solid var(--glass-border);
+        }
+
         .project-header {
             display: flex;
             flex-direction: column;
@@ -592,6 +601,10 @@
                 border-color: #cccccc;
             }
 
+            .project-shot {
+                display: none;
+            }
+
             .link::after {
                 display: none !important;
             }
@@ -646,6 +659,7 @@
 
         <div class="projects-grid">
             <div class="project-card">
+                <img src="img/seo-auditor.webp" alt="Карта сайту в SEO Auditor: оцінка 88 зі 100, сторінки з помилками виділені кольором" class="project-shot" width="776" height="485" decoding="async">
                 <div class="project-header">
                     <h4 class="project-title">SEO Auditor</h4>
                     <div class="project-actions">
@@ -655,23 +669,24 @@
                     </div>
                 </div>
                 <p class="project-desc">
-                    Паралельний сервіс технічного SEO-аудиту на Go та PostgreSQL.
+                    Показує, що виправити на сайті першим: 50 технічних перевірок, оцінка зі 100 і план, у якому видно, скільки балів додасть кожна правка.
                     <br><br>
-                    Обробляє чергу URL через bounded worker pipeline, дотримується robots.txt і per-host limits, застосовує retry policies та SSRF-захист і зберігає структуровані результати аудиту.
+                    Обходить сторінки паралельно з урахуванням robots.txt і лімітів на хост, будує граф внутрішніх посилань, перевіряє сайт за розкладом. Працює як програма для Windows або в Docker.
                 </p>
                 <div class="project-tech">
                     <span class="tech-item">Go</span>
                     <span class="tech-item">PostgreSQL</span>
-                    <span class="tech-item">Docker</span>
+                    <span class="tech-item">Web Crawling</span>
                     <span class="tech-item">Worker Pool</span>
                     <span class="tech-item">Rate Limiting</span>
-                    <span class="tech-item">SSRF</span>
-                    <span class="tech-item">HTML Parsing</span>
+                    <span class="tech-item">SSRF Protection</span>
+                    <span class="tech-item">Docker</span>
                 </div>
             </div>
 
 
             <div class="project-card">
+                <img src="img/seo-revenue-tracker.webp" alt="Підсумок у SEO Revenue Tracker: дохід із Google за чотири тижні та розділ, де впали замовлення" class="project-shot" width="776" height="485" decoding="async">
                 <div class="project-header">
                     <h4 class="project-title">SEO Revenue Tracker</h4>
                     <div class="project-actions">
@@ -696,6 +711,7 @@
 
 
             <div class="project-card">
+                <img src="img/seo-release-guard.webp" alt="Звіт SEO Release Guard: реліз заблоковано через одну помилку canonical" class="project-shot" width="776" height="485" loading="lazy" decoding="async">
                 <div class="project-header">
                     <h4 class="project-title">SEO Release Guard</h4>
                     <div class="project-actions">
@@ -719,6 +735,7 @@
 
 
             <div class="project-card">
+                <img src="img/site-checker.webp" alt="Панель Site Checker: один сайт не відповідає 15 хвилин, решта працює" class="project-shot" width="776" height="485" loading="lazy" decoding="async">
                 <div class="project-header">
                     <h4 class="project-title">Site Checker</h4>
                     <div class="project-actions">
@@ -727,15 +744,16 @@
                     </div>
                 </div>
                 <p class="project-desc">
-                    Розподілений backend-сервіс моніторингу з REST API, плануванням через PostgreSQL і RabbitMQ-воркерами.
+                    Стежить за сайтами цілодобово: пише в Telegram, коли сайт не відкривається або закінчується сертифікат чи домен, і щомісяця готує PDF-звіт для кожного клієнта.
                     <br><br>
-                    Містить OpenAPI, історію перевірок, облік інцидентів, retry- та dead-letter-обробку, SSRF-захист, метрики Prometheus і розгортання в Kubernetes.
+                    Перед тривогою перевіряє сайт з інших країн, щоб не турбувати через збій мережі. Запускається однією програмою або розподілено: PostgreSQL, RabbitMQ, Kubernetes.
                 </p>
                 <div class="project-tech">
                     <span class="tech-item">Go</span>
                     <span class="tech-item">PostgreSQL</span>
                     <span class="tech-item">RabbitMQ</span>
                     <span class="tech-item">REST API</span>
+                    <span class="tech-item">Prometheus</span>
                     <span class="tech-item">Docker</span>
                     <span class="tech-item">Kubernetes</span>
                 </div>
@@ -743,30 +761,33 @@
 
 
             <div class="project-card">
+                <img src="img/cryptopulse.webp" alt="Картки CryptoPulse: BTC виріс на 5 %, ETH впав на 10 %" class="project-shot" width="776" height="485" loading="lazy" decoding="async">
                 <div class="project-header">
                     <h4 class="project-title">CryptoPulse Telegram Bot</h4>
                     <div class="project-actions">
                         <a href="https://github.com/igor-zatochniy/cryptopulse-telegram-bot" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="View CryptoPulse Telegram Bot on GitHub">GitHub ↗</a>
-                        <a href="https://t.me/btc_eth_usdt_bot" class="repo-link live-link" target="_blank" rel="noopener noreferrer" aria-label="Open the live CryptoPulse Telegram Bot">Live Bot ↗</a>
+                        <a href="https://t.me/btc_eth_usdt_bot?start=portfolio" class="repo-link live-link" target="_blank" rel="noopener noreferrer" aria-label="Open the live CryptoPulse Telegram Bot">Live Bot ↗</a>
                     </div>
                 </div>
                 <p class="project-desc">
-                    Telegram-сервіс для моніторингу цін на криптовалюти та надсилання сповіщень за розкладом.
+                    Пише в Telegram, коли BTC, ETH, SOL або BNB доходить до вибраної ціни. Повідомлення приходить приблизно за 1–2 секунди.
                     <br><br>
-                    Використовує PostgreSQL для зберігання стану підписників, автентифіковані Telegram webhooks, паралельні пули воркерів, метрики Prometheus і захищене Docker-середовище виконання.
+                    Ціни надходять потоком із Binance WebSocket. Алерти й черга відповідей зберігаються в PostgreSQL, тому перезапуск їх не скасовує. Картки з графіком бот малює сам, без зовнішніх сервісів.
                 </p>
                 <div class="project-tech">
                     <span class="tech-item">Go</span>
                     <span class="tech-item">PostgreSQL</span>
+                    <span class="tech-item">WebSocket</span>
                     <span class="tech-item">Telegram API</span>
-                    <span class="tech-item">Docker</span>
                     <span class="tech-item">Prometheus</span>
                     <span class="tech-item">Testcontainers</span>
+                    <span class="tech-item">Docker</span>
                 </div>
             </div>
 
 
             <div class="project-card">
+                <img src="img/folio.webp" alt="Бібліотека Folio: шість книжок і плеєр" class="project-shot" width="776" height="485" loading="lazy" decoding="async">
                 <div class="project-header">
                     <h4 class="project-title">Folio</h4>
                     <div class="project-actions">
@@ -776,9 +797,9 @@
                     </div>
                 </div>
                 <p class="project-desc">
-                    Folio читає книги й статті вголос без інтернету. Виберіть одну з шести вбудованих книг, відкрийте файл TXT чи Markdown або вставте текст.
+                    Читає книжки й статті вголос і підсвічує речення, яке звучить. Голосам Windows інтернет не потрібен.
                     <br><br>
-                    Слухайте в повноекранному плеєрі або стежте за підсвіченим реченням. Ставте закладки, налаштовуйте таймер сну й повертайтеся до останнього незавершеного фрагмента.
+                    Відкриває TXT і Markdown, пам’ятає місце, закладки та голос кожної книжки. Читає файл потоково, не завантажуючи його в пам’ять цілком, і має локальний REST API.
                 </p>
                 <div class="project-tech">
                     <span class="tech-item">Go</span>
