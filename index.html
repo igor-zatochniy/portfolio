@@ -314,6 +314,17 @@
             border-bottom: 1px solid var(--glass-border);
         }
 
+        .project-shot-link {
+            display: block;
+            margin: -24px -24px 20px;
+            border-radius: 15px 15px 0 0;
+        }
+
+        .project-shot-link .project-shot {
+            width: 100%;
+            margin: 0;
+        }
+
         .project-header {
             display: flex;
             flex-direction: column;
@@ -659,12 +670,12 @@
 
         <div class="projects-grid">
             <div class="project-card">
-                <img src="img/seo-auditor.webp" alt="Карта сайту в SEO Auditor: оцінка 88 зі 100, сторінки з помилками виділені кольором" class="project-shot" width="776" height="485" decoding="async">
+                <a href="seo-auditor/" class="project-shot-link" tabindex="-1" aria-label="Demo: SEO Auditor"><img src="img/seo-auditor.webp" alt="Карта сайту в SEO Auditor: оцінка 88 зі 100, сторінки з помилками виділені кольором" class="project-shot" width="776" height="485" decoding="async"></a>
                 <div class="project-header">
                     <h4 class="project-title">SEO Auditor</h4>
                     <div class="project-actions">
                         <a href="https://github.com/igor-zatochniy/seo-auditor" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="View SEO Auditor on GitHub">GitHub ↗</a>
-                        <a href="https://github.com/igor-zatochniy/seo-auditor/blob/main/docs/example-result.md" class="repo-link" target="_blank" rel="noopener noreferrer" aria-label="View the SEO Auditor sample report">Sample Report ↗</a>
+                        <a href="seo-auditor/" class="repo-link live-link" aria-label="Demo: SEO Auditor">Demo ↗</a>
                         <a href="https://t.me/seoauditor_ua_bot?start=portfolio" class="repo-link live-link" target="_blank" rel="noopener noreferrer" aria-label="Live Bot: SEO Auditor у Telegram">Live Bot ↗</a>
                     </div>
                 </div>
