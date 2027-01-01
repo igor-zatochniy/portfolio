@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="uk">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Переїзд сайту без втрат: SEO-перевірка до і після запуску</title>
+    <meta name="description" content="Новий дизайн, CMS або адреси? Порівнюю тестовий сайт із чинним до запуску, показую помилки для Google і перевіряю ще раз після. 11 000 грн за сайт до 300 адрес.">
+    <link rel="canonical" href="https://igor-zatochniy.github.io/portfolio/site-migration/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://igor-zatochniy.github.io/portfolio/site-migration/">
+    <meta property="og:locale" content="uk_UA">
+    <meta property="og:title" content="Переїзд сайту без втрат">
+    <meta property="og:description" content="Порівнюю тестовий сайт із чинним до запуску, показую помилки для Google і перевіряю ще раз після.">
+    <meta property="og:image" content="https://igor-zatochniy.github.io/portfolio/site-migration/preview.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Переїзд сайту без втрат: чотири адреси до запуску, на тестовому сайті та після запуску">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Переїзд сайту без втрат",
+      "serviceType": "SEO-перевірка сайту до і після запуску",
+      "description": "Порівняння тестового сайту з чинним до запуску, список правок і повторна перевірка після запуску.",
+      "url": "https://igor-zatochniy.github.io/portfolio/site-migration/",
+      "areaServed": "UA",
+      "provider": {
+        "@type": "Person",
+        "name": "Igor Zatochniy",
+        "url": "https://igor-zatochniy.github.io/portfolio/"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "11000",
+        "priceCurrency": "UAH",
+        "description": "Один сайт, до 300 адрес"
+      }
+    }
+    </script>
+
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 40'%3E%3Cpath fill='%23141826' d='M18 0 34 6v11q0 14-16 23Q2 31 2 17V6z'/%3E%3Cpath fill='%23fff' d='m7.6 17.4 3.2-3.2 5.1 5.1L26 9.1l3.1 3.2-13.2 13.4z'/%3E%3C/svg%3E">
+    <link rel="preload" href="../seo-auditor/fonts/plex-sans-cyrillic-600.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../seo-auditor/fonts/plex-sans-cyrillic-400.woff2" as="font" type="font/woff2" crossorigin>
+    <style>
+        /* IBM Plex: SIL Open Font License 1.1, ../seo-auditor/fonts/LICENSE.txt */
+        @font-face{font-family:"IBM Plex Sans";font-weight:400;font-display:swap;src:url(../seo-auditor/fonts/plex-sans-cyrillic-400.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+        @font-face{font-family:"IBM Plex Sans";font-weight:400;font-display:swap;src:url(../seo-auditor/fonts/plex-sans-latin-400.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-2027,U+202F-2044,U+20AC,U+2122,U+2190-2193,U+2212,U+FEFF,U+FFFD}
+        @font-face{font-family:"IBM Plex Sans";font-weight:600;font-display:swap;src:url(../seo-auditor/fonts/plex-sans-cyrillic-600.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+        @font-face{font-family:"IBM Plex Sans";font-weight:600;font-display:swap;src:url(../seo-auditor/fonts/plex-sans-latin-600.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-2027,U+202F-2044,U+20AC,U+2122,U+2190-2193,U+2212,U+FEFF,U+FFFD}
+
+        :root{color-scheme:light;--paper:#f5f6f8;--surface:#fff;--ink:#171a22;--soft:#4b5363;--line:#d9dee6;--bad:#b8293a;--bad-bg:#fdecec;--good:#00704f;--night:#141826;--mint:#70f1cc;--link:#1f4fc4}
+        *{box-sizing:border-box}
+        html{scroll-behavior:smooth}
+        body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.55 "IBM Plex Sans","Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+        .wrap{width:min(1120px,100% - 48px);margin-inline:auto}
+        h1,h2,h3,p,ol,ul,dl,dd,table{margin:0;padding:0}
+        a{color:var(--link);text-underline-offset:4px;text-decoration-thickness:1px}
+        a:hover{text-decoration-thickness:2px}
+        :focus-visible{outline:3px solid #2870ef;outline-offset:3px;border-radius:4px}
+
+        .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;padding-block:20px;font-size:16px}
+        .top a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink)}
+
+        .hero{padding-block:clamp(36px,6vw,76px) clamp(36px,5vw,60px);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px clamp(32px,6vw,88px);align-items:end}
+        h1{font-size:clamp(44px,7.2vw,88px);font-weight:600;line-height:.98;letter-spacing:-.04em;text-wrap:balance}
+        .lede p+p{margin-top:14px}
+        .lede{color:var(--soft)}
+        .actions{display:flex;flex-wrap:wrap;gap:12px}
+        .hero .actions{grid-column:1/-1;align-items:center;gap:14px 28px}
+        .button{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:10px 26px;border-radius:10px;background:var(--night);color:#fff;font-weight:600;text-decoration:none}
+        .button:hover{background:#26304b}
+        .cost{font-size:17px;color:var(--soft)}
+        .cost strong{color:var(--ink);font-weight:600}
+
+        .moves{background:var(--surface);border-block:1px solid var(--line);padding-block:clamp(28px,4vw,48px)}
+        table{width:100%;border-collapse:collapse;text-align:left;font-size:17px;line-height:1.4}
+        th,td{padding:17px 20px;vertical-align:top;font-weight:400}
+        thead th{padding-block:0 14px;color:var(--soft);font-size:16px}
+        tbody tr{border-top:1px solid var(--line)}
+        th:first-child{padding-left:0;width:31%}
+        tbody th{font-weight:600;overflow-wrap:anywhere}
+        tbody th span{display:block;font-weight:400;color:var(--soft);font-size:16px}
+        td.broken{background:var(--bad-bg);color:var(--bad);font-weight:600}
+        td.ok{color:var(--good)}
+        .caption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 40px;margin-top:22px;padding-top:20px;border-top:1px solid var(--line);font-size:16px;color:var(--soft)}
+        .caption p{max-width:36em}
+        .caption ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px 26px}
+
+        section.part{padding-block:clamp(44px,6.4vw,84px) 0}
+        h2{font-size:clamp(28px,3.4vw,40px);font-weight:600;line-height:1.12;letter-spacing:-.025em;text-wrap:balance}
+        .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.1fr);gap:24px clamp(32px,6vw,88px)}
+        .checks>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:4px 32px;padding-block:18px;border-top:1px solid var(--line)}
+        .checks dt,.faq h3,.steps h3{font-size:18px;font-weight:600;line-height:1.4}
+        .checks dd,.steps p,.faq p{color:var(--soft);text-wrap:pretty}
+        .steps{list-style:none;counter-reset:s}
+        .steps li{counter-increment:s;display:grid;grid-template-columns:52px minmax(0,1fr);padding-bottom:30px;position:relative}
+        .steps li::before{content:counter(s);width:32px;height:32px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:16px;font-weight:600;z-index:1;margin-top:-3px}
+        .steps li:not(:last-child)::after{content:"";position:absolute;left:15px;top:6px;bottom:-6px;width:2px;background:var(--line)}
+        .steps li:last-child{padding-bottom:0}
+        .steps p{max-width:34em}
+
+        .offer{margin-top:clamp(44px,6.4vw,84px);background:var(--night);color:#dfe4ef;border-radius:20px;padding:clamp(28px,5vw,60px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:36px clamp(32px,6vw,88px)}
+        .offer h2{color:#fff}
+        .price{margin-top:18px;font-size:clamp(46px,6.4vw,76px);font-weight:600;line-height:1;letter-spacing:-.04em;color:#fff;white-space:nowrap}
+        .offer .unit{margin-top:12px}
+        .offer .button{margin-top:28px;background:#fff;color:var(--night)}
+        .offer .button:hover{background:var(--mint)}
+        .offer ul{list-style:none;align-self:center}
+        .offer li{padding-block:13px;border-top:1px solid #353d54}
+        .offer li:first-child{border:0}
+        .offer li strong{display:block;font-weight:600;color:#fff}
+        .offer .more{grid-column:1/-1;font-size:16px;color:#b6bed0;padding-top:22px;border-top:1px solid #353d54}
+
+        .faq>div+div{margin-top:24px}
+        .faq p{max-width:36em}
+        .end{padding-block:clamp(44px,6.4vw,84px) 56px}
+        .end p{max-width:34em;margin:14px 0 24px;color:var(--soft)}
+        .end .mail{display:inline-flex;align-items:center;min-height:56px;padding-inline:10px;color:var(--ink);font-weight:600}
+        .end .about{max-width:none;margin:44px 0 0;padding-top:22px;border-top:1px solid var(--line);font-size:16px}
+
+        @media(max-width:820px){
+            body{font-size:17px}
+            .wrap{width:min(1120px,100% - 36px)}
+            .hero,.split,.offer{grid-template-columns:minmax(0,1fr)}
+            .checks>div{grid-template-columns:minmax(0,1fr)}
+            thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+            table,tbody,tr,th,td{display:block}
+            tbody tr{padding-block:18px}
+            tbody tr:first-child{border-top:0;padding-top:0}
+            tbody th,tbody th:first-child{width:auto;padding:0 0 10px}
+            td{display:grid;grid-template-columns:8.6em minmax(0,1fr);gap:12px;padding:8px 12px;margin-inline:-12px;border-radius:8px}
+            td::before{content:attr(data-when);color:var(--soft);font-weight:400}
+        }
+        @media(max-width:480px){.button{width:100%}.end .mail{padding-inline:0}}
+        @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+        @media print{body{background:#fff;font-size:11pt}.actions,.offer .button,.top a+a{display:none}.offer{background:#fff;color:#000;border:1px solid #999}.offer *{color:#000!important}tr,.offer,.steps li,.faq>div{break-inside:avoid}}
+    </style>
+</head>
+<body>
+    <header class="wrap top">
+        <a href="../">Igor Zatochniy, портфоліо</a>
+        <a href="https://github.com/igor-zatochniy/seo-release-guard" target="_blank" rel="noopener noreferrer">Програма на GitHub</a>
+    </header>
+
+    <main>
+        <div class="wrap hero">
+            <h1>Переїзд сайту без втрат</h1>
+            <div class="lede">
+                <p>Новий дизайн, інша CMS або нові адреси часто ламають те, завдяки чому сайт знаходять у Google. Я порівнюю тестовий сайт із чинним до запуску, показую помилки, а після запуску перевіряю ще раз.</p>
+                <p>Для студій, які здають новий сайт, і магазинів, які на нього переходять.</p>
+            </div>
+            <div class="actions">
+                <a class="button" href="https://t.me/zatochniy?text=%D0%92%D1%96%D1%82%D0%B0%D1%8E%21%20%D0%93%D0%BE%D1%82%D1%83%D1%94%D0%BC%D0%BE%20%D0%BF%D0%B5%D1%80%D0%B5%D1%97%D0%B7%D0%B4%20%D1%81%D0%B0%D0%B9%D1%82%D1%83." target="_blank" rel="noopener noreferrer">Написати в Telegram</a>
+                <p class="cost"><strong>11&nbsp;000&nbsp;грн</strong> за сайт до 300 адрес</p>
+            </div>
+        </div>
+
+        <div class="moves" id="example">
+            <div class="wrap">
+                <table aria-label="Що сталося з адресами під час переїзду, приклад">
+                    <thead><tr><th scope="col">Адреса</th><th scope="col">Чинний сайт</th><th scope="col">Тестовий сайт</th><th scope="col">Після запуску</th></tr></thead>
+                    <tbody>
+                        <tr><th scope="row">/chashky/<span>категорія</span></th><td data-when="Чинний сайт">Google може показувати</td><td data-when="Тестовий сайт" class="broken">Заборонена для показу через noindex</td><td data-when="Після запуску" class="ok">Google може показувати</td></tr>
+                        <tr><th scope="row">/vazy/…<span>дев’ять товарів</span></th><td data-when="Чинний сайт">Кожен товар має свою адресу в canonical</td><td data-when="Тестовий сайт" class="broken">Усі просять показувати категорію замість себе</td><td data-when="Після запуску" class="ok">Кожен товар має свою адресу в canonical</td></tr>
+                        <tr><th scope="row">/hlechyky/kvas/<span>і ще один товар</span></th><td data-when="Чинний сайт">Відкривається</td><td data-when="Тестовий сайт" class="broken">Загубився, помилка 404</td><td data-when="Після запуску" class="ok">Відкривається</td></tr>
+                        <tr><th scope="row">/dostavka-i-oplata/<span>стара адреса</span></th><td data-when="Чинний сайт">Відкривається</td><td data-when="Тестовий сайт" class="broken">Веде на головну</td><td data-when="Після запуску" class="ok">Веде на нову сторінку /dostavka/</td></tr>
+                    </tbody>
+                </table>
+                <div class="caption">
+                    <p>Магазин вигаданий, перевірка справжня: 50 адрес, 13 помилок і лише чотири причини. Такі звіти отримаєте й ви.</p>
+                    <ul>
+                        <li><a href="report-before.html">Звіт до запуску</a></li>
+                        <li><a href="report-after.html">Звіт після запуску</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <section class="wrap part split" aria-labelledby="checks">
+            <h2 id="checks">Що перевіряю</h2>
+            <dl class="checks">
+                <div><dt>Сторінка відкривається</dt><dd>Товар, який загубився під час перенесення, віддає помилку й випадає з пошуку.</dd></div>
+                <div><dt>Google може її показувати</dt><dd>На тестових сайтах ставлять noindex. Якщо він переїде разом із сайтом, сторінка зникне з видачі.</dd></div>
+                <div><dt>Сторінка не видає себе за іншу</dt><dd>Помилка в canonical просить Google показувати замість товару категорію або головну.</dd></div>
+                <div><dt>Сайт не закрито в robots.txt</dt><dd>Один забутий рядок забороняє Google заходити на весь сайт.</dd></div>
+                <div><dt>Старі адреси ведуть на свої нові</dt><dd>Якщо адреси змінюються, звіряю кожен редирект зі списку. Редирект усього на головну не рахується.</dd></div>
+            </dl>
+        </section>
+
+        <section class="wrap part split" aria-labelledby="steps">
+            <h2 id="steps">Як працюємо</h2>
+            <ol class="steps">
+                <li><div><h3>Складаю список адрес</h3><p>Беру головну, категорії, товари та інші сторінки з карти сайту. Надішлете з Search Console сторінки з найбільшим трафіком, і вони будуть у списку першими.</p></div></li>
+                <li><div><h3>Перевіряю тестовий сайт</h3><p>Ви отримуєте звіт і список правок для розробника. Після виправлень перевіряю ще двічі.</p></div></li>
+                <li><div><h3>Перевіряю сайт після запуску</h3><p>Той самий список адрес і новий звіт. Видно, що переїхало як слід, а що треба виправити одразу.</p></div></li>
+            </ol>
+        </section>
+
+        <section class="wrap" aria-labelledby="price">
+            <div class="offer">
+                <div>
+                    <h2 id="price">Скільки коштує</h2>
+                    <p class="price">11&nbsp;000&nbsp;грн</p>
+                    <p class="unit">за один сайт, до 300 адрес</p>
+                    <a class="button" href="https://t.me/zatochniy?text=%D0%92%D1%96%D1%82%D0%B0%D1%8E%21%20%D0%93%D0%BE%D1%82%D1%83%D1%94%D0%BC%D0%BE%20%D0%BF%D0%B5%D1%80%D0%B5%D1%97%D0%B7%D0%B4%20%D1%81%D0%B0%D0%B9%D1%82%D1%83." target="_blank" rel="noopener noreferrer">Написати в Telegram</a>
+                </div>
+                <ul>
+                    <li><strong>Звіт до запуску</strong>Файл, який відкривається в браузері. Його можна переслати клієнту або розробнику.</li>
+                    <li><strong>Список правок українською</strong>Що зламано, на яких адресах і як має бути.</li>
+                    <li><strong>Дві повторні перевірки</strong>Після того, як розробник внесе правки.</li>
+                    <li><strong>Звіт після запуску</strong>Порівняння нового сайту зі старим за тим самим списком.</li>
+                </ul>
+                <p class="more">Більше адрес, кілька мов або доменів? Назву ціну до початку роботи. Самі звіти англійською.</p>
+            </div>
+        </section>
+
+        <section class="wrap part split" aria-labelledby="faq">
+            <h2 id="faq">Запитання</h2>
+            <div class="faq">
+                <div><h3>Чи потрібен доступ до сайту?</h3><p>Ні, досить двох адрес: чинного сайту й тестового. Якщо тестовий закрито паролем, потрібен тимчасовий логін.</p></div>
+                <div><h3>Тестовий сайт закрито від Google. Це завадить?</h3><p>Ні, так і має бути. Звіт позначає це окремо, а сторінки перевіряє як звичайно. Після запуску дивлюся, чи сайт відкрили.</p></div>
+                <div><h3>Ви гарантуєте позиції?</h3><p>Ні. Вони залежать і від текстів, посилань та конкурентів. Я перевіряю, щоб запуск не зламав технічну частину на адресах зі списку.</p></div>
+                <div><h3>Хто виправляє помилки?</h3><p>Ваш розробник або студія. Я пояснюю, що саме змінити, і перевіряю результат.</p></div>
+                <div><h3>Коли звертатися?</h3><p>Коли тестовий сайт уже відкривається, а до запуску ще є час на правки. Терміни узгодимо до початку роботи.</p></div>
+            </div>
+        </section>
+
+        <section class="wrap end" aria-labelledby="contact">
+            <h2 id="contact">Розкажіть, що змінюється</h2>
+            <p>Надішліть адресу чинного сайту й напишіть, що буде новим: дизайн, CMS, адреси чи домен.</p>
+            <div class="actions">
+                <a class="button" href="https://t.me/zatochniy?text=%D0%92%D1%96%D1%82%D0%B0%D1%8E%21%20%D0%93%D0%BE%D1%82%D1%83%D1%94%D0%BC%D0%BE%20%D0%BF%D0%B5%D1%80%D0%B5%D1%97%D0%B7%D0%B4%20%D1%81%D0%B0%D0%B9%D1%82%D1%83." target="_blank" rel="noopener noreferrer">Написати в Telegram</a>
+                <a class="mail" href="mailto:igor.zatochniy@gmail.com?subject=%D0%9F%D0%B5%D1%80%D0%B5%D1%97%D0%B7%D0%B4%20%D1%81%D0%B0%D0%B9%D1%82%D1%83">igor.zatochniy@gmail.com</a>
+            </div>
+            <p class="about">Мене звати Igor Zatochniy, я 10 років у SEO та цифровому маркетингу. Перевіряю сам. Програму для перевірки теж написав я, її код <a href="https://github.com/igor-zatochniy/seo-release-guard" target="_blank" rel="noopener noreferrer">відкритий на GitHub</a>.</p>
+        </section>
+    </main>
+</body>
+</html>

@@ -320,6 +320,38 @@
             margin: 0;
         }
 
+        .service-card {
+            width: 100%;
+            margin-bottom: 2.5rem;
+            border-color: rgba(0, 173, 216, 0.45);
+            gap: 20px;
+        }
+
+        .service-card .project-title {
+            margin-bottom: 8px;
+        }
+
+        .service-card .project-desc {
+            margin-bottom: 0;
+        }
+
+        .service-offer {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 14px 24px;
+        }
+
+        .service-offer p {
+            color: #bbbbbb;
+        }
+
+        .service-offer strong {
+            color: #ffffff;
+            font-size: 1.25rem;
+        }
+
         .project-header {
             display: flex;
             flex-direction: column;
@@ -545,6 +577,7 @@
 
             h1,
             .project-title,
+            .service-offer strong,
             .previous-experience strong {
                 color: #111111 !important;
             }
@@ -640,6 +673,8 @@
             .tags { justify-content: center; }
             .previous-experience { text-align: center; }
             .project-header { align-items: center; }
+            .service-offer { justify-content: center; }
+            .service-offer .hero-button { flex: 1 1 100%; }
             .project-actions { justify-content: center; }
             .project-tech { justify-content: center; }
         }
@@ -671,6 +706,21 @@
             <a href="https://t.me/zatochniy" class="hero-button hero-button-primary" target="_blank" rel="noopener noreferrer">Telegram</a>
             <a href="https://github.com/igor-zatochniy" class="hero-button hero-button-secondary" target="_blank" rel="noopener noreferrer">GitHub</a>
             <a href="mailto:igor.zatochniy@gmail.com" class="hero-button hero-button-secondary">Email</a>
+        </div>
+
+        <h3 class="skills-title projects-title">Послуга</h3>
+
+        <div class="project-card service-card" id="site-migration">
+            <div>
+                <h4 class="project-title">Переїзд сайту без втрат</h4>
+                <p class="project-desc">
+                    Міняєте дизайн, CMS або адреси? До запуску порівняю тестовий сайт із чинним і покажу, що заважатиме Google. Після запуску перевірю ще раз. Для студій і магазинів.
+                </p>
+            </div>
+            <div class="service-offer">
+                <p><strong>11&nbsp;000&nbsp;грн</strong> за сайт до 300 адрес</p>
+                <a href="site-migration/" class="hero-button hero-button-primary">Що входить</a>
+            </div>
         </div>
 
         <h3 class="skills-title projects-title">Проєкти для SEO та e-commerce</h3>
@@ -741,6 +791,8 @@
                     Не пускає в реліз зміни, які зламають SEO. Порівнює preview із production за правилами в YAML: canonical, hreflang, редиректи, розмітку товарів. Працює в GitHub Actions.
                     <br><br>
                     У демо команда виправила 7 із 8 помилок canonical. Guard зупиняє реліз і показує, який варіант товару досі посилається сам на себе.
+                    <br><br>
+                    <a href="site-migration/">Послуга «Переїзд сайту без втрат» →</a>
                 </p>
                 <div class="project-tech">
                     <span class="tech-item">Go</span>
