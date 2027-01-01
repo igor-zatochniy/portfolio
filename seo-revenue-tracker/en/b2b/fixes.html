@@ -39,8 +39,9 @@
 <header class="head">
 <div><h1>Fixes</h1>
 <p class="muted">Audit of 28 Dec 2026, score 93.7</p></div>
+<div class="actions"><a class="button" href="../b2b/report.html">Client report</a></div>
 </header>
-<div class="bleed tips"><svg class="strip" width="100%" height="190" role="group" aria-label="Fixes"><a href="#slow_response" tabindex="-1" class="piece s0 broad" aria-label="The server answers slowly: 3.29 points" data-name="The server answers slowly" data-text="3.29 points" data-lines=""><svg x="0.00%" width="41.62%" height="190"><rect class="light" width="100%" height="190"/><g class="words"><text class="worth" x="14" y="16" dy=".9em">3.29</text><text class="name" x="14" y="128">The server answers slowly</text></g></svg></a><a href="#canonical_conflict" tabindex="-1" class="piece s1 broad" aria-label="HTML and the HTTP header have different canonicals: 3.16 points" data-name="HTML and the HTTP header have different canonicals" data-text="3.16 points" data-lines=""><svg x="41.62%" width="39.94%" height="190"><rect class="light" width="100%" height="190"/><g class="words"><text class="worth" x="14" y="16" dy=".9em">3.16</text><text class="name" x="14" y="128">HTML and the HTTP header have different canonicals</text></g></svg></a><a href="#security_headers" tabindex="-1" class="piece s2" aria-label="No security headers: 1.20 points" data-name="No security headers" data-text="1.20 points" data-lines=""><svg x="81.57%" width="15.17%" height="190"><rect class="light" width="100%" height="190"/><g class="words"><text class="worth" x="14" y="16" dy=".9em">1.20</text></g></svg></a><a href="#description_missing" tabindex="-1" class="piece s3 slim" aria-label="No meta description: 0.13 points" data-name="No meta description" data-text="0.13 points" data-lines=""><svg x="96.74%" width="1.63%" height="190"><rect class="light" width="100%" height="190"/></svg></a><a href="#title_duplicate" tabindex="-1" class="piece s4 slim" aria-label="The same title on several pages: 0.13 points" data-name="The same title on several pages" data-text="0.13 points" data-lines=""><svg x="98.37%" width="1.63%" height="190"><rect class="light" width="100%" height="190"/></svg></a></svg></div>
+<div class="bleed tips"><svg class="strip" width="100%" height="190" role="group" aria-label="Fixes"><a href="#slow_response" tabindex="-1" class="piece s0 broad" aria-label="The server answers slowly: 3.29 points" data-name="The server answers slowly" data-text="3.29 points" data-lines=""><svg x="0.00%" width="49.07%" height="190"><rect class="light" width="100%" height="190"/><g class="words"><text class="worth" x="14" y="16" dy=".9em">3.29</text><text class="name" x="14" y="128">The server answers slowly</text></g></svg></a><a href="#canonical_conflict" tabindex="-1" class="piece s1 broad" aria-label="HTML and the HTTP header have different canonicals: 3.16 points" data-name="HTML and the HTTP header have different canonicals" data-text="3.16 points" data-lines=""><svg x="49.07%" width="47.09%" height="190"><rect class="light" width="100%" height="190"/><g class="words"><text class="worth" x="14" y="16" dy=".9em">3.16</text><text class="name" x="14" y="128">HTML and the HTTP header have different canonicals</text></g></svg></a><a href="#description_missing" tabindex="-1" class="piece s2 slim" aria-label="No meta description: 0.13 points" data-name="No meta description" data-text="0.13 points" data-lines=""><svg x="96.16%" width="1.92%" height="190"><rect class="light" width="100%" height="190"/></svg></a><a href="#title_duplicate" tabindex="-1" class="piece s3 slim" aria-label="The same title on several pages: 0.13 points" data-name="The same title on several pages" data-text="0.13 points" data-lines=""><svg x="98.08%" width="1.92%" height="190"><rect class="light" width="100%" height="190"/></svg></a></svg></div>
 <p class="muted wide-text">The order goes by the weight of a problem in SEO Auditor times the share of value on its pages. The money is what these pages bring in a month. It is not a promise of what a fix adds.</p>
 <nav class="switch" data-swap="main" aria-label="Fixes"><a href="../b2b/fixes.html" aria-current="true">By money</a><a href="../b2b/fixes-by-pages.html">By share of pages</a></nav>
 <div class="fixes">
@@ -52,6 +53,7 @@
 <span class="points"><strong>3.29 points</strong><small>weight 5 × 66% of the value</small><svg width="100%" height="4" aria-hidden="true"><rect class="track" width="100%" height="4"/><rect class="fill" width="100.00%" height="4"/></svg></span>
 </summary>
 <div class="inside">
+<p>The page waits for the server before anything else starts to load.</p><p>Turn on a cache of pages and check slow queries to the database and the hosting.</p>
 <h3>The most valuable of these pages</h3>
 <table class="affected"><tbody><tr><th scope="row"><a href="../b2b/pages/507.html">/erp/</a></th><td class="num">$11,136</td><td class="num muted">12,040 clicks</td></tr></tbody></table>
 <p class="muted"></p>
@@ -65,30 +67,21 @@
 <span class="points"><strong>3.16 points</strong><small>weight 10 × 32% of the value</small><svg width="100%" height="4" aria-hidden="true"><rect class="track" width="100%" height="4"/><rect class="fill" width="95.97%" height="4"/></svg></span>
 </summary>
 <div class="inside">
+<p>Two different addresses contradict each other, and Google may ignore both.</p><p>Leave one canonical, either in HTML or in the header.</p>
 <h3>The most valuable of these pages</h3>
 <table class="affected"><tbody><tr><th scope="row"><a href="../b2b/pages/508.html">/crm/</a></th><td class="num">$5,343</td><td class="num muted">6,260 clicks</td></tr></tbody></table>
 <p class="muted"></p>
 </div>
 </details>
-<details class="fix" id="security_headers">
-<summary>
-<span class="place">3</span>
-<span class="what"><strong>No security headers</strong><small>low · no. 2 by share of pages</small></span>
-<span class="worth"><span class="muted">the whole site</span></span>
-<span class="points"><strong>1.20 points</strong><small>the whole site</small><svg width="100%" height="4" aria-hidden="true"><rect class="track" width="100%" height="4"/><rect class="fill" width="36.46%" height="4"/></svg></span>
-</summary>
-<div class="inside">
-<p class="muted">SEO Auditor counts this over the whole site</p>
-</div>
-</details>
 <details class="fix" id="description_missing">
 <summary>
-<span class="place">4</span>
+<span class="place">3</span>
 <span class="what"><strong>No meta description</strong><small>medium · no. 1 by share of pages</small></span>
 <span class="worth"><strong>$436</strong><small>a month on 1 page</small></span>
 <span class="points"><strong>0.13 points</strong><small>weight 5 × 2.6% of the value</small><svg width="100%" height="4" aria-hidden="true"><rect class="track" width="100%" height="4"/><rect class="fill" width="3.91%" height="4"/></svg></span>
 </summary>
 <div class="inside">
+<p>Google makes one up from the text, and it does not always invite a click.</p><p>Write a description: what the page is about and why to open it.</p>
 <h3>The most valuable of these pages</h3>
 <table class="affected"><tbody><tr><th scope="row"><a href="../b2b/pages/509.html">/blog/</a></th><td class="num">$436</td><td class="num muted">75,900 clicks</td></tr></tbody></table>
 <p class="muted"></p>
@@ -96,18 +89,25 @@
 </details>
 <details class="fix" id="title_duplicate">
 <summary>
-<span class="place">5</span>
+<span class="place">4</span>
 <span class="what"><strong>The same title on several pages</strong><small>medium · no. 3 by share of pages</small></span>
 <span class="worth"><strong>$436</strong><small>a month on 1 page</small></span>
 <span class="points"><strong>0.13 points</strong><small>weight 5 × 2.6% of the value</small><svg width="100%" height="4" aria-hidden="true"><rect class="track" width="100%" height="4"/><rect class="fill" width="3.91%" height="4"/></svg></span>
 </summary>
 <div class="inside">
+<p>With the same titles, it is harder for Google to choose which page to show.</p><p>Give every page its own title.</p>
 <h3>The most valuable of these pages</h3>
 <table class="affected"><tbody><tr><th scope="row"><a href="../b2b/pages/509.html">/blog/</a></th><td class="num">$436</td><td class="num muted">75,900 clicks</td></tr></tbody></table>
 <p class="muted"></p>
 </div>
 </details>
 </div>
+<section>
+<h2>Not about revenue</h2><p class="muted">Google does not rank pages by this directly, so it has no place in the order by money. It is still worth fixing.</p>
+<div class="fixes aside">
+<details class="fix" id="security_headers"><summary><span class="what"><strong>No security headers</strong><small>low · no. 2 by share of pages</small></span></summary><div class="inside"><p>They protect visitors from tampered pages. They do not affect positions directly.</p><p>Add HSTS, CSP, nosniff, and Referrer-Policy on the server or the CDN.</p></div></details>
+</div>
+</section>
 </main>
 <footer class="own-site">
 <div><h2>Count your own site</h2><p>The program runs on your computer and only reads the data of Search Console and GA4.</p></div>
