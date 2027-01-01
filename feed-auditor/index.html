@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="uk">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="canonical" href="https://igor-zatochniy.github.io/portfolio/feed-auditor/">
+    <meta name="description" content="У 7 із 25 фасувань на Shopify розмітка показувала дві ціни. Як Feed Auditor виявив розбіжність і що виправити в картці товару.">
+    <title>Реальний магазин: дві ціни в одній розмітці · E-commerce Feed Auditor</title>
+    <style>
+        *{box-sizing:border-box}
+        :root{color-scheme:dark;--accent-color:#00add8;--text-color:#e0e0e0;--glass-border:rgba(255,255,255,.12)}
+        body{margin:0;background:radial-gradient(ellipse at 60% 20%,#181a1d,#050505 80%);font:16px/1.6 Inter,"Segoe UI",sans-serif;color:var(--text-color);min-height:100vh}
+        main{width:min(1120px,93%);margin:auto;padding:30px 0}
+        a{color:#51cfee;text-decoration-thickness:1px;text-underline-offset:4px}
+        a:hover,a:focus-visible{color:#fff}
+        p,h1,figure{margin:0}
+        .auditor-case{grid-column:1/-1;background:rgba(255,255,255,.03);border:1px solid var(--glass-border);border-radius:16px;padding:clamp(20px,4vw,48px)}
+        .auditor-case header,.auditor-case footer{display:flex;flex-flow:row wrap;gap:12px;align-items:center;justify-content:space-between;color:#acb3bc;font-size:14px}
+        .auditor-case header{border-bottom:1px solid var(--glass-border);padding-bottom:18px}
+        .auditor-case header a{text-decoration:none}
+        .auditor-case header a:hover,.auditor-case header a:focus-visible{text-decoration:underline}
+        .auditor-case header strong{color:#fff;font-size:17px}
+        .auditor-case .platform{font:14px/1.4 Consolas,monospace;color:#44c7ec}
+        .auditor-case .body{display:grid;grid-template-columns:1.04fr 1fr;gap:clamp(22px,4vw,50px);padding:30px 0}
+        .auditor-case h1{font-size:clamp(33px,3.8vw,48px);font-weight:620;letter-spacing:-.043em;line-height:1.09;color:white;margin:10px 0 20px;text-wrap:balance}
+        .auditor-case .body p{color:#c1c6cc}
+        .auditor-case .body p strong{color:#f7f9fa;font-weight:650;white-space:nowrap}
+        .auditor-case img{border-radius:12px;display:block;width:100%;height:auto}
+        .auditor-case figure{max-width:640px;align-self:center}
+        .auditor-case figcaption{font-size:13px;line-height:1.5;color:#abb4bd;margin-top:12px}
+        .auditor-case footer{padding-top:18px;border-top:1px solid var(--glass-border)}
+        .auditor-case time{color:#d7e2e7}
+        @media(max-width:850px){.auditor-case .body{grid-template-columns:1fr}.auditor-case figure{margin:auto}.auditor-case header,.auditor-case footer{gap:4px 14px}.auditor-case h1{max-width:17ch}.auditor-case{padding:clamp(15px,4vw,32px)}}
+        @media(max-width:460px){main{width:95%;padding:18px 0}.auditor-case .body{padding:22px 0}.auditor-case h1{font-size:32px}.auditor-case .body p{font-size:15px}}
+    </style>
+</head>
+<body>
+    <main>
+        <article class="auditor-case" aria-labelledby="audit-title">
+            <header>
+                <a href="../#feed-auditor" aria-label="До проєкту E-commerce Feed Auditor у портфоліо">← <strong>E-commerce Feed Auditor</strong></a>
+                <span class="platform">Shopify · США · JSON-LD</span>
+            </header>
+            <div class="body">
+                <div>
+                    <h1 id="audit-title">Реальний магазин: дві ціни в одній розмітці</h1>
+                    <p>Перевірив <strong>25 фасувань</strong> у магазині чаю й добавок із США. У <strong>7</strong> з них розмітка показує дві різні ціни. Кава на 120 порцій коштує <strong>99,99 $</strong> в одному блоці й <strong>44,99 $</strong> в іншому. Менша сума — це ціна упаковки на 40 порцій.</p>
+                    <p style="margin-top:18px">Через таку помилку <a href="https://support.google.com/merchants/answer/12159029" target="_blank" rel="noopener noreferrer">Google може відхилити товар</a>, навіть якщо покупець бачить правильну ціну. <strong>Як виправити:</strong> виводити в обох блоках ціну вибраного фасування.</p>
+                </div>
+                <figure>
+                    <a href="case-price-conflict.png" download="case-price-conflict.png" aria-label="Завантажити знімок картки товару">
+                        <img src="case-price-conflict.png" width="864" height="740" alt="Feed Auditor знайшов дві ціни одного варіанта: 44,99 USD і 99,99 USD">
+                    </a>
+                    <figcaption>Звіт Feed Auditor 1.6.0 за знятими даними розмітки</figcaption>
+                </figure>
+            </div>
+            <footer><span>Магазин обмежує автоматичні запити. Тому дані розмітки знято в браузері <time datetime="2027-01-01">1 січня 2027 року</time> й перевірено у Feed Auditor. Це самостійний аудит, не замовлення магазину.</span></footer>
+        </article>
+    </main>
+</body>
+</html>
