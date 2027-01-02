@@ -6,6 +6,9 @@
     <title>Переїзд сайту без втрат: SEO-перевірка до і після запуску</title>
     <meta name="description" content="Новий дизайн, CMS або адреси? Порівнюю тестовий сайт із чинним до запуску, показую помилки для Google і перевіряю ще раз після. 11 000 грн за сайт до 300 адрес.">
     <link rel="canonical" href="https://igor-zatochniy.github.io/portfolio/site-migration/">
+    <link rel="alternate" hreflang="uk" href="https://igor-zatochniy.github.io/portfolio/site-migration/">
+    <link rel="alternate" hreflang="en" href="https://igor-zatochniy.github.io/portfolio/site-migration/en/">
+    <link rel="alternate" hreflang="x-default" href="https://igor-zatochniy.github.io/portfolio/site-migration/en/">
 
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://igor-zatochniy.github.io/portfolio/site-migration/">
@@ -62,6 +65,7 @@
         :focus-visible{outline:3px solid #2870ef;outline-offset:3px;border-radius:4px}
 
         .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;padding-block:20px;font-size:16px}
+        .top nav{display:flex;flex-wrap:wrap;gap:4px 28px}
         .top a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink)}
 
         .hero{padding-block:clamp(36px,6vw,76px) clamp(36px,5vw,60px);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px clamp(32px,6vw,88px);align-items:end}
@@ -136,13 +140,13 @@
         }
         @media(max-width:480px){.button{width:100%}.end .mail{padding-inline:0}}
         @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-        @media print{body{background:#fff;font-size:11pt}.actions,.offer .button,.top a+a{display:none}.offer{background:#fff;color:#000;border:1px solid #999}.offer *{color:#000!important}tr,.offer,.steps li,.faq>div{break-inside:avoid}}
+        @media print{body{background:#fff;font-size:11pt}.actions,.offer .button,.top nav{display:none}.offer{background:#fff;color:#000;border:1px solid #999}.offer *{color:#000!important}tr,.offer,.steps li,.faq>div{break-inside:avoid}}
     </style>
 </head>
 <body>
     <header class="wrap top">
         <a href="../">Igor Zatochniy, портфоліо</a>
-        <a href="https://github.com/igor-zatochniy/seo-release-guard" target="_blank" rel="noopener noreferrer">Програма на GitHub</a>
+        <nav aria-label="Посилання"><a href="en/" hreflang="en" lang="en">In English</a><a href="https://github.com/igor-zatochniy/seo-release-guard" target="_blank" rel="noopener noreferrer">Програма на GitHub</a></nav>
     </header>
 
     <main>
@@ -170,7 +174,7 @@
                     </tbody>
                 </table>
                 <div class="caption">
-                    <p>Магазин вигаданий, перевірка справжня: 50 адрес, 13 помилок і лише чотири причини. Такі звіти отримаєте й ви.</p>
+                    <p>Магазин вигаданий, перевірка справжня: 56 адрес, 14 помилок і лише п’ять причин. Такі звіти отримаєте й ви.</p>
                     <ul>
                         <li><a href="report-before.html">Звіт до запуску</a></li>
                         <li><a href="report-after.html">Звіт після запуску</a></li>
@@ -186,14 +190,14 @@
                 <div><dt>Google може її показувати</dt><dd>На тестових сайтах ставлять noindex. Якщо він переїде разом із сайтом, сторінка зникне з видачі.</dd></div>
                 <div><dt>Сторінка не видає себе за іншу</dt><dd>Помилка в canonical просить Google показувати замість товару категорію або головну.</dd></div>
                 <div><dt>Сайт не закрито в robots.txt</dt><dd>Один забутий рядок забороняє Google заходити на весь сайт.</dd></div>
-                <div><dt>Старі адреси ведуть на свої нові</dt><dd>Якщо адреси змінюються, звіряю кожен редирект зі списку. Редирект усього на головну не рахується.</dd></div>
+                <div><dt>Старі адреси ведуть на свої нові</dt><dd>Перевіряю кожен рядок вашої таблиці редиректів. У самій таблиці шукаю петлі, ланцюжки й забуті сторінки.</dd></div>
             </dl>
         </section>
 
         <section class="wrap part split" aria-labelledby="steps">
             <h2 id="steps">Як працюємо</h2>
             <ol class="steps">
-                <li><div><h3>Складаю список адрес</h3><p>Беру головну, категорії, товари та інші сторінки з карти сайту. Надішлете з Search Console сторінки з найбільшим трафіком, і вони будуть у списку першими.</p></div></li>
+                <li><div><h3>Складаю список адрес</h3><p>Беру головну, категорії, товари та інші сторінки з карти сайту. Якщо адреси змінюються, надішліть таблицю «стара адреса, нова адреса», вона увійде до списку повністю. Сторінки з найбільшим трафіком із Search Console поставлю першими.</p></div></li>
                 <li><div><h3>Перевіряю тестовий сайт</h3><p>Ви отримуєте звіт і список правок для розробника. Після виправлень перевіряю ще двічі.</p></div></li>
                 <li><div><h3>Перевіряю сайт після запуску</h3><p>Той самий список адрес і новий звіт. Видно, що переїхало як слід, а що треба виправити одразу.</p></div></li>
             </ol>
@@ -208,12 +212,12 @@
                     <a class="button" href="https://t.me/zatochniy?text=%D0%92%D1%96%D1%82%D0%B0%D1%8E%21%20%D0%93%D0%BE%D1%82%D1%83%D1%94%D0%BC%D0%BE%20%D0%BF%D0%B5%D1%80%D0%B5%D1%97%D0%B7%D0%B4%20%D1%81%D0%B0%D0%B9%D1%82%D1%83." target="_blank" rel="noopener noreferrer">Написати в Telegram</a>
                 </div>
                 <ul>
-                    <li><strong>Звіт до запуску</strong>Файл, який відкривається в браузері. Його можна переслати клієнту або розробнику.</li>
-                    <li><strong>Список правок українською</strong>Що зламано, на яких адресах і як має бути.</li>
+                    <li><strong>Звіт до запуску</strong>Українською або англійською. Відкривається в браузері, його можна переслати клієнту чи розробнику.</li>
+                    <li><strong>Список правок</strong>Що зламано, на яких адресах і як має бути. Він є у звіті та окремим текстом, щоб поставити задачу.</li>
                     <li><strong>Дві повторні перевірки</strong>Після того, як розробник внесе правки.</li>
                     <li><strong>Звіт після запуску</strong>Порівняння нового сайту зі старим за тим самим списком.</li>
                 </ul>
-                <p class="more">Більше адрес, кілька мов або доменів? Назву ціну до початку роботи. Самі звіти англійською.</p>
+                <p class="more">Більше адрес, кілька мов або доменів? Назву ціну до початку роботи.</p>
             </div>
         </section>
 
