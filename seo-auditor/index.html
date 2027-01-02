@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>SEO Auditor: спробуйте на прикладі</title>
-    <meta name="description" content="Живий приклад SEO Auditor: карта сайту з 98 сторінок, оцінка зі 100 і план правок. Увімкніть правку й побачите, скільки балів вона додасть.">
+    <meta name="description" content="Живий приклад SEO Auditor: карта сайту з 98 сторінок, оцінка зі 100, план правок і AI-видимість: які боти ChatGPT, Perplexity та Google можуть читати сайт.">
     <link rel="canonical" href="https://igor-zatochniy.github.io/portfolio/seo-auditor/">
 
     <meta property="og:type" content="website">
@@ -46,8 +46,37 @@
                 <a class="button" href="https://github.com/igor-zatochniy/seo-auditor/releases/latest" target="_blank" rel="noopener noreferrer">Програма для Windows</a>
             </div>
             <p class="note">Без реєстрації. Дані на цій сторінці вигадані.</p>
+            <p class="note more"><a href="https://github.com/igor-zatochniy/seo-auditor/blob/main/docs/sample-report.pdf" target="_blank" rel="noopener noreferrer">Приклад звіту для клієнта, PDF</a><a href="#ai">AI-видимість ↓</a></p>
         </div>
     </main>
+
+    <section class="ai" id="ai" aria-labelledby="ai-title">
+        <div class="ai-intro">
+            <h2 id="ai-title">Чи знайде сайт AI-пошук?</h2>
+            <p>ChatGPT, Perplexity та Google AI посилаються лише на сторінки, які можуть прочитати. SEO Auditor показує, кого з ботів пускає robots.txt, яка сторінка відповідає на запит і чого їй бракує.</p>
+        </div>
+        <div class="ai-panels">
+            <div class="ai-panel">
+                <h3>Доступ пошукових ботів</h3>
+                <ul>
+                    <li class="good"><span><b>Googlebot</b>Google і AI Overviews</span><em>усі сторінки</em></li>
+                    <li class="good"><span><b>Claude-SearchBot</b>пошук у Claude</span><em>усі сторінки</em></li>
+                    <li class="some"><span><b>OAI-SearchBot</b>пошук у ChatGPT</span><em>закрито блог</em></li>
+                    <li class="bad"><span><b>PerplexityBot</b>пошук у Perplexity</span><em>закрито весь сайт</em></li>
+                </ul>
+            </div>
+            <div class="ai-panel">
+                <h3>Сторінки для запитів</h3>
+                <ul>
+                    <li class="good"><span><b>нічник для дитини</b>/blog/nichnyk-dlia-dytyny</span><em>відповідає</em></li>
+                    <li class="good"><span><b>купити люстру з доставкою</b>/liustry</span><em>відповідає</em></li>
+                    <li class="some"><span><b>настільна лампа для навчання школяра</b>/blog/nastilna-lampa-dlia-navchannia</span><em>немає слова «школяра»</em></li>
+                    <li class="bad"><span><b>розумне світло для дому з телефону</b>жодної сторінки на цю тему</span><em>потрібна сторінка</em></li>
+                </ul>
+            </div>
+        </div>
+        <p class="note">Це готовність сторінок, а не обіцянка цитування. Згадки й цитати програма рахує лише з імпортованих спостережень, а візити AI-ботів бере з журналів сервера.</p>
+    </section>
 </div>
 </body>
 </html>
