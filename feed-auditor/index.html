@@ -4,7 +4,20 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="canonical" href="https://igor-zatochniy.github.io/portfolio/feed-auditor/">
+    <link rel="alternate" hreflang="uk" href="https://igor-zatochniy.github.io/portfolio/feed-auditor/">
+    <link rel="alternate" hreflang="en" href="https://igor-zatochniy.github.io/portfolio/feed-auditor/en/">
+    <link rel="alternate" hreflang="x-default" href="https://igor-zatochniy.github.io/portfolio/feed-auditor/en/">
     <meta name="description" content="У 7 із 25 фасувань на Shopify розмітка показувала дві ціни. Як Feed Auditor виявив розбіжність і що виправити в картці товару.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://igor-zatochniy.github.io/portfolio/feed-auditor/">
+    <meta property="og:locale" content="uk_UA">
+    <meta property="og:title" content="Реальний магазин: дві ціни в одній розмітці">
+    <meta property="og:description" content="У 7 із 25 фасувань на Shopify розмітка показувала дві ціни. Як Feed Auditor виявив розбіжність і що виправити в картці товару.">
+    <meta property="og:image" content="https://igor-zatochniy.github.io/portfolio/feed-auditor/preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Feed Auditor знайшов дві ціни одного варіанта: 44,99 USD і 99,99 USD">
+    <meta name="twitter:card" content="summary_large_image">
     <title>Реальний магазин: дві ціни в одній розмітці · E-commerce Feed Auditor</title>
     <style>
         *{box-sizing:border-box}
@@ -30,8 +43,16 @@
         .auditor-case figcaption{font-size:13px;line-height:1.5;color:#abb4bd;margin-top:12px}
         .auditor-case footer{padding-top:18px;border-top:1px solid var(--glass-border)}
         .auditor-case time{color:#d7e2e7}
+        .auditor-case .links{display:flex;gap:6px 22px;align-items:center;flex-wrap:wrap}
+        .ask{border-top:1px solid var(--glass-border);padding:26px 0;display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}
+        .ask p{color:#c1c6cc;max-width:31em}
+        .ask div{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center}
+        .button{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:8px 26px;border-radius:10px;background:#51cfee;color:#041319;font-weight:650;text-decoration:none}
+        .button:hover,.button:focus-visible{background:#fff;color:#041319}
+        .ask .second{display:inline-flex;align-items:center;min-height:44px}
+        :focus-visible{outline:3px solid #51cfee;outline-offset:3px;border-radius:4px}
         @media(max-width:850px){.auditor-case .body{grid-template-columns:1fr}.auditor-case figure{margin:auto}.auditor-case header,.auditor-case footer{gap:4px 14px}.auditor-case h1{max-width:17ch}.auditor-case{padding:clamp(15px,4vw,32px)}}
-        @media(max-width:460px){main{width:95%;padding:18px 0}.auditor-case .body{padding:22px 0}.auditor-case h1{font-size:32px}.auditor-case .body p{font-size:15px}}
+        @media(max-width:460px){main{width:95%;padding:18px 0}.auditor-case .body{padding:22px 0}.auditor-case h1{font-size:32px}.auditor-case .body p{font-size:15px}.ask .button{width:100%}.ask div{width:100%}}
     </style>
 </head>
 <body>
@@ -39,22 +60,29 @@
         <article class="auditor-case" aria-labelledby="audit-title">
             <header>
                 <a href="../#feed-auditor" aria-label="До проєкту E-commerce Feed Auditor у портфоліо">← <strong>E-commerce Feed Auditor</strong></a>
-                <span class="platform">Shopify · США · JSON-LD</span>
+                <span class="links"><span class="platform">Shopify · США · JSON-LD</span><a href="en/" hreflang="en" lang="en">In English</a></span>
             </header>
             <div class="body">
                 <div>
                     <h1 id="audit-title">Реальний магазин: дві ціни в одній розмітці</h1>
                     <p>Перевірив <strong>25 фасувань</strong> у магазині чаю й добавок із США. У <strong>7</strong> з них розмітка показує дві різні ціни. Кава на 120 порцій коштує <strong>99,99 $</strong> в одному блоці й <strong>44,99 $</strong> в іншому. Менша сума — це ціна упаковки на 40 порцій.</p>
-                    <p style="margin-top:18px">Через таку помилку <a href="https://support.google.com/merchants/answer/12159029" target="_blank" rel="noopener noreferrer">Google може відхилити товар</a>, навіть якщо покупець бачить правильну ціну. <strong>Як виправити:</strong> виводити в обох блоках ціну вибраного фасування.</p>
+                    <p style="margin-top:18px">Через таку помилку <a href="https://support.google.com/merchants/answer/12159029?hl=uk" target="_blank" rel="noopener noreferrer">Google може відхилити товар</a>, навіть якщо покупець бачить правильну ціну. <strong>Як виправити:</strong> виводити в обох блоках ціну вибраного фасування.</p>
                 </div>
                 <figure>
                     <a href="case-price-conflict.png" download="case-price-conflict.png" aria-label="Завантажити знімок картки товару">
-                        <img src="case-price-conflict.png" width="864" height="740" alt="Feed Auditor знайшов дві ціни одного варіанта: 44,99 USD і 99,99 USD">
+                        <img src="case-price-conflict.png" width="864" height="760" alt="Feed Auditor знайшов дві ціни одного варіанта: 44,99 USD і 99,99 USD">
                     </a>
-                    <figcaption>Звіт Feed Auditor 1.6.0 за знятими даними розмітки</figcaption>
+                    <figcaption>Зауваження Feed Auditor за знятими даними розмітки</figcaption>
                 </figure>
             </div>
-            <footer><span>Магазин обмежує автоматичні запити. Тому дані розмітки знято в браузері <time datetime="2027-01-01">1 січня 2027 року</time> й перевірено у Feed Auditor. Це самостійний аудит, не замовлення магазину.</span></footer>
+            <div class="ask">
+                <p>Надішліть адресу магазину й посилання на фід, якщо він є. Відповім, що саме перевірю та скільки це коштує.</p>
+                <div>
+                    <a class="button" href="https://t.me/zatochniy?text=%D0%92%D1%96%D1%82%D0%B0%D1%8E%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D1%96%D1%80%D0%B8%D1%82%D0%B8%20%D1%86%D1%96%D0%BD%D0%B8%20%D0%B2%20%D1%80%D0%BE%D0%B7%D0%BC%D1%96%D1%82%D1%86%D1%96%20%D1%82%D0%B0%20%D1%84%D1%96%D0%B4%D1%96.%20%D0%9C%D1%96%D0%B9%20%D0%BC%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD%3A%20" target="_blank" rel="noopener noreferrer">Перевірити мій магазин</a>
+                    <a class="second" href="mailto:igor.zatochniy@gmail.com?subject=%D0%9F%D0%B5%D1%80%D0%B5%D0%B2%D1%96%D1%80%D0%BA%D0%B0%20%D0%BC%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD%D1%83&amp;body=%D0%92%D1%96%D1%82%D0%B0%D1%8E%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D1%96%D1%80%D0%B8%D1%82%D0%B8%20%D1%86%D1%96%D0%BD%D0%B8%20%D0%B2%20%D1%80%D0%BE%D0%B7%D0%BC%D1%96%D1%82%D1%86%D1%96%20%D1%82%D0%B0%20%D1%84%D1%96%D0%B4%D1%96.%20%D0%9C%D1%96%D0%B9%20%D0%BC%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD%3A%20">igor.zatochniy@gmail.com</a>
+                </div>
+            </div>
+            <footer><span>Магазин обмежує автоматичні запити. Тому дані розмітки знято в браузері <time datetime="2027-01-01">1 січня 2027 року</time> й перевірено у Feed Auditor. Це самостійний аудит, не замовлення магазину.</span><a href="https://igor-zatochniy.github.io/ecom-feed-auditor/?lang=uk" target="_blank" rel="noopener noreferrer">Демо програми</a></footer>
         </article>
     </main>
 </body>

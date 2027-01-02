@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="canonical" href="https://igor-zatochniy.github.io/portfolio/feed-auditor/en/">
+    <link rel="alternate" hreflang="uk" href="https://igor-zatochniy.github.io/portfolio/feed-auditor/">
+    <link rel="alternate" hreflang="en" href="https://igor-zatochniy.github.io/portfolio/feed-auditor/en/">
+    <link rel="alternate" hreflang="x-default" href="https://igor-zatochniy.github.io/portfolio/feed-auditor/en/">
+    <meta name="description" content="On a Shopify store, the markup of 7 out of 25 pack sizes showed two prices. How Feed Auditor found the conflict and how to fix the product page.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://igor-zatochniy.github.io/portfolio/feed-auditor/en/">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="A real store: two prices in one product markup">
+    <meta property="og:description" content="On a Shopify store, the markup of 7 out of 25 pack sizes showed two prices. How Feed Auditor found the conflict and how to fix the product page.">
+    <meta property="og:image" content="https://igor-zatochniy.github.io/portfolio/feed-auditor/en/preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Feed Auditor found two prices for one variant: 44.99 USD and 99.99 USD">
+    <meta name="twitter:card" content="summary_large_image">
+    <title>A real store: two prices in one product markup · E-commerce Feed Auditor</title>
+    <style>
+        *{box-sizing:border-box}
+        :root{color-scheme:dark;--accent-color:#00add8;--text-color:#e0e0e0;--glass-border:rgba(255,255,255,.12)}
+        body{margin:0;background:radial-gradient(ellipse at 60% 20%,#181a1d,#050505 80%);font:16px/1.6 Inter,"Segoe UI",sans-serif;color:var(--text-color);min-height:100vh}
+        main{width:min(1120px,93%);margin:auto;padding:30px 0}
+        a{color:#51cfee;text-decoration-thickness:1px;text-underline-offset:4px}
+        a:hover,a:focus-visible{color:#fff}
+        p,h1,figure{margin:0}
+        .auditor-case{grid-column:1/-1;background:rgba(255,255,255,.03);border:1px solid var(--glass-border);border-radius:16px;padding:clamp(20px,4vw,48px)}
+        .auditor-case header,.auditor-case footer{display:flex;flex-flow:row wrap;gap:12px;align-items:center;justify-content:space-between;color:#acb3bc;font-size:14px}
+        .auditor-case header{border-bottom:1px solid var(--glass-border);padding-bottom:18px}
+        .auditor-case header a{text-decoration:none}
+        .auditor-case header a:hover,.auditor-case header a:focus-visible{text-decoration:underline}
+        .auditor-case header strong{color:#fff;font-size:17px}
+        .auditor-case .platform{font:14px/1.4 Consolas,monospace;color:#44c7ec}
+        .auditor-case .body{display:grid;grid-template-columns:1.04fr 1fr;gap:clamp(22px,4vw,50px);padding:30px 0}
+        .auditor-case h1{font-size:clamp(33px,3.8vw,48px);font-weight:620;letter-spacing:-.043em;line-height:1.09;color:white;margin:10px 0 20px;text-wrap:balance}
+        .auditor-case .body p{color:#c1c6cc}
+        .auditor-case .body p strong{color:#f7f9fa;font-weight:650;white-space:nowrap}
+        .auditor-case img{border-radius:12px;display:block;width:100%;height:auto}
+        .auditor-case figure{max-width:640px;align-self:center}
+        .auditor-case figcaption{font-size:13px;line-height:1.5;color:#abb4bd;margin-top:12px}
+        .auditor-case footer{padding-top:18px;border-top:1px solid var(--glass-border)}
+        .auditor-case time{color:#d7e2e7}
+        .auditor-case .links{display:flex;gap:6px 22px;align-items:center;flex-wrap:wrap}
+        .ask{border-top:1px solid var(--glass-border);padding:26px 0;display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}
+        .ask p{color:#c1c6cc;max-width:31em}
+        .ask div{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center}
+        .button{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:8px 26px;border-radius:10px;background:#51cfee;color:#041319;font-weight:650;text-decoration:none}
+        .button:hover,.button:focus-visible{background:#fff;color:#041319}
+        .ask .second{display:inline-flex;align-items:center;min-height:44px}
+        :focus-visible{outline:3px solid #51cfee;outline-offset:3px;border-radius:4px}
+        @media(max-width:850px){.auditor-case .body{grid-template-columns:1fr}.auditor-case figure{margin:auto}.auditor-case header,.auditor-case footer{gap:4px 14px}.auditor-case h1{max-width:17ch}.auditor-case{padding:clamp(15px,4vw,32px)}}
+        @media(max-width:460px){main{width:95%;padding:18px 0}.auditor-case .body{padding:22px 0}.auditor-case h1{font-size:32px}.auditor-case .body p{font-size:15px}.ask .button{width:100%}.ask div{width:100%}}
+    </style>
+</head>
+<body>
+    <main>
+        <article class="auditor-case" aria-labelledby="audit-title">
+            <header>
+                <a href="https://github.com/igor-zatochniy/ecom-feed-auditor" aria-label="E-commerce Feed Auditor on GitHub">← <strong>E-commerce Feed Auditor</strong></a>
+                <span class="links"><span class="platform">Shopify · USA · JSON-LD</span><a href="../" hreflang="uk" lang="uk">Українською</a></span>
+            </header>
+            <div class="body">
+                <div>
+                    <h1 id="audit-title">A real store: two prices in one product markup</h1>
+                    <p>I checked <strong>25 pack sizes</strong> in a US store that sells tea and supplements. For <strong>7</strong> of them, the markup shows two different prices. A 120-serving coffee costs <strong>$99.99</strong> in one block and <strong>$44.99</strong> in the other. The lower price belongs to the 40-serving pack.</p>
+                    <p style="margin-top:18px">An error like this <a href="https://support.google.com/merchants/answer/12159029?hl=en" target="_blank" rel="noopener noreferrer">can get a product disapproved by Google</a>, even when shoppers see the right price. <strong>How to fix it:</strong> show the price of the selected pack in both blocks.</p>
+                </div>
+                <figure>
+                    <a href="case-price-conflict.png" download="case-price-conflict.png" aria-label="Download the picture of the issue">
+                        <img src="case-price-conflict.png" width="864" height="760" alt="Feed Auditor found two prices for one variant: 44.99 USD and 99.99 USD">
+                    </a>
+                    <figcaption>The issue in Feed Auditor, based on the captured markup</figcaption>
+                </figure>
+            </div>
+            <div class="ask">
+                <p>Send me your store’s address and a link to the feed, if you have one. I’ll reply with what I would check and what it costs.</p>
+                <div>
+                    <a class="button" href="mailto:igor.zatochniy@gmail.com?subject=Check%20my%20store&amp;body=Hi%20Igor%2C%20please%20check%20the%20prices%20in%20my%20product%20markup%20and%20feed.%20My%20store%3A%20">Check my store</a>
+                    <a class="second" href="https://t.me/zatochniy?text=Hi%20Igor%2C%20please%20check%20the%20prices%20in%20my%20product%20markup%20and%20feed.%20My%20store%3A%20" target="_blank" rel="noopener noreferrer">Telegram</a>
+                </div>
+            </div>
+            <footer><span>The store limits automated requests, so I captured the markup in a browser on <time datetime="2027-01-01">January 1, 2027</time> and checked it in Feed Auditor. This is an independent audit. The store did not order it.</span><a href="https://igor-zatochniy.github.io/ecom-feed-auditor/?lang=en" target="_blank" rel="noopener noreferrer">Live demo</a></footer>
+        </article>
+    </main>
+</body>
+</html>
