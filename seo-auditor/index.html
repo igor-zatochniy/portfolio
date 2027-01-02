@@ -33,7 +33,7 @@
     <main class="start-body">
         <div class="intro">
             <h1>Що на сайті варто виправити насамперед?</h1>
-            <p>Кожен кубик позначає сторінку, а колір показує найсерйознішу проблему на ній. Виберіть виправлення зі списку, щоб побачити, як зміниться оцінка сайту.</p>
+            <p>Кожен кубик позначає сторінку, а колір показує найсерйознішу проблему на ній. Оберіть правку й подивіться, як зміниться оцінка. Натисніть на кольоровий кубик, щоб відкрити завдання для цієї сторінки.</p>
         </div>
 
         <div class="demo" id="demo">
@@ -46,36 +46,49 @@
                 <a class="button" href="https://github.com/igor-zatochniy/seo-auditor/releases/latest" target="_blank" rel="noopener noreferrer">Програма для Windows</a>
             </div>
             <p class="note">Без реєстрації. Дані на цій сторінці вигадані.</p>
-            <p class="note more"><a href="https://github.com/igor-zatochniy/seo-auditor/blob/main/docs/sample-report.pdf" target="_blank" rel="noopener noreferrer">Приклад звіту для клієнта, PDF</a><a href="#ai">AI-видимість ↓</a></p>
+            <p class="note more"><a href="https://github.com/igor-zatochniy/seo-auditor/blob/main/docs/sample-report.pdf" target="_blank" rel="noopener noreferrer">Приклад звіту для клієнта, PDF</a><a href="#ai">Доступ для AI-пошуку ↓</a></p>
         </div>
     </main>
 
     <section class="ai" id="ai" aria-labelledby="ai-title">
         <div class="ai-intro">
-            <h2 id="ai-title">Чи знайде сайт AI-пошук?</h2>
-            <p>ChatGPT, Perplexity та Google AI посилаються лише на сторінки, які можуть прочитати. SEO Auditor показує, кого з ботів пускає robots.txt, яка сторінка відповідає на запит і чого їй бракує.</p>
+            <h2 id="ai-title">Чи доступні сторінки для AI-пошуку?</h2>
+            <p>SEO Auditor перевіряє правила robots.txt і текст сторінок. Дозвіл ще не означає, що бот приходив, а збіг слів не означає, що вас процитують. Це показують лише спостереження, тому вони стоять окремо.</p>
         </div>
         <div class="ai-panels">
-            <div class="ai-panel">
-                <h3>Доступ пошукових ботів</h3>
+            <section class="ai-panel" aria-labelledby="ai-access">
+                <h3 id="ai-access">Доступ</h3>
+                <p>Що дозволяє robots.txt. Перевірено 2 січня 2027</p>
                 <ul>
-                    <li class="good"><span><b>Googlebot</b>Google і AI Overviews</span><em>усі сторінки</em></li>
-                    <li class="good"><span><b>Claude-SearchBot</b>пошук у Claude</span><em>усі сторінки</em></li>
-                    <li class="some"><span><b>OAI-SearchBot</b>пошук у ChatGPT</span><em>закрито блог</em></li>
-                    <li class="bad"><span><b>PerplexityBot</b>пошук у Perplexity</span><em>закрито весь сайт</em></li>
+                    <li class="good"><b>Googlebot</b><span>Google і AI Overviews</span><em>дозволено всі сторінки</em></li>
+                    <li class="good"><b>Claude-SearchBot</b><span>пошук у Claude</span><em>дозволено всі сторінки</em></li>
+                    <li class="some"><b>OAI-SearchBot</b><span>пошук у ChatGPT</span><em>закрито /blog/</em>
+                        <details><summary>Відкрити правило</summary><code>User-agent: OAI-SearchBot<br>Disallow: /blog/</code><p>Якщо блог закрили навмисно, змінювати нічого не треба.</p></details></li>
+                    <li class="bad"><b>PerplexityBot</b><span>пошук у Perplexity</span><em>закрито весь сайт</em>
+                        <details><summary>Відкрити правило</summary><code>User-agent: PerplexityBot<br>Disallow: /</code><p>Уточніть у власника сайту, чи так задумано.</p></details></li>
                 </ul>
-            </div>
-            <div class="ai-panel">
-                <h3>Сторінки для запитів</h3>
+            </section>
+            <section class="ai-panel" aria-labelledby="ai-match">
+                <h3 id="ai-match">Відповідність запиту</h3>
+                <p>Чи є на сайті текст про те, що питають</p>
                 <ul>
-                    <li class="good"><span><b>нічник для дитини</b>/blog/nichnyk-dlia-dytyny</span><em>відповідає</em></li>
-                    <li class="good"><span><b>купити люстру з доставкою</b>/liustry</span><em>відповідає</em></li>
-                    <li class="some"><span><b>настільна лампа для навчання школяра</b>/blog/nastilna-lampa-dlia-navchannia</span><em>немає слова «школяра»</em></li>
-                    <li class="bad"><span><b>розумне світло для дому з телефону</b>жодної сторінки на цю тему</span><em>потрібна сторінка</em></li>
+                    <li class="good"><b>нічник для дитини</b><span>/blog/nichnyk-dlia-dytyny</span><em>є всі слова запиту</em></li>
+                    <li class="good"><b>купити люстру з доставкою</b><span>/liustry</span><em>є всі слова запиту</em></li>
+                    <li class="some"><b>настільна лампа для навчання школяра</b><span>/blog/nastilna-lampa-dlia-navchannia</span><em>перевірте вручну</em>
+                        <details><summary>Показати фрагмент</summary><blockquote>Для письмового столу беріть лампу з нейтральним світлом: під час навчання очі втомлюються менше.</blockquote><p>Слова «школяра» на сторінці немає. Це не помилка: прочитайте текст і вирішіть, чи відповідає він на запит.</p></details></li>
+                    <li class="bad"><b>розумне світло для дому з телефону</b><span>схожої сторінки не знайдено</span><em>вирішіть, чи потрібна сторінка</em></li>
                 </ul>
-            </div>
+            </section>
+            <section class="ai-panel ai-seen" aria-labelledby="ai-seen">
+                <h3 id="ai-seen">Спостереження</h3>
+                <p>Чи бачив хтось сайт у відповідях AI</p>
+                <fieldset><legend class="visually-hidden">Стан прикладу</legend>
+                    <label><input type="radio" name="seen" value="none" checked><span>Без даних</span></label><label><input type="radio" name="seen" value="some"><span>Після імпорту</span></label></fieldset>
+                <div class="seen-none"><strong>Даних ще немає</strong><p>Програма не вгадує, чи цитує вас AI. Додайте відповідь, яку побачили самі, або завантажте файл зі спостереженнями.</p></div>
+                <div class="seen-some"><strong>0 цитат у 12 переглянутих відповідях</strong><p>ChatGPT, 4 запити, 18–31 грудня 2026. Висновок лише про ці 12 відповідей: про інші запити й дати даних немає.</p></div>
+                <p class="ai-more">Візити AI-ботів програма бере з журналів сервера.</p>
+            </section>
         </div>
-        <p class="note">Це готовність сторінок, а не обіцянка цитування. Згадки й цитати програма рахує лише з імпортованих спостережень, а візити AI-ботів бере з журналів сервера.</p>
     </section>
 </div>
 </body>

@@ -879,6 +879,7 @@
       selected=selected===p?null:p;
       if(!paused&&!reduce.matches&&(p||goal))wave={...at,gx:p?.x,gz:p?.z,start:clock};
       if(p||goal)options.pulse?.();
+      if(p&&!goal)options.onpick?.(p.index);
       request();
     }
     on(host,"pointermove",e=>{
