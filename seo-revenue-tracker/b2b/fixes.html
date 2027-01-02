@@ -20,7 +20,7 @@
 <linearGradient id="tail"><stop class="tail-from"/><stop class="tail-to" offset="1"/></linearGradient>
 </defs></svg>
 <header class="top many">
-<a class="brand" href="../"><svg width="30" height="24" viewBox="0 0 30 24" aria-hidden="true"><rect class="b1" width="12" height="24"/><rect class="b6" x="14" width="6" height="24"/><rect class="out" x="22" y="12" width="3.4" height="12"/><rect class="b6" x="27.4" width="1.8" height="24"/></svg><span>Revenue Tracker</span></a>
+<a class="brand" href="../" aria-label="Revenue Tracker — огляд"><svg width="30" height="24" viewBox="0 0 30 24" aria-hidden="true"><rect class="b1" width="12" height="24"/><rect class="b6" x="14" width="6" height="24"/><rect class="out" x="22" y="12" width="3.4" height="12"/><rect class="b6" x="27.4" width="1.8" height="24"/></svg><span>Revenue Tracker</span></a>
 <details class="sites"><summary><span>demo-b2b.example</span><svg width="10" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></summary>
 <nav aria-label="Сайти"><a href="../b2b/" aria-current="true">demo-b2b.example</a><a href="../">demo-shop.example</a></nav>
 </details>
@@ -41,71 +41,109 @@
 <p class="muted">Аудит від 28 груд. 2026, оцінка 93,7</p></div>
 <div class="actions"><a class="button" href="../b2b/report.html">Звіт для клієнта</a></div>
 </header>
-<div class="bleed tips"><svg class="strip" width="100%" height="190" role="group" aria-label="Правки"><a href="#slow_response" tabindex="-1" class="piece s0 broad" aria-label="Повільна відповідь сервера: 3,29 бала" data-name="Повільна відповідь сервера" data-text="3,29 бала" data-lines=""><svg x="0.00%" width="49.07%" height="190"><rect class="light" width="100%" height="190"/><g class="words"><text class="worth" x="14" y="16" dy=".9em">3,29</text><text class="name" x="14" y="128">Повільна відповідь сервера</text></g></svg></a><a href="#canonical_conflict" tabindex="-1" class="piece s1 broad" aria-label="Canonical у HTML і в HTTP-заголовку різні: 3,16 бала" data-name="Canonical у HTML і в HTTP-заголовку різні" data-text="3,16 бала" data-lines=""><svg x="49.07%" width="47.09%" height="190"><rect class="light" width="100%" height="190"/><g class="words"><text class="worth" x="14" y="16" dy=".9em">3,16</text><text class="name" x="14" y="128">Canonical у HTML і в HTTP-заголовку різні</text></g></svg></a><a href="#description_missing" tabindex="-1" class="piece s2 slim" aria-label="Немає meta description: 0,13 бала" data-name="Немає meta description" data-text="0,13 бала" data-lines=""><svg x="96.16%" width="1.92%" height="190"><rect class="light" width="100%" height="190"/></svg></a><a href="#title_duplicate" tabindex="-1" class="piece s3 slim" aria-label="Однаковий title на кількох сторінках: 0,13 бала" data-name="Однаковий title на кількох сторінках" data-text="0,13 бала" data-lines=""><svg x="98.08%" width="1.92%" height="190"><rect class="light" width="100%" height="190"/></svg></a></svg></div>
-<p class="muted wide-text">Порядок визначає вага проблеми в SEO Auditor, помножена на частку цінності її сторінок. Гроші — це те, що ці сторінки приносять за місяць, а не обіцянка прибутку від правки. Одна сторінка може бути в кількох правках, тому суми не додаються.</p>
-<nav class="switch" data-swap="main" aria-label="Правки"><a href="../b2b/fixes.html" aria-current="true">За грошима</a><a href="../b2b/fixes-by-pages.html">За часткою сторінок</a></nav>
+<p class="notice" role="status" data-missing hidden>Правки з цього посилання в останньому аудиті вже немає. Відкрито першу за цінністю.</p>
+<section class="bench" aria-label="Вибрана правка в обох порядках">
+<div class="bench-top">
+<div class="picked" aria-live="polite">
+<div data-pick="slow_response"><p class="muted">Вибрана правка</p><h2>Повільна відповідь сервера</h2>
+<p class="picked-where"><a href="../b2b/pages/507.html">/erp/</a></p></div>
+<div data-pick="canonical_conflict" hidden><p class="muted">Вибрана правка</p><h2>Canonical у HTML і в HTTP-заголовку різні</h2>
+<p class="picked-where"><a href="../b2b/pages/508.html">/crm/</a></p></div>
+<div data-pick="description_missing" hidden><p class="muted">Вибрана правка</p><h2>Немає meta description</h2>
+<p class="picked-where"><a href="../b2b/pages/509.html">/blog/</a></p></div>
+<div data-pick="title_duplicate" hidden><p class="muted">Вибрана правка</p><h2>Однаковий title на кількох сторінках</h2>
+<p class="picked-where"><a href="../b2b/pages/509.html">/blog/</a></p></div>
+<div data-pick="security_headers" hidden><p class="muted">Вибрана правка</p><h2>Немає заголовків безпеки</h2>
+<p class="picked-where">весь сайт</p></div>
+</div>
+<nav class="places" data-swap="main" aria-label="Порядок правок">
+<a href="../b2b/fixes-by-pages.html"><span>За часткою сторінок</span><strong data-pick="slow_response">№ 5</strong><strong data-pick="canonical_conflict" hidden>№ 4</strong><strong data-pick="description_missing" hidden>№ 1</strong><strong data-pick="title_duplicate" hidden>№ 3</strong><strong data-pick="security_headers" hidden>№ 2</strong></a>
+<svg class="arrow" width="18" height="12" viewBox="0 0 18 12" aria-hidden="true"><path d="M0 6h16M11 1l5 5-5 5"/></svg>
+<a href="../b2b/fixes.html" aria-current="true"><span>За цінністю</span><strong data-pick="slow_response">№ 1</strong><strong data-pick="canonical_conflict" hidden>№ 2</strong><strong data-pick="description_missing" hidden>№ 3</strong><strong data-pick="title_duplicate" hidden>№ 4</strong><strong data-pick="security_headers" class="none" hidden>Поза рейтингом</strong></a>
+</nav>
+</div>
+<div class="orders bleed tips">
+<p>За часткою сторінок</p>
+<svg class="strip upper" width="100%" role="group" aria-label="За часткою сторінок, у балах"><a href="#description_missing" tabindex="-1" data-piece="description_missing" class="piece s3 broad" aria-label="3,90 Немає meta description" data-name="Немає meta description" data-text="3,90 бала" data-lines=""><svg x="0.00%" width="61.57%" height="100%"><rect class="light" width="100%" height="100%"/><g class="words"><text class="worth" x="14" y="14" dy=".9em">3,90</text> <text class="name" x="14" y="118">Немає meta description</text></g></svg></a><a href="#security_headers" tabindex="-1" data-piece="security_headers" class="piece s7" aria-label="1,20 Немає заголовків безпеки" data-name="Немає заголовків безпеки" data-text="1,20 бала" data-lines=""><svg x="61.57%" width="18.94%" height="100%"><rect class="light" width="100%" height="100%"/><g class="words"><text class="worth" x="14" y="14" dy=".9em">1,20</text></g></svg></a><a href="#title_duplicate" tabindex="-1" data-piece="title_duplicate" class="piece s4" aria-label="1,00 Однаковий title на кількох сторінках" data-name="Однаковий title на кількох сторінках" data-text="1,00 бала" data-lines=""><svg x="80.51%" width="15.79%" height="100%"><rect class="light" width="100%" height="100%"/><g class="words"><text class="worth" x="14" y="14" dy=".9em">1,00</text></g></svg></a><a href="#canonical_conflict" tabindex="-1" data-piece="canonical_conflict" class="piece s2 slim" aria-label="0,16 Canonical у HTML і в HTTP-заголовку різні" data-name="Canonical у HTML і в HTTP-заголовку різні" data-text="0,16 бала" data-lines=""><svg x="96.30%" width="2.47%" height="100%"><rect class="light" width="100%" height="100%"/></svg></a><a href="#slow_response" tabindex="-1" data-piece="slow_response" class="piece s1 slim on" aria-label="0,08 Повільна відповідь сервера" data-name="Повільна відповідь сервера" data-text="0,08 бала" data-lines=""><svg x="98.77%" width="1.23%" height="100%"><rect class="light" width="100%" height="100%"/></svg></a></svg>
+<svg class="ribbons" width="100%" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path data-piece="description_missing" d="M0.000 0H61.569C61.569 50.000 98.079 50.000 98.079 100.000H96.158C96.158 50.000 0.000 50.000 0.000 0Z"/><path data-piece="title_duplicate" d="M80.513 0H96.300C96.300 50.000 100.000 50.000 100.000 100.000H98.079C98.079 50.000 80.513 50.000 80.513 0Z"/><path data-piece="canonical_conflict" d="M96.300 0H98.767C98.767 50.000 96.158 50.000 96.158 100.000H49.069C49.069 50.000 96.300 50.000 96.300 0Z"/><path data-piece="slow_response" class="on" d="M98.767 0H100.000C100.000 50.000 49.069 50.000 49.069 100.000H0.000C0.000 50.000 98.767 50.000 98.767 0Z"/></svg>
+<svg class="strip lower" width="100%" role="group" aria-label="За цінністю, у балах"><a href="#slow_response" tabindex="-1" data-piece="slow_response" class="piece s1 broad on" aria-label="3,29 Повільна відповідь сервера" data-name="Повільна відповідь сервера" data-text="3,29 бала" data-lines=""><svg x="0.00%" width="49.07%" height="100%"><rect class="light" width="100%" height="100%"/><g class="words"><text class="worth" x="14" y="14" dy=".9em">3,29</text> <text class="name" x="14" y="118">Повільна відповідь сервера</text></g></svg></a><a href="#canonical_conflict" tabindex="-1" data-piece="canonical_conflict" class="piece s2 broad" aria-label="3,16 Canonical у HTML і в HTTP-заголовку різні" data-name="Canonical у HTML і в HTTP-заголовку різні" data-text="3,16 бала" data-lines=""><svg x="49.07%" width="47.09%" height="100%"><rect class="light" width="100%" height="100%"/><g class="words"><text class="worth" x="14" y="14" dy=".9em">3,16</text> <text class="name" x="14" y="118">Canonical у HTML і в HTTP-заголовку різні</text></g></svg></a><a href="#description_missing" tabindex="-1" data-piece="description_missing" class="piece s3 slim" aria-label="0,13 Немає meta description" data-name="Немає meta description" data-text="0,13 бала" data-lines=""><svg x="96.16%" width="1.92%" height="100%"><rect class="light" width="100%" height="100%"/></svg></a><a href="#title_duplicate" tabindex="-1" data-piece="title_duplicate" class="piece s4 slim" aria-label="0,13 Однаковий title на кількох сторінках" data-name="Однаковий title на кількох сторінках" data-text="0,13 бала" data-lines=""><svg x="98.08%" width="1.92%" height="100%"><rect class="light" width="100%" height="100%"/></svg></a></svg>
+<p>За цінністю</p>
+</div>
+<div class="bench-foot">
+<div aria-live="polite"><div data-pick="slow_response"><p class="sum-line">Вага 5 × 65,8% цінності сайту ≈ 3,29 бала</p><p>Сторінка зазвичай приносить 11 136 $ на місяць. Скільки поверне виправлення, поки невідомо. <a href="../b2b/pages/507.html#how">Як пораховано</a></p></div><div data-pick="canonical_conflict" hidden><p class="sum-line">Вага 10 × 31,6% цінності сайту ≈ 3,16 бала</p><p>Сторінка зазвичай приносить 5343 $ на місяць. Скільки поверне виправлення, поки невідомо. <a href="../b2b/pages/508.html#how">Як пораховано</a></p></div><div data-pick="description_missing" hidden><p class="sum-line">Вага 5 × 2,6% цінності сайту ≈ 0,13 бала</p><p>Сторінка зазвичай приносить 436 $ на місяць. Скільки поверне виправлення, поки невідомо. <a href="../b2b/pages/509.html#how">Як пораховано</a></p></div><div data-pick="title_duplicate" hidden><p class="sum-line">Вага 5 × 2,6% цінності сайту ≈ 0,13 бала</p><p>Сторінка зазвичай приносить 436 $ на місяць. Скільки поверне виправлення, поки невідомо. <a href="../b2b/pages/509.html#how">Як пораховано</a></p></div><div data-pick="security_headers" hidden><p class="sum-line">На позиції в Google це напряму не впливає, тож у порядку за цінністю місця не має. Виправити все одно варто.</p><p>Проблема стосується всього сайту, тому гроші окремих сторінок тут не рахуються.</p></div></div>
+<p class="muted">Порядок визначає вага проблеми в SEO Auditor, помножена на частку цінності її сторінок.</p>
+</div>
+</section>
+<section class="list">
+<div class="split"><h2>Усі правки</h2><p class="muted">Одна сторінка може бути в кількох правках, тому суми не додаються.</p></div>
 <div class="fixes">
-<details class="fix hot" id="slow_response">
+<details class="fix" name="fix" id="slow_response" open>
 <summary>
 <span class="place">1</span>
-<span class="what"><strong>Повільна відповідь сервера</strong><small>середня · № 5 за часткою сторінок</small></span>
+<span class="what"><strong>Повільна відповідь сервера</strong><small>середня, № 5 за часткою сторінок</small></span>
 <span class="worth"><strong>11 136 $</strong><small>за місяць на 1 сторінці</small></span>
-<span class="points"><strong>3,29 бала</strong><small>вага 5 × 66% цінності</small><svg width="100%" height="4" aria-hidden="true"><rect class="track" width="100%" height="4"/><rect class="fill" width="100.00%" height="4"/></svg></span>
+<span class="points"><strong>3,29 бала</strong><small>≈ 5 × 65,8% цінності</small></span>
 </summary>
-<div class="inside">
-<p>Сторінка довго чекає на сервер, ще до картинок і скриптів.</p><p>Увімкніть кеш сторінок, перевірте повільні запити до бази та потужність хостингу.</p>
-<h3>Найцінніші з цих сторінок</h3>
-<table class="affected"><tbody><tr><th scope="row"><a href="../b2b/pages/507.html">/erp/</a></th><td class="num">11 136 $</td><td class="num muted">12 040 кліків</td></tr></tbody></table>
-<p class="muted"></p>
-</div>
-</details>
-<details class="fix" id="canonical_conflict">
+<div class="inside"><div class="sheet">
+<h3 class="sheet-title">Повільна відповідь сервера</h3>
+<p class="do">Увімкніть кеш сторінок, перевірте повільні запити до бази та потужність хостингу.</p><p class="muted">Сторінка довго чекає на сервер, ще до картинок і скриптів.</p>
+<h4>Найцінніші з цих сторінок</h4>
+<ul class="sheet-pages"><li><a href="../b2b/pages/507.html">/erp/</a><span>11 136 $</span></li></ul>
+</div></div>
+</details><details class="fix" name="fix" id="canonical_conflict">
 <summary>
 <span class="place">2</span>
-<span class="what"><strong>Canonical у HTML і в HTTP-заголовку різні</strong><small>висока · № 4 за часткою сторінок</small></span>
+<span class="what"><strong>Canonical у HTML і в HTTP-заголовку різні</strong><small>висока, № 4 за часткою сторінок</small></span>
 <span class="worth"><strong>5343 $</strong><small>за місяць на 1 сторінці</small></span>
-<span class="points"><strong>3,16 бала</strong><small>вага 10 × 32% цінності</small><svg width="100%" height="4" aria-hidden="true"><rect class="track" width="100%" height="4"/><rect class="fill" width="95.97%" height="4"/></svg></span>
+<span class="points"><strong>3,16 бала</strong><small>≈ 10 × 31,6% цінності</small></span>
 </summary>
-<div class="inside">
-<p>Дві різні вказівки суперечать одна одній, і Google може знехтувати обома.</p><p>Залиште один canonical: або в HTML, або в заголовку Link, з однаковою адресою.</p>
-<h3>Найцінніші з цих сторінок</h3>
-<table class="affected"><tbody><tr><th scope="row"><a href="../b2b/pages/508.html">/crm/</a></th><td class="num">5343 $</td><td class="num muted">6260 кліків</td></tr></tbody></table>
-<p class="muted"></p>
-</div>
-</details>
-<details class="fix" id="description_missing">
+<div class="inside"><div class="sheet">
+<h3 class="sheet-title">Canonical у HTML і в HTTP-заголовку різні</h3>
+<p class="do">Залиште один canonical: або в HTML, або в заголовку Link, з однаковою адресою.</p><p class="muted">Дві різні вказівки суперечать одна одній, і Google може знехтувати обома.</p>
+<h4>Найцінніші з цих сторінок</h4>
+<ul class="sheet-pages"><li><a href="../b2b/pages/508.html">/crm/</a><span>5343 $</span></li></ul>
+</div></div>
+</details><details class="fix" name="fix" id="description_missing">
 <summary>
 <span class="place">3</span>
-<span class="what"><strong>Немає meta description</strong><small>середня · № 1 за часткою сторінок</small></span>
+<span class="what"><strong>Немає meta description</strong><small>середня, № 1 за часткою сторінок</small></span>
 <span class="worth"><strong>436 $</strong><small>за місяць на 1 сторінці</small></span>
-<span class="points"><strong>0,13 бала</strong><small>вага 5 × 2,6% цінності</small><svg width="100%" height="4" aria-hidden="true"><rect class="track" width="100%" height="4"/><rect class="fill" width="3.91%" height="4"/></svg></span>
+<span class="points"><strong>0,13 бала</strong><small>≈ 5 × 2,6% цінності</small></span>
 </summary>
-<div class="inside">
-<p>Google сам збирає опис із тексту сторінки, і він не завжди переконує перейти.</p><p>Додайте опис із суттю сторінки та причиною перейти на неї. Орієнтир ширини — до 920 px.</p>
-<h3>Найцінніші з цих сторінок</h3>
-<table class="affected"><tbody><tr><th scope="row"><a href="../b2b/pages/509.html">/blog/</a></th><td class="num">436 $</td><td class="num muted">75 900 кліків</td></tr></tbody></table>
-<p class="muted"></p>
-</div>
-</details>
-<details class="fix" id="title_duplicate">
+<div class="inside"><div class="sheet">
+<h3 class="sheet-title">Немає meta description</h3>
+<p class="do">Додайте опис із суттю сторінки та причиною перейти на неї. Орієнтир ширини — до 920 px.</p><p class="muted">Google сам збирає опис із тексту сторінки, і він не завжди переконує перейти.</p>
+<h4>Найцінніші з цих сторінок</h4>
+<ul class="sheet-pages"><li><a href="../b2b/pages/509.html">/blog/</a><span>436 $</span></li></ul>
+</div></div>
+</details><details class="fix" name="fix" id="title_duplicate">
 <summary>
 <span class="place">4</span>
-<span class="what"><strong>Однаковий title на кількох сторінках</strong><small>середня · № 3 за часткою сторінок</small></span>
+<span class="what"><strong>Однаковий title на кількох сторінках</strong><small>середня, № 3 за часткою сторінок</small></span>
 <span class="worth"><strong>436 $</strong><small>за місяць на 1 сторінці</small></span>
-<span class="points"><strong>0,13 бала</strong><small>вага 5 × 2,6% цінності</small><svg width="100%" height="4" aria-hidden="true"><rect class="track" width="100%" height="4"/><rect class="fill" width="3.91%" height="4"/></svg></span>
+<span class="points"><strong>0,13 бала</strong><small>≈ 5 × 2,6% цінності</small></span>
 </summary>
-<div class="inside">
-<p>Кілька сторінок мають однакову назву, і Google складніше вибрати, яку показати.</p><p>Зробіть title унікальними або об&#39;єднайте сторінки з однаковим призначенням.</p>
-<h3>Найцінніші з цих сторінок</h3>
-<table class="affected"><tbody><tr><th scope="row"><a href="../b2b/pages/509.html">/blog/</a></th><td class="num">436 $</td><td class="num muted">75 900 кліків</td></tr></tbody></table>
-<p class="muted"></p>
-</div>
+<div class="inside"><div class="sheet">
+<h3 class="sheet-title">Однаковий title на кількох сторінках</h3>
+<p class="do">Зробіть title унікальними або об&#39;єднайте сторінки з однаковим призначенням.</p><p class="muted">Кілька сторінок мають однакову назву, і Google складніше вибрати, яку показати.</p>
+<h4>Найцінніші з цих сторінок</h4>
+<ul class="sheet-pages"><li><a href="../b2b/pages/509.html">/blog/</a><span>436 $</span></li></ul>
+</div></div>
 </details>
-</div>
-<section>
-<h2>Не про дохід</h2><p class="muted">На позиції в Google це напряму не впливає, тож у порядку за грошима місця не має. Виправити все одно варто.</p>
-<div class="fixes aside">
-<details class="fix" id="security_headers"><summary><span class="what"><strong>Немає заголовків безпеки</strong><small>низька · № 2 за часткою сторінок</small></span></summary><div class="inside"><p>Вони захищають відвідувачів від підміни вмісту. На позиції напряму не впливають.</p><p>Додайте заголовок у налаштуваннях вебсервера, CDN або плагіна. CSP спершу ввімкніть у режимі Report-Only, щоб не зламати сайт.</p></div></details>
+<div class="apart"><h3>Не про дохід</h3><p class="muted">На позиції в Google це напряму не впливає, тож у порядку за цінністю місця не має. Виправити все одно варто.</p></div>
+<details class="fix" name="fix" id="security_headers">
+<summary>
+<span class="place">—</span>
+<span class="what"><strong>Немає заголовків безпеки</strong><small>низька, № 2 за часткою сторінок</small></span>
+<span class="worth"><span class="muted">весь сайт</span></span>
+<span class="points"></span>
+</summary>
+<div class="inside"><div class="sheet">
+<h3 class="sheet-title">Немає заголовків безпеки</h3>
+<p class="do">Додайте заголовок у налаштуваннях вебсервера, CDN або плагіна. CSP спершу ввімкніть у режимі Report-Only, щоб не зламати сайт.</p><p class="muted">Вони захищають відвідувачів від підміни вмісту. На позиції напряму не впливають.</p>
+<p class="muted">SEO Auditor рахує це для всього сайту</p>
+</div></div>
+</details>
 </div>
 </section>
 </main>

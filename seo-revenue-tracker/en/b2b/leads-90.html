@@ -20,7 +20,7 @@
 <linearGradient id="tail"><stop class="tail-from"/><stop class="tail-to" offset="1"/></linearGradient>
 </defs></svg>
 <header class="top many">
-<a class="brand" href="../"><svg width="30" height="24" viewBox="0 0 30 24" aria-hidden="true"><rect class="b1" width="12" height="24"/><rect class="b6" x="14" width="6" height="24"/><rect class="out" x="22" y="12" width="3.4" height="12"/><rect class="b6" x="27.4" width="1.8" height="24"/></svg><span>Revenue Tracker</span></a>
+<a class="brand" href="../" aria-label="Revenue Tracker — summary"><svg width="30" height="24" viewBox="0 0 30 24" aria-hidden="true"><rect class="b1" width="12" height="24"/><rect class="b6" x="14" width="6" height="24"/><rect class="out" x="22" y="12" width="3.4" height="12"/><rect class="b6" x="27.4" width="1.8" height="24"/></svg><span>Revenue Tracker</span></a>
 <details class="sites"><summary><span>demo-b2b.example</span><svg width="10" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></summary>
 <nav aria-label="Sites"><a href="../b2b/" aria-current="true">demo-b2b.example</a><a href="../">demo-shop.example</a></nav>
 </details>
@@ -40,7 +40,36 @@
 <nav class="switch" aria-label="Time to pay"><span>Time to pay:</span><a href="../b2b/leads-30.html">30 days</a><a href="../b2b/leads.html">60 days</a><a href="../b2b/leads-90.html" aria-current="true">90 days</a></nav>
 <section>
 <p class="lead">There were 12 paid deals in the group before. With so few deals, only a drop to 2 or fewer would mean something.</p>
-<div class="scroll"><table class="groups">
+<div class="compare">
+<fieldset class="metrics"><legend>What to compare</legend><label><input type="radio" name="metric" value="clicks"><span>Clicks</span></label><label><input type="radio" name="metric" value="leads"><span>Leads</span></label><label><input type="radio" name="metric" value="qualified"><span>Qualified</span></label><label><input type="radio" name="metric" value="deals" checked><span>Paid deals</span></label><label><input type="radio" name="metric" value="money"><span>Money</span></label></fieldset>
+<div class="scroll pairs"><table class="pair clicks">
+<caption class="visually-hidden">Clicks</caption>
+<thead><tr><th scope="col">Page</th><th scope="col" class="num">Before<small>4 Aug – 31 Aug</small></th><th scope="col" class="num">Now<small>1 Sep – 28 Sep</small></th><th scope="col" class="num">Difference</th></tr></thead>
+<tbody><tr><th scope="row"><a href="../b2b/pages/507.html">/erp/</a></th><td class="num">1,540</td><td class="num"><strong>1,595</strong></td><td class="num">&#43;55</td></tr><tr><th scope="row"><a href="../b2b/pages/508.html">/crm/</a></th><td class="num">770</td><td class="num"><strong>797</strong></td><td class="num">&#43;27</td></tr><tr><th scope="row">Page unknown</th><td class="num">—</td><td class="num"><strong>—</strong></td><td class="num">—</td></tr><tr><th scope="row"><a href="../b2b/pages/509.html">/blog/</a></th><td class="num">8,900</td><td class="num"><strong>9,921</strong></td><td class="num">&#43;1,021</td></tr></tbody>
+<tfoot><tr><th scope="row">Total</th><td class="num">11,210</td><td class="num">12,313</td><td class="num">&#43;1,103</td></tr></tfoot>
+</table><table class="pair leads">
+<caption class="visually-hidden">Leads</caption>
+<thead><tr><th scope="col">Page</th><th scope="col" class="num">Before<small>4 Aug – 31 Aug</small></th><th scope="col" class="num">Now<small>1 Sep – 28 Sep</small></th><th scope="col" class="num">Difference</th></tr></thead>
+<tbody><tr><th scope="row"><a href="../b2b/pages/507.html">/erp/</a></th><td class="num">38</td><td class="num"><strong>40</strong></td><td class="num">&#43;2</td></tr><tr><th scope="row"><a href="../b2b/pages/508.html">/crm/</a></th><td class="num">19</td><td class="num"><strong>20</strong></td><td class="num">&#43;1</td></tr><tr><th scope="row">Page unknown</th><td class="num">4</td><td class="num"><strong>4</strong></td><td class="num">0</td></tr><tr><th scope="row"><a href="../b2b/pages/509.html">/blog/</a></th><td class="num">5</td><td class="num"><strong>6</strong></td><td class="num">&#43;1</td></tr></tbody>
+<tfoot><tr><th scope="row">Total</th><td class="num">66</td><td class="num">70</td><td class="num">&#43;4</td></tr></tfoot>
+</table><table class="pair qualified">
+<caption class="visually-hidden">Qualified</caption>
+<thead><tr><th scope="col">Page</th><th scope="col" class="num">Before<small>4 Aug – 31 Aug</small></th><th scope="col" class="num">Now<small>1 Sep – 28 Sep</small></th><th scope="col" class="num">Difference</th></tr></thead>
+<tbody><tr><th scope="row"><a href="../b2b/pages/507.html">/erp/</a></th><td class="num">19</td><td class="num"><strong>20</strong></td><td class="num">&#43;1</td></tr><tr><th scope="row"><a href="../b2b/pages/508.html">/crm/</a></th><td class="num">9</td><td class="num"><strong>10</strong></td><td class="num">&#43;1</td></tr><tr><th scope="row">Page unknown</th><td class="num">1</td><td class="num"><strong>1</strong></td><td class="num">0</td></tr><tr><th scope="row"><a href="../b2b/pages/509.html">/blog/</a></th><td class="num">2</td><td class="num"><strong>2</strong></td><td class="num">0</td></tr></tbody>
+<tfoot><tr><th scope="row">Total</th><td class="num">31</td><td class="num">33</td><td class="num">&#43;2</td></tr></tfoot>
+</table><table class="pair deals">
+<caption class="visually-hidden">Paid deals</caption>
+<thead><tr><th scope="col">Page</th><th scope="col" class="num">Before<small>4 Aug – 31 Aug</small></th><th scope="col" class="num">Now<small>1 Sep – 28 Sep</small></th><th scope="col" class="num">Difference</th></tr></thead>
+<tbody><tr><th scope="row"><a href="../b2b/pages/507.html">/erp/</a></th><td class="num">7</td><td class="num"><strong>8</strong></td><td class="num">&#43;1</td></tr><tr><th scope="row"><a href="../b2b/pages/508.html">/crm/</a></th><td class="num">4</td><td class="num"><strong>4</strong></td><td class="num">0</td></tr><tr><th scope="row">Page unknown</th><td class="num">1</td><td class="num"><strong>1</strong></td><td class="num">0</td></tr><tr><th scope="row"><a href="../b2b/pages/509.html">/blog/</a></th><td class="num">0</td><td class="num"><strong>1</strong></td><td class="num">&#43;1</td></tr></tbody>
+<tfoot><tr><th scope="row">Total</th><td class="num">12</td><td class="num">14</td><td class="num">&#43;2</td></tr></tfoot>
+</table><table class="pair money">
+<caption class="visually-hidden">Money</caption>
+<thead><tr><th scope="col">Page</th><th scope="col" class="num">Before<small>4 Aug – 31 Aug</small></th><th scope="col" class="num">Now<small>1 Sep – 28 Sep</small></th><th scope="col" class="num">Difference</th></tr></thead>
+<tbody><tr><th scope="row"><a href="../b2b/pages/507.html">/erp/</a></th><td class="num">$10,500</td><td class="num"><strong>$12,000</strong></td><td class="num">&#43;$1,500</td></tr><tr><th scope="row"><a href="../b2b/pages/508.html">/crm/</a></th><td class="num">$4,800</td><td class="num"><strong>$4,800</strong></td><td class="num">0</td></tr><tr><th scope="row">Page unknown</th><td class="num">$1,200</td><td class="num"><strong>$1,200</strong></td><td class="num">0</td></tr><tr><th scope="row"><a href="../b2b/pages/509.html">/blog/</a></th><td class="num">$0</td><td class="num"><strong>$500</strong></td><td class="num">&#43;$500</td></tr></tbody>
+<tfoot><tr><th scope="row">Total</th><td class="num">$16,500</td><td class="num">$18,500</td><td class="num">&#43;$2,000</td></tr></tfoot>
+</table></div>
+<label class="tick whole"><input type="checkbox"><span>Show the whole table</span></label>
+<div class="scroll all" data-label="Leads and deals"><table class="groups">
 <thead>
 <tr><th rowspan="2" scope="col">Page</th><th colspan="5" scope="colgroup">Before<small>4 Aug – 31 Aug</small></th><th colspan="5" scope="colgroup" class="now">Now<small>1 Sep – 28 Sep</small></th></tr>
 <tr><th scope="col" class="num">Clicks</th><th scope="col" class="num">Leads</th><th scope="col" class="num">Qualified</th><th scope="col" class="num">Paid deals</th><th scope="col" class="num">Money</th><th scope="col" class="num now">Clicks</th><th scope="col" class="num">Leads</th><th scope="col" class="num">Qualified</th><th scope="col" class="num">Paid deals</th><th scope="col" class="num">Money</th></tr>
@@ -56,6 +85,7 @@
 <td class="num now">9,921</td><td class="num">6</td><td class="num">2</td><td class="num">1</td><td class="num"><strong>$500</strong></td></tr></tbody>
 <tfoot><tr><th scope="row">Total</th><td class="num">11,210</td><td class="num">66</td><td class="num">31</td><td class="num">12</td><td class="num">$16,500</td><td class="num now">12,313</td><td class="num">70</td><td class="num">33</td><td class="num">14</td><td class="num">$18,500</td></tr></tfoot>
 </table></div>
+</div>
 </section>
 </main>
 <footer class="own-site">

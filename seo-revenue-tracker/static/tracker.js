@@ -167,12 +167,10 @@
         move(strip, piece.querySelector("text")?.parentNode, [{ opacity: 0 }, { opacity: 1 }], { delay: 60 * i + 450 });
       });
     }
-    for (const list of all(".cards,.first,.fixes")) {
-      [...list.children].forEach((element, i) => move(element, element, [{ opacity: 0, transform: "translateY(18px)" }, { opacity: 1, transform: "none" }], { delay: Math.min(i, 6) * 60 }));
-    }
-    for (const fill of all(".share .fill,.points .fill")) {
+    for (const ribbons of all(".ribbons")) move(ribbons, ribbons, [{ clipPath: "inset(0 0 100% 0)" }, { clipPath: "inset(0)" }], { delay: 500, duration: 900, easing: even });
+    for (const fill of all(".share .fill")) {
       fill.style.transformOrigin = "left";
-      move(fill.closest("table,.fix"), fill, [{ transform: "scaleX(0)" }, { transform: "none" }], { delay: 200, duration: 900 });
+      move(fill.closest("table"), fill, [{ transform: "scaleX(0)" }, { transform: "none" }], { delay: 200, duration: 900 });
     }
   };
   addEventListener("beforeprint", () => { for (const animation of document.getAnimations()) animation.finish(); });
@@ -195,37 +193,127 @@
     for (const button of all("[data-print]", root)) button.addEventListener("click", () => print());
     for (const select of all("[data-submit]", root)) select.addEventListener("change", () => select.form.requestSubmit());
 
-    // Another order of the same list: every row goes to its new place.
     for (const link of all("[data-swap] a", root)) {
-      link.addEventListener("click", async event => {
-        if (event.ctrlKey || event.metaKey || event.shiftKey || !document.startViewTransition || calm.matches) return;
+      link.addEventListener("click", event => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey) return;
         event.preventDefault();
-        const target = link.closest("[data-swap]").dataset.swap;
-        try {
-          const answer = await fetch(link.href);
-          if (!answer.ok) throw new Error(answer.statusText);
-          const next = new DOMParser().parseFromString(await answer.text(), "text/html");
-          const open = all(".fix[open]").map(fix => fix.id);
-          const name = () => {
-            for (const element of all(".fix,.switch")) element.style.viewTransitionName = element.id ? "fix-" + element.id.replace(/[^\w-]/g, "-") : "order";
-          };
-          name();
-          const change = document.startViewTransition(() => {
-            document.querySelector(target).replaceWith(document.adoptNode(next.querySelector(target)));
-            history.replaceState(null, "", link.href);
-            for (const field of all("input[name=here]")) field.value = location.pathname + location.search;
-            for (const id of open) document.getElementById(id)?.setAttribute("open", "");
-            wire(document.querySelector(target));
-            name();
-          });
-          await change.finished;
-          for (const element of all(".fix,.switch")) element.style.viewTransitionName = "";
-        } catch {
-          location.assign(link.href);
-        }
+        swap(link.href, true);
       });
     }
+    fixes(root);
+    for (const box of all(".scroll", root)) watch(box);
   };
+
+  // A wide table moves sideways. Then it can be reached and moved with the
+  // keyboard, has a name, and shows that it goes on.
+  const fit = box => {
+    const wide = box.scrollWidth > box.clientWidth + 1;
+    box.classList.toggle("before", wide && box.scrollLeft > 2);
+    box.classList.toggle("after", wide && box.scrollLeft < box.scrollWidth - box.clientWidth - 2);
+    if (wide === box.hasAttribute("tabindex")) return;
+    if (wide) {
+      box.tabIndex = 0;
+      box.setAttribute("role", "region");
+      const title = box.closest("section,details,main").querySelector("h2,summary,h1");
+      box.setAttribute("aria-label", box.dataset.label ?? title?.textContent.trim() ?? document.title);
+    } else for (const name of ["tabindex", "role", "aria-label"]) box.removeAttribute(name);
+  };
+  const sizes = new ResizeObserver(entries => { for (const { target } of entries) fit(target.closest(".scroll")); });
+  const watch = box => {
+    sizes.observe(box);
+    if (box.firstElementChild) sizes.observe(box.firstElementChild);
+    box.addEventListener("scroll", () => fit(box), { passive: true });
+  };
+
+  // One fix is chosen: the top of the screen tells about it, the list has it
+  // open, and its code is in the address, so that Back and a link find it.
+  const beside = matchMedia("(min-width: 1180px)");
+  const row = code => document.getElementById(code || " ")?.closest(".fix[id]") ?? null;
+  const inAddress = () => { try { return decodeURIComponent(location.hash.slice(1)); } catch { return ""; } };
+  const choose = code => {
+    const chosen = row(code);
+    if (!chosen) return;
+    for (const element of all("[data-pick]")) element.hidden = element.dataset.pick !== code;
+    for (const element of all("[data-piece]")) element.classList.toggle("on", element.dataset.piece === code);
+    const ribbon = document.querySelector(".ribbons .on");
+    ribbon?.parentNode.append(ribbon); // over the others
+    chosen.open = true;
+    for (const link of all("[data-swap] a")) link.hash = code;
+  };
+  const pick = code => {
+    choose(code);
+    if (inAddress() !== code) history.pushState(null, "", "#" + encodeURIComponent(code));
+  };
+  const room = () => { // the open fix stands beside the list, so the list is at least as high
+    const list = document.querySelector(".fixes"), sheet = list?.querySelector(".fix[open] .sheet");
+    if (list) list.style.minHeight = beside.matches && sheet ? sheet.offsetHeight + "px" : "";
+  };
+  const fixes = root => {
+    const list = root.querySelector(".fixes");
+    if (!list) return;
+    for (const summary of all(".fix>summary", list)) {
+      const fix = summary.parentNode;
+      summary.addEventListener("click", event => {
+        event.preventDefault();
+        if (!fix.open) pick(fix.id); else if (!beside.matches) fix.open = false;
+      });
+      fix.addEventListener("toggle", room);
+    }
+    for (const piece of all("a[data-piece]", root)) {
+      piece.addEventListener("click", event => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+        event.preventDefault();
+        pick(piece.dataset.piece);
+      });
+    }
+    const missing = root.querySelector("[data-missing]"), code = inAddress();
+    if (missing) missing.hidden = !code || Boolean(document.getElementById(code));
+    choose(row(code) ? code : list.querySelector(".fix[open]")?.id);
+    room();
+  };
+  beside.addEventListener("change", room);
+
+  // Another order of the same list: the strips change places, every row goes to
+  // its new one, and the chosen fix stays chosen.
+  const screen = address => address.pathname + address.search;
+  let shown = screen(location);
+  const swap = async (address, forward) => {
+    const name = on => {
+      for (const element of all(".fix,.places,.strip,.ribbons,.bench-foot,.list>.split")) {
+        element.style.viewTransitionName = !on ? "" : element.id ? "fix-" + element.id.replace(/[^\w-]/g, "-") : "order-" + element.classList[element.classList.length - 1];
+      }
+      // Beside the list, the open fix stays where it is.
+      const sheet = beside.matches && document.querySelector(".fix[open] .sheet");
+      if (sheet) sheet.style.viewTransitionName = on ? "order-sheet" : "";
+      document.documentElement.classList.toggle("reorder", on);
+    };
+    try {
+      const answer = await fetch(address);
+      if (!answer.ok) throw new Error(answer.statusText);
+      const next = new DOMParser().parseFromString(await answer.text(), "text/html").querySelector("main");
+      if (!next) throw new Error("no page");
+      const focused = forward && document.activeElement?.closest("[data-swap]");
+      const put = () => {
+        document.querySelector("main").replaceWith(document.adoptNode(next));
+        if (forward) history.pushState(null, "", address);
+        shown = screen(location);
+        for (const field of all("input[name=here]")) field.value = shown;
+        wire(next);
+        if (focused) next.querySelector("[data-swap] [aria-current]")?.focus({ preventScroll: true });
+      };
+      if (!document.startViewTransition || calm.matches) return put();
+      name(true);
+      await document.startViewTransition(() => { put(); name(true); }).finished;
+      name(false);
+    } catch {
+      location.assign(address);
+    }
+  };
+  addEventListener("popstate", () => {
+    if (screen(location) !== shown) return swap(location.href, false);
+    const list = document.querySelector(".fixes");
+    if (list) choose(row(inAddress()) ? inAddress() : all("[data-pick]")[0]?.dataset.pick);
+  });
 
   // The address that was pressed grows into the title of the next page.
   let pressed;
@@ -250,14 +338,6 @@
     sites.open = false;
     sites.querySelector("summary").focus();
   });
-
-  // A link to a problem opens it.
-  const openTarget = () => {
-    const target = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
-    if (target instanceof HTMLDetailsElement) target.open = true;
-  };
-  addEventListener("hashchange", openTarget);
-  openTarget();
 
   wire(document);
   animate();

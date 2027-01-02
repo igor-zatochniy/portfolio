@@ -20,7 +20,7 @@
 <linearGradient id="tail"><stop class="tail-from"/><stop class="tail-to" offset="1"/></linearGradient>
 </defs></svg>
 <header class="top">
-<a class="brand" href="../"><svg width="30" height="24" viewBox="0 0 30 24" aria-hidden="true"><rect class="b1" width="12" height="24"/><rect class="b6" x="14" width="6" height="24"/><rect class="out" x="22" y="12" width="3.4" height="12"/><rect class="b6" x="27.4" width="1.8" height="24"/></svg><span>Revenue Tracker</span></a>
+<a class="brand" href="../" aria-label="Revenue Tracker — огляд"><svg width="30" height="24" viewBox="0 0 30 24" aria-hidden="true"><rect class="b1" width="12" height="24"/><rect class="b6" x="14" width="6" height="24"/><rect class="out" x="22" y="12" width="3.4" height="12"/><rect class="b6" x="27.4" width="1.8" height="24"/></svg><span>Revenue Tracker</span></a>
 <details class="sites"><summary><span>demo-shop.example</span><svg width="10" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></summary>
 <nav aria-label="Сайти"><a href="../b2b/">demo-b2b.example</a><a href="../" aria-current="true">demo-shop.example</a></nav>
 </details>
@@ -38,12 +38,12 @@
 <section class="hero page-hero" data-intro="page-1">
 <div class="hero-top"><h1 class="address">/</h1></div>
 <div class="hero-main">
-<div><p class="hero-value" data-to="6180"><span class="digits">6180</span><span class="sign"> $</span></p><p class="muted">приносить за звичайний місяць</p></div>
-<div><dl class="facts">
+<div><p class="hero-value" data-to="6180"><span class="digits">6180</span><span class="sign"> $</span></p><p class="muted">Цінність сторінки: скільки вона приносить за звичайний місяць</p><p class="muted small">Оцінка за даними Search Console &#43; GA4, 27 груд. 2025 – 26 груд. 2026. <a href="#how">Як пораховано</a></p></div>
+<div class="fact"><h2>Що справді прийшло з Google, 27 груд. 2025 – 26 груд. 2026</h2><dl class="facts">
 <div><dt>Кліки</dt><dd>36 060</dd></div>
 <div><dt>Замовлення</dt><dd>767</dd></div>
 <div><dt>Виручка</dt><dd>57 248 $</dd></div>
-</dl><p class="muted">27 груд. 2025 – 26 груд. 2026</p></div>
+</dl></div>
 </div>
 </section>
 <div class="duo">
@@ -204,7 +204,7 @@
 <thead><tr><th scope="col">Місяць</th><th scope="col">Кліки</th><th scope="col">Покази</th><th scope="col">Позиція</th><th scope="col">Сеанси</th><th scope="col">Замовлення</th><th scope="col">Виручка</th></tr></thead>
 <tbody><tr><th scope="row">грудень 2025</th><td>2983</td><td>71 654</td><td>4,0</td><td>2566</td><td>52</td><td>3866 $</td></tr><tr><th scope="row">січень 2026</th><td>2481</td><td>63 171</td><td>3,9</td><td>2053</td><td>61</td><td>4368 $</td></tr><tr><th scope="row">лютий 2026</th><td>2312</td><td>58 629</td><td>3,9</td><td>1940</td><td>50</td><td>3469 $</td></tr><tr><th scope="row">березень 2026</th><td>2814</td><td>69 756</td><td>4,0</td><td>2363</td><td>56</td><td>4078 $</td></tr><tr><th scope="row">квітень 2026</th><td>2958</td><td>71 240</td><td>3,9</td><td>2519</td><td>69</td><td>5445 $</td></tr><tr><th scope="row">травень 2026</th><td>2861</td><td>69 400</td><td>3,9</td><td>2440</td><td>68</td><td>4904 $</td></tr><tr><th scope="row">червень 2026</th><td>2816</td><td>68 298</td><td>3,9</td><td>2432</td><td>57</td><td>4124 $</td></tr><tr><th scope="row">липень 2026</th><td>3016</td><td>72 048</td><td>3,9</td><td>2550</td><td>72</td><td>5700 $</td></tr><tr><th scope="row">серпень 2026</th><td>2992</td><td>73 615</td><td>3,9</td><td>2492</td><td>69</td><td>4782 $</td></tr><tr><th scope="row">вересень 2026</th><td>3087</td><td>72 788</td><td>3,8</td><td>2690</td><td>64</td><td>5073 $</td></tr><tr><th scope="row">жовтень 2026</th><td>3158</td><td>76 654</td><td>3,9</td><td>2566</td><td>65</td><td>4905 $</td></tr><tr><th scope="row">листопад 2026</th><td>3810</td><td>93 682</td><td>3,8</td><td>3203</td><td>71</td><td>5319 $</td></tr><tr><th scope="row">грудень 2026</th><td>3310</td><td>79 870</td><td>3,9</td><td>2726</td><td>59</td><td>4635 $</td></tr></tbody>
 </table></div></details>
-<section>
+<section id="how">
 <h2>Як порахована цінність</h2>
 <div class="equation">
 <div><strong>1,59 $</strong><span>коштує один клік</span><p>За цей період сторінка заробила 57 248 $ з 36 060 кліків. Три середні замовлення її розділу, по 75 $, одне на кожні 47 кліків, згладжують випадковість.</p><p class="formula">(57 248 $ + 3 × 75 $) ÷ (36 060 + 3 × 47) = 1,59 $</p></div>

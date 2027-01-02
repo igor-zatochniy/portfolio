@@ -20,7 +20,7 @@
 <linearGradient id="tail"><stop class="tail-from"/><stop class="tail-to" offset="1"/></linearGradient>
 </defs></svg>
 <header class="top many">
-<a class="brand" href="../"><svg width="30" height="24" viewBox="0 0 30 24" aria-hidden="true"><rect class="b1" width="12" height="24"/><rect class="b6" x="14" width="6" height="24"/><rect class="out" x="22" y="12" width="3.4" height="12"/><rect class="b6" x="27.4" width="1.8" height="24"/></svg><span>Revenue Tracker</span></a>
+<a class="brand" href="../" aria-label="Revenue Tracker — огляд"><svg width="30" height="24" viewBox="0 0 30 24" aria-hidden="true"><rect class="b1" width="12" height="24"/><rect class="b6" x="14" width="6" height="24"/><rect class="out" x="22" y="12" width="3.4" height="12"/><rect class="b6" x="27.4" width="1.8" height="24"/></svg><span>Revenue Tracker</span></a>
 <details class="sites"><summary><span>demo-b2b.example</span><svg width="10" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></summary>
 <nav aria-label="Сайти"><a href="../b2b/" aria-current="true">demo-b2b.example</a><a href="../">demo-shop.example</a></nav>
 </details>
@@ -40,7 +40,36 @@
 <nav class="switch" aria-label="Час на оплату"><span>Час на оплату:</span><a href="../b2b/leads-30.html" aria-current="true">30 днів</a><a href="../b2b/leads.html">60 днів</a><a href="../b2b/leads-90.html">90 днів</a></nav>
 <section>
 <p class="lead">У попередній групі було 8 оплачених угод. За такої кількості угод щось означало б лише падіння до 0 або менше.</p>
-<div class="scroll"><table class="groups">
+<div class="compare">
+<fieldset class="metrics"><legend>Що порівняти</legend><label><input type="radio" name="metric" value="clicks"><span>Кліки</span></label><label><input type="radio" name="metric" value="leads"><span>Заявки</span></label><label><input type="radio" name="metric" value="qualified"><span>Цільові</span></label><label><input type="radio" name="metric" value="deals" checked><span>Угоди</span></label><label><input type="radio" name="metric" value="money"><span>Гроші</span></label></fieldset>
+<div class="scroll pairs"><table class="pair clicks">
+<caption class="visually-hidden">Кліки</caption>
+<thead><tr><th scope="col">Сторінка</th><th scope="col" class="num">Раніше<small>3 жовт. – 30 жовт.</small></th><th scope="col" class="num">Тепер<small>31 жовт. – 27 лист.</small></th><th scope="col" class="num">Різниця</th></tr></thead>
+<tbody><tr><th scope="row"><a href="../b2b/pages/508.html">/crm/</a></th><td class="num">841</td><td class="num"><strong>860</strong></td><td class="num">&#43;19</td></tr><tr><th scope="row"><a href="../b2b/pages/507.html">/erp/</a></th><td class="num">1199</td><td class="num"><strong>1180</strong></td><td class="num">−19</td></tr><tr><th scope="row">Сторінка невідома</th><td class="num">—</td><td class="num"><strong>—</strong></td><td class="num">—</td></tr><tr><th scope="row"><a href="../b2b/pages/509.html">/blog/</a></th><td class="num">12 529</td><td class="num"><strong>12 900</strong></td><td class="num">&#43;371</td></tr></tbody>
+<tfoot><tr><th scope="row">Разом</th><td class="num">14 569</td><td class="num">14 940</td><td class="num">&#43;371</td></tr></tfoot>
+</table><table class="pair leads">
+<caption class="visually-hidden">Заявки</caption>
+<thead><tr><th scope="col">Сторінка</th><th scope="col" class="num">Раніше<small>3 жовт. – 30 жовт.</small></th><th scope="col" class="num">Тепер<small>31 жовт. – 27 лист.</small></th><th scope="col" class="num">Різниця</th></tr></thead>
+<tbody><tr><th scope="row"><a href="../b2b/pages/508.html">/crm/</a></th><td class="num">21</td><td class="num"><strong>21</strong></td><td class="num">0</td></tr><tr><th scope="row"><a href="../b2b/pages/507.html">/erp/</a></th><td class="num">32</td><td class="num"><strong>31</strong></td><td class="num">−1</td></tr><tr><th scope="row">Сторінка невідома</th><td class="num">4</td><td class="num"><strong>4</strong></td><td class="num">0</td></tr><tr><th scope="row"><a href="../b2b/pages/509.html">/blog/</a></th><td class="num">7</td><td class="num"><strong>7</strong></td><td class="num">0</td></tr></tbody>
+<tfoot><tr><th scope="row">Разом</th><td class="num">64</td><td class="num">63</td><td class="num">−1</td></tr></tfoot>
+</table><table class="pair qualified">
+<caption class="visually-hidden">Цільові</caption>
+<thead><tr><th scope="col">Сторінка</th><th scope="col" class="num">Раніше<small>3 жовт. – 30 жовт.</small></th><th scope="col" class="num">Тепер<small>31 жовт. – 27 лист.</small></th><th scope="col" class="num">Різниця</th></tr></thead>
+<tbody><tr><th scope="row"><a href="../b2b/pages/508.html">/crm/</a></th><td class="num">11</td><td class="num"><strong>11</strong></td><td class="num">0</td></tr><tr><th scope="row"><a href="../b2b/pages/507.html">/erp/</a></th><td class="num">16</td><td class="num"><strong>15</strong></td><td class="num">−1</td></tr><tr><th scope="row">Сторінка невідома</th><td class="num">1</td><td class="num"><strong>1</strong></td><td class="num">0</td></tr><tr><th scope="row"><a href="../b2b/pages/509.html">/blog/</a></th><td class="num">2</td><td class="num"><strong>2</strong></td><td class="num">0</td></tr></tbody>
+<tfoot><tr><th scope="row">Разом</th><td class="num">30</td><td class="num">29</td><td class="num">−1</td></tr></tfoot>
+</table><table class="pair deals">
+<caption class="visually-hidden">Угоди</caption>
+<thead><tr><th scope="col">Сторінка</th><th scope="col" class="num">Раніше<small>3 жовт. – 30 жовт.</small></th><th scope="col" class="num">Тепер<small>31 жовт. – 27 лист.</small></th><th scope="col" class="num">Різниця</th></tr></thead>
+<tbody><tr><th scope="row"><a href="../b2b/pages/508.html">/crm/</a></th><td class="num">4</td><td class="num"><strong>4</strong></td><td class="num">0</td></tr><tr><th scope="row"><a href="../b2b/pages/507.html">/erp/</a></th><td class="num">2</td><td class="num"><strong>3</strong></td><td class="num">&#43;1</td></tr><tr><th scope="row">Сторінка невідома</th><td class="num">1</td><td class="num"><strong>1</strong></td><td class="num">0</td></tr><tr><th scope="row"><a href="../b2b/pages/509.html">/blog/</a></th><td class="num">1</td><td class="num"><strong>1</strong></td><td class="num">0</td></tr></tbody>
+<tfoot><tr><th scope="row">Разом</th><td class="num">8</td><td class="num">9</td><td class="num">&#43;1</td></tr></tfoot>
+</table><table class="pair money">
+<caption class="visually-hidden">Гроші</caption>
+<thead><tr><th scope="col">Сторінка</th><th scope="col" class="num">Раніше<small>3 жовт. – 30 жовт.</small></th><th scope="col" class="num">Тепер<small>31 жовт. – 27 лист.</small></th><th scope="col" class="num">Різниця</th></tr></thead>
+<tbody><tr><th scope="row"><a href="../b2b/pages/508.html">/crm/</a></th><td class="num">4800 $</td><td class="num"><strong>4800 $</strong></td><td class="num">0</td></tr><tr><th scope="row"><a href="../b2b/pages/507.html">/erp/</a></th><td class="num">3000 $</td><td class="num"><strong>4500 $</strong></td><td class="num">&#43;1500 $</td></tr><tr><th scope="row">Сторінка невідома</th><td class="num">1200 $</td><td class="num"><strong>1200 $</strong></td><td class="num">0</td></tr><tr><th scope="row"><a href="../b2b/pages/509.html">/blog/</a></th><td class="num">500 $</td><td class="num"><strong>500 $</strong></td><td class="num">0</td></tr></tbody>
+<tfoot><tr><th scope="row">Разом</th><td class="num">9500 $</td><td class="num">11 000 $</td><td class="num">&#43;1500 $</td></tr></tfoot>
+</table></div>
+<label class="tick whole"><input type="checkbox"><span>Показати всю таблицю</span></label>
+<div class="scroll all" data-label="Заявки й угоди"><table class="groups">
 <thead>
 <tr><th rowspan="2" scope="col">Сторінка</th><th colspan="5" scope="colgroup">Раніше<small>3 жовт. – 30 жовт.</small></th><th colspan="5" scope="colgroup" class="now">Тепер<small>31 жовт. – 27 лист.</small></th></tr>
 <tr><th scope="col" class="num">Кліки</th><th scope="col" class="num">Заявки</th><th scope="col" class="num">Цільові</th><th scope="col" class="num">Угоди</th><th scope="col" class="num">Гроші</th><th scope="col" class="num now">Кліки</th><th scope="col" class="num">Заявки</th><th scope="col" class="num">Цільові</th><th scope="col" class="num">Угоди</th><th scope="col" class="num">Гроші</th></tr>
@@ -56,6 +85,7 @@
 <td class="num now">12 900</td><td class="num">7</td><td class="num">2</td><td class="num">1</td><td class="num"><strong>500 $</strong></td></tr></tbody>
 <tfoot><tr><th scope="row">Разом</th><td class="num">14 569</td><td class="num">64</td><td class="num">30</td><td class="num">8</td><td class="num">9500 $</td><td class="num now">14 940</td><td class="num">63</td><td class="num">29</td><td class="num">9</td><td class="num">11 000 $</td></tr></tfoot>
 </table></div>
+</div>
 </section>
 </main>
 <footer class="own-site">
