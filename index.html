@@ -327,6 +327,10 @@
             gap: 20px;
         }
 
+        .service-card + .service-card {
+            margin-top: -20px;
+        }
+
         .service-card .project-title {
             margin-bottom: 8px;
         }
@@ -708,7 +712,7 @@
             <a href="mailto:igor.zatochniy@gmail.com" class="hero-button hero-button-secondary">Email</a>
         </div>
 
-        <h3 class="skills-title projects-title">Послуга</h3>
+        <h3 class="skills-title projects-title">Послуги</h3>
 
         <div class="project-card service-card" id="site-migration">
             <div>
@@ -719,7 +723,20 @@
             </div>
             <div class="service-offer">
                 <p><strong>11&nbsp;000&nbsp;грн</strong> за сайт до 300 адрес</p>
-                <a href="site-migration/" class="hero-button hero-button-primary">Що входить</a>
+                <a href="site-migration/" class="hero-button hero-button-primary" aria-label="Що входить: переїзд сайту без втрат">Що входить</a>
+            </div>
+        </div>
+
+        <div class="project-card service-card" id="site-support">
+            <div>
+                <h4 class="project-title">Щомісячна підтримка сайту</h4>
+                <p class="project-desc">
+                    Сайт перевіряється щохвилини, я вношу погоджені правки, а 1-го числа ви отримуєте <a href="https://igor-zatochniy.github.io/site-checker/example-report-uk.pdf" target="_blank" rel="noopener noreferrer">такий звіт</a>: що зроблено, оцінка до і після, збої та план. Перший тиждень контролю безкоштовний.
+                </p>
+            </div>
+            <div class="service-offer">
+                <p>від <strong>18&nbsp;000&nbsp;грн</strong> на місяць</p>
+                <a href="site-support/" class="hero-button hero-button-primary" aria-label="Що входить: щомісячна підтримка сайту">Що входить</a>
             </div>
         </div>
 
@@ -864,7 +881,7 @@
                 <p class="project-desc">
                     Стежить за сайтами цілодобово: пише в Telegram, коли сайт не відкривається або закінчується сертифікат чи домен. Перед тривогою перевіряє сайт з інших країн, щоб не турбувати через збій мережі.
                     <br><br>
-                    Щомісяця клієнт отримує PDF-звіт: що зроблено, як змінилася SEO-оцінка, що далі та як працював сайт. Магазин у прикладі вигаданий.
+                    Щомісяця клієнт отримує PDF-звіт: що зроблено, як змінилася SEO-оцінка, що далі та як працював сайт. Магазин у прикладі вигаданий. Звіт входить у <a href="site-support/">щомісячну підтримку</a>.
                     <br><br>
                     Запускається однією програмою або розподілено: PostgreSQL, RabbitMQ, Kubernetes.
                 </p>

@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="uk">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Щомісячна підтримка сайту: контроль, правки і звіт 1-го числа</title>
+    <meta name="description" content="Перевіряю сайт щохвилини, вношу погоджені правки й 1-го числа надсилаю звіт: що зроблено, як змінилася SEO-оцінка, коли були збої. Від 18 000 грн на місяць.">
+    <link rel="canonical" href="https://igor-zatochniy.github.io/portfolio/site-support/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://igor-zatochniy.github.io/portfolio/site-support/">
+    <meta property="og:locale" content="uk_UA">
+    <meta property="og:title" content="Щомісячна підтримка сайту">
+    <meta property="og:description" content="Контроль сайту, погоджені правки і звіт 1-го числа. Від 18 000 грн на місяць.">
+    <meta property="og:image" content="https://igor-zatochniy.github.io/portfolio/site-support/preview.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Щомісячна підтримка сайту: звіт за місяць, у якому SEO-оцінка зросла з 71 до 84">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Щомісячна підтримка сайту",
+      "serviceType": "Технічна та SEO-підтримка сайту",
+      "description": "Контроль доступності сайту, погоджені правки і щомісячний звіт.",
+      "url": "https://igor-zatochniy.github.io/portfolio/site-support/",
+      "areaServed": "UA",
+      "provider": {
+        "@type": "Person",
+        "name": "Igor Zatochniy",
+        "url": "https://igor-zatochniy.github.io/portfolio/"
+      },
+      "offers": {
+        "@type": "Offer",
+        "description": "Один сайт, ціна за місяць",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "minPrice": "18000",
+          "priceCurrency": "UAH",
+          "unitCode": "MON"
+        }
+      }
+    }
+    </script>
+
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 40'%3E%3Cpath fill='%23141826' d='M18 0 34 6v11q0 14-16 23Q2 31 2 17V6z'/%3E%3Cpath fill='%23fff' d='m7.6 17.4 3.2-3.2 5.1 5.1L26 9.1l3.1 3.2-13.2 13.4z'/%3E%3C/svg%3E">
+    <link rel="preload" href="../seo-auditor/fonts/plex-sans-cyrillic-600.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../seo-auditor/fonts/plex-sans-cyrillic-400.woff2" as="font" type="font/woff2" crossorigin>
+    <style>
+        /* IBM Plex: SIL Open Font License 1.1, ../seo-auditor/fonts/LICENSE.txt */
+        @font-face{font-family:"IBM Plex Sans";font-weight:400;font-display:swap;src:url(../seo-auditor/fonts/plex-sans-cyrillic-400.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+        @font-face{font-family:"IBM Plex Sans";font-weight:400;font-display:swap;src:url(../seo-auditor/fonts/plex-sans-latin-400.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-2027,U+202F-2044,U+20AC,U+2122,U+2190-2193,U+2212,U+FEFF,U+FFFD}
+        @font-face{font-family:"IBM Plex Sans";font-weight:600;font-display:swap;src:url(../seo-auditor/fonts/plex-sans-cyrillic-600.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+        @font-face{font-family:"IBM Plex Sans";font-weight:600;font-display:swap;src:url(../seo-auditor/fonts/plex-sans-latin-600.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-2027,U+202F-2044,U+20AC,U+2122,U+2190-2193,U+2212,U+FEFF,U+FFFD}
+
+        :root{color-scheme:light;--paper:#f5f6f8;--surface:#fff;--ink:#171a22;--soft:#4b5363;--line:#d9dee6;--night:#141826;--mint:#70f1cc;--link:#1f4fc4}
+        *{box-sizing:border-box}
+        html{scroll-behavior:smooth}
+        body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.55 "IBM Plex Sans","Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+        .wrap{width:min(1120px,100% - 48px);margin-inline:auto}
+        h1,h2,h3,p,ol,ul,dl,dd,figure{margin:0;padding:0}
+        a{color:var(--link);text-underline-offset:4px;text-decoration-thickness:1px}
+        a:hover{text-decoration-thickness:2px}
+        :focus-visible{outline:3px solid #2870ef;outline-offset:3px;border-radius:4px}
+
+        .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;padding-block:20px;font-size:16px}
+        .top a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink)}
+
+        .hero{padding-block:clamp(36px,6vw,76px) clamp(36px,5vw,60px);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px clamp(32px,6vw,88px);align-items:end}
+        h1{font-size:clamp(40px,6.9vw,84px);font-weight:600;line-height:.98;letter-spacing:-.04em;text-wrap:balance}
+        .lede p+p{margin-top:14px}
+        .lede{color:var(--soft)}
+        .actions{display:flex;flex-wrap:wrap;gap:12px}
+        .hero .actions{grid-column:1/-1;align-items:center;gap:14px 28px}
+        .button{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:10px 26px;border-radius:10px;background:var(--night);color:#fff;font-weight:600;text-decoration:none}
+        .button:hover{background:#26304b}
+        .cost{font-size:17px;color:var(--soft)}
+        .cost strong{color:var(--ink);font-weight:600}
+
+        .report{background:var(--surface);border-block:1px solid var(--line);padding-block:clamp(36px,5.4vw,72px)}
+        .report .wrap{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:36px clamp(32px,5.4vw,76px);align-items:center}
+        .sheet{display:block;border:1px solid var(--line);border-radius:6px;overflow:hidden;box-shadow:0 1px 2px rgba(20,24,38,.06),0 18px 44px -18px rgba(20,24,38,.28)}
+        .sheet img{display:block;width:100%;height:auto}
+        .parts{margin-top:24px}
+        .parts>div{padding-block:15px;border-top:1px solid var(--line)}
+        .parts dd{color:var(--soft);text-wrap:pretty}
+        .files{display:flex;flex-wrap:wrap;gap:6px 26px;padding-top:18px;border-top:1px solid var(--line);font-size:16px;color:var(--soft)}
+        .files p{flex-basis:100%}
+
+        section.part{padding-block:clamp(44px,6.4vw,84px) 0}
+        h2{font-size:clamp(28px,3.4vw,40px);font-weight:600;line-height:1.12;letter-spacing:-.025em;text-wrap:balance}
+        .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.1fr);gap:24px clamp(32px,6vw,88px)}
+        .month>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:4px 32px;padding-block:18px;border-top:1px solid var(--line)}
+        .month dt,.parts dt,.faq h3,.steps h3{font-size:18px;font-weight:600;line-height:1.4}
+        .month dd,.steps p,.faq p{color:var(--soft);text-wrap:pretty}
+        .steps{list-style:none;counter-reset:s}
+        .steps li{counter-increment:s;display:grid;grid-template-columns:52px minmax(0,1fr);padding-bottom:30px;position:relative}
+        .steps li::before{content:counter(s);width:32px;height:32px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:16px;font-weight:600;z-index:1;margin-top:-3px}
+        .steps li:not(:last-child)::after{content:"";position:absolute;left:15px;top:6px;bottom:-6px;width:2px;background:var(--line)}
+        .steps li:last-child{padding-bottom:0}
+        .steps p{max-width:34em}
+
+        .offer{margin-top:clamp(44px,6.4vw,84px);background:var(--night);color:#dfe4ef;border-radius:20px;padding:clamp(28px,5vw,60px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:36px clamp(32px,6vw,88px)}
+        .offer h2{color:#fff}
+        .price{margin-top:18px;font-size:clamp(46px,6.4vw,76px);font-weight:600;line-height:1;letter-spacing:-.04em;color:#fff;white-space:nowrap}
+        .price span{display:block;margin-bottom:6px;font-size:20px;font-weight:400;letter-spacing:0;color:#dfe4ef}
+        .offer .unit{margin-top:12px}
+        .offer .button{margin-top:28px;background:#fff;color:var(--night)}
+        .offer .button:hover{background:var(--mint)}
+        .offer ul{list-style:none;align-self:center}
+        .offer li{padding-block:13px;border-top:1px solid #353d54}
+        .offer li:first-child{border:0}
+        .offer li strong{display:block;font-weight:600;color:#fff}
+        .offer .more{grid-column:1/-1;font-size:16px;color:#b6bed0;padding-top:22px;border-top:1px solid #353d54}
+
+        .faq>div+div{margin-top:24px}
+        .faq p{max-width:36em}
+        .end{padding-block:clamp(44px,6.4vw,84px) 56px}
+        .end p{max-width:34em;margin:14px 0 24px;color:var(--soft)}
+        .end .mail{display:inline-flex;align-items:center;min-height:56px;padding-inline:10px;color:var(--ink);font-weight:600}
+        .end .about{max-width:none;margin:44px 0 0;padding-top:22px;border-top:1px solid var(--line);font-size:16px}
+
+        @media(max-width:820px){
+            body{font-size:17px}
+            .wrap{width:min(1120px,100% - 36px)}
+            .hero,.split,.offer,.report .wrap{grid-template-columns:minmax(0,1fr)}
+            .month>div{grid-template-columns:minmax(0,1fr)}
+        }
+        @media(max-width:480px){.button{width:100%}.end .mail{padding-inline:0}}
+        @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+        @media print{body{background:#fff;font-size:11pt}.actions,.offer .button,.top a+a{display:none}.offer{background:#fff;color:#000;border:1px solid #999}.offer *{color:#000!important}.sheet,.offer,.steps li,.faq>div{break-inside:avoid}}
+    </style>
+</head>
+<body>
+    <header class="wrap top">
+        <a href="../">Igor Zatochniy, портфоліо</a>
+        <a href="https://igor-zatochniy.github.io/site-checker/example-report-uk.pdf" target="_blank" rel="noopener noreferrer">Приклад звіту, PDF</a>
+    </header>
+
+    <main>
+        <div class="wrap hero">
+            <h1>Щомісячна підтримка сайту</h1>
+            <div class="lede">
+                <p>Сайт перевіряється щохвилини, я вношу правки, які ми погодили, а 1-го числа ви отримуєте звіт. З нього видно, за що ви платите.</p>
+                <p>Для магазинів і компаній, яким сайт приносить замовлення, а стежити за ним нема кому.</p>
+            </div>
+            <div class="actions">
+                <a class="button" href="https://t.me/zatochniy?text=%D0%92%D1%96%D1%82%D0%B0%D1%8E%21%20%D0%A6%D1%96%D0%BA%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D1%89%D0%BE%D0%BC%D1%96%D1%81%D1%8F%D1%87%D0%BD%D0%B0%20%D0%BF%D1%96%D0%B4%D1%82%D1%80%D0%B8%D0%BC%D0%BA%D0%B0%20%D1%81%D0%B0%D0%B9%D1%82%D1%83." target="_blank" rel="noopener noreferrer">Написати в Telegram</a>
+                <p class="cost">від <strong>18&nbsp;000&nbsp;грн</strong> на місяць</p>
+            </div>
+        </div>
+
+        <section class="report" id="report" aria-labelledby="report-title">
+            <div class="wrap">
+                <a class="sheet" href="https://igor-zatochniy.github.io/site-checker/example-report-uk.pdf" target="_blank" rel="noopener noreferrer" aria-label="Відкрити приклад звіту, PDF"><img src="report.webp" width="1080" height="1157" alt="Перша сторінка звіту за грудень: SEO-оцінка зросла з 71 до 84, нижче перелік зробленого, план на наступний місяць, доступність 99,96% і середній час відповіді 494 мс"></a>
+                <div>
+                    <h2 id="report-title">Такий звіт приходить 1-го числа</h2>
+                    <dl class="parts">
+                        <div><dt>Оцінка до і після</dt><dd>Одне число зі 100 за результатами 51 технічної перевірки. Видно, чи став сайт кращим.</dd></div>
+                        <div><dt>Що зроблено</dt><dd>Кожна правка окремим рядком, зрозуміло і власнику, і розробнику.</dd></div>
+                        <div><dt>Що далі</dt><dd>План на наступний місяць. Ви погоджуєте його до початку робіт.</dd></div>
+                        <div><dt>Як працював сайт</dt><dd>Коли він не відкривався, скільки це тривало і з якої причини.</dd></div>
+                    </dl>
+                    <div class="files">
+                        <p>Магазин у прикладі вигаданий.</p>
+                        <a href="https://igor-zatochniy.github.io/site-checker/example-report-uk.pdf" target="_blank" rel="noopener noreferrer">Відкрити весь звіт, PDF</a>
+                        <a href="https://igor-zatochniy.github.io/site-checker/example-report-en.pdf" target="_blank" rel="noopener noreferrer">Звіт англійською</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="wrap part split" aria-labelledby="month">
+            <h2 id="month">Що відбувається за місяць</h2>
+            <dl class="month">
+                <div><dt>Щохвилини</dt><dd>Програма відкриває сайт. Якщо він не відповідає, перевіряє його ще й з інших країн і надсилає мені сповіщення.</dd></div>
+                <div><dt>Коли стався збій</dt><dd>Пишу вам, що сталося, скільки це тривало і що зробити, щоб не повторилося.</dd></div>
+                <div><dt>Заздалегідь</dt><dd>Попереджаю, що закінчується сертифікат або домен, поки його ще можна спокійно продовжити.</dd></div>
+                <div><dt>Протягом місяця</dt><dd>Вношу погоджені правки: відкриваю для Google товари, закриті через noindex, виправляю canonical, пишу title і description, додаю розмітку товарів.</dd></div>
+                <div><dt>1-го числа</dt><dd>Надсилаю звіт і план на наступний місяць.</dd></div>
+            </dl>
+        </section>
+
+        <section class="wrap part split" aria-labelledby="steps">
+            <h2 id="steps">Як починаємо</h2>
+            <ol class="steps">
+                <li><div><h3>Першого дня вмикаю контроль</h3><p>Звіту потрібна історія, а заднім числом її не зібрати. Тому сайт перевіряється ще до перших правок.</p></div></li>
+                <li><div><h3>Перевіряю сайт і ставлю оцінку</h3><p>Ви отримуєте список проблем, і ми разом вирішуємо, що виправити першим.</p></div></li>
+                <li><div><h3>Надсилаю перший звіт</h3><p>У ньому все з першого дня: оцінка, зроблене, збої та план. Далі вирішуєте, чи продовжувати.</p></div></li>
+            </ol>
+        </section>
+
+        <section class="wrap" aria-labelledby="price">
+            <div class="offer">
+                <div>
+                    <h2 id="price">Скільки коштує</h2>
+                    <p class="price"><span>від</span>18&nbsp;000&nbsp;грн</p>
+                    <p class="unit">на місяць за один сайт</p>
+                    <a class="button" href="https://t.me/zatochniy?text=%D0%92%D1%96%D1%82%D0%B0%D1%8E%21%20%D0%A6%D1%96%D0%BA%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D1%89%D0%BE%D0%BC%D1%96%D1%81%D1%8F%D1%87%D0%BD%D0%B0%20%D0%BF%D1%96%D0%B4%D1%82%D1%80%D0%B8%D0%BC%D0%BA%D0%B0%20%D1%81%D0%B0%D0%B9%D1%82%D1%83." target="_blank" rel="noopener noreferrer">Написати в Telegram</a>
+                </div>
+                <ul>
+                    <li><strong>Контроль сайту</strong>Перевірка щохвилини, сертифікат і домен.</li>
+                    <li><strong>Погоджені правки</strong>Список узгоджуємо на початку місяця.</li>
+                    <li><strong>Звіт 1-го числа</strong>PDF українською, англійською, польською або німецькою.</li>
+                    <li><strong>План на наступний місяць</strong>Що робити далі й навіщо.</li>
+                </ul>
+                <p class="more">Ціна залежить від розміру сайту й обсягу правок. Назву її до початку роботи.</p>
+            </div>
+        </section>
+
+        <section class="wrap part split" aria-labelledby="faq">
+            <h2 id="faq">Запитання</h2>
+            <div class="faq">
+                <div><h3>Чи потрібен доступ до сайту?</h3><p>Для контролю досить адреси. Для правок потрібен доступ до CMS. Якщо сайт веде ваш розробник, передам йому завдання й перевірю результат.</p></div>
+                <div><h3>Я замовляю лише аудит. Чи можна додати контроль?</h3><p>Так, вмикаю його в перший день аудиту. Коли аудит готовий, у вас уже є перший звіт, і легше вирішити, чи потрібна підтримка.</p></div>
+                <div><h3>За сайтом уже стежить хостинг. Навіщо ще хтось?</h3><p>Хостинг стежить за сервером. Він не скаже, що частину товарів закрито від Google або що сторінка просить показувати замість себе іншу.</p></div>
+                <div><h3>Що, як сайт перестане працювати вночі?</h3><p>Програма помітить це за кілька хвилин, а я напишу вам, щойно побачу сповіщення. Нічне чергування до ціни не входить.</p></div>
+                <div><h3>Ви гарантуєте позиції?</h3><p>Ні. Вони залежать і від текстів, посилань та конкурентів. Я відповідаю за погоджені правки й показую у звіті, що змінилося.</p></div>
+            </div>
+        </section>
+
+        <section class="wrap end" aria-labelledby="contact">
+            <h2 id="contact">Почніть із безкоштовного тижня</h2>
+            <p>Надішліть адресу сайту, і я ввімкну контроль. За тиждень покажу, як швидко він відповідає і чи були збої. Можна додати до 10 сайтів.</p>
+            <div class="actions">
+                <a class="button" href="https://t.me/zatochniy?text=%D0%92%D1%96%D1%82%D0%B0%D1%8E%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%82%D0%B8%D0%B6%D0%B4%D0%B5%D0%BD%D1%8C%20%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8E.%20%D0%90%D0%B4%D1%80%D0%B5%D1%81%D0%B0%20%D0%BC%D0%BE%D0%B3%D0%BE%20%D1%81%D0%B0%D0%B9%D1%82%D1%83%3A%20" target="_blank" rel="noopener noreferrer">Надіслати адресу в Telegram</a>
+                <a class="mail" href="mailto:igor.zatochniy@gmail.com?subject=%D0%9F%D1%96%D0%B4%D1%82%D1%80%D0%B8%D0%BC%D0%BA%D0%B0%20%D1%81%D0%B0%D0%B9%D1%82%D1%83">igor.zatochniy@gmail.com</a>
+            </div>
+            <p class="about">Мене звати Igor Zatochniy, я 10 років у SEO та цифровому маркетингу. Правки вношу сам. Програму, яка стежить за сайтами і складає звіт, теж написав я, її код <a href="https://github.com/igor-zatochniy/site-checker" target="_blank" rel="noopener noreferrer">відкритий на GitHub</a>.</p>
+        </section>
+    </main>
+</body>
+</html>
