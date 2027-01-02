@@ -34,8 +34,16 @@
   };
 
   // Movement. Everything stands in its place already; an element only starts
-  // from somewhere else, and only when it comes into view.
-  const waiting = new Map();
+  // from somewhere else, and only when it comes into view. What the screen shows
+  // from the beginning, down to its last line, does not wait.
+  const waiting = new Map(), first = new Map();
+  const onScreen = place => {
+    if (!first.has(place)) {
+      const { top, bottom } = place.getBoundingClientRect();
+      first.set(place, top < innerHeight && bottom > 0);
+    }
+    return first.get(place);
+  };
   const seen = new IntersectionObserver(entries => {
     for (const { target, isIntersecting } of entries) {
       if (!isIntersecting) continue;
@@ -45,6 +53,7 @@
     }
   }, { rootMargin: "0px 0px -12% 0px" });
   const when = (place, play) => {
+    if (onScreen(place)) return play();
     if (!waiting.has(place)) waiting.set(place, []);
     waiting.get(place).push(play);
     seen.observe(place);
@@ -162,12 +171,13 @@
       [...equation.children].forEach((element, i) => move(equation, element, [{ opacity: 0, transform: "translateY(14px)" }, { opacity: 1, transform: "none" }], { delay: 130 * i }));
     }
     for (const strip of all(".strip,.parts")) {
+      const place = strip.closest(".bench") ?? strip; // both strips and the ribbon are one picture
       all(":scope>a,:scope>svg", strip).forEach((piece, i) => {
-        move(strip, piece.querySelector("rect"), [{ transform: "scaleY(0)", transformOrigin: "0 100%", transformBox: "fill-box" }, { transform: "none", transformOrigin: "0 100%", transformBox: "fill-box" }], { delay: 60 * i, duration: 900 });
-        move(strip, piece.querySelector("text")?.parentNode, [{ opacity: 0 }, { opacity: 1 }], { delay: 60 * i + 450 });
+        move(place, piece.querySelector("rect"), [{ transform: "scaleY(0)", transformOrigin: "0 100%", transformBox: "fill-box" }, { transform: "none", transformOrigin: "0 100%", transformBox: "fill-box" }], { delay: 60 * i, duration: 900 });
+        move(place, piece.querySelector("text")?.parentNode, [{ opacity: 0 }, { opacity: 1 }], { delay: 60 * i + 450 });
       });
     }
-    for (const ribbons of all(".ribbons")) move(ribbons, ribbons, [{ clipPath: "inset(0 0 100% 0)" }, { clipPath: "inset(0)" }], { delay: 500, duration: 900, easing: even });
+    for (const ribbons of all(".ribbons")) move(ribbons.closest(".bench") ?? ribbons, ribbons, [{ clipPath: "inset(0 0 100% 0)" }, { clipPath: "inset(0)" }], { delay: 500, duration: 900, easing: even });
     for (const fill of all(".share .fill")) {
       fill.style.transformOrigin = "left";
       move(fill.closest("table"), fill, [{ transform: "scaleX(0)" }, { transform: "none" }], { delay: 200, duration: 900 });
